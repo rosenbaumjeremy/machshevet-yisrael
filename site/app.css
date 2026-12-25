@@ -19,6 +19,8 @@ h1{font:700 clamp(40px,11vw,64px)/1 var(--display);margin:0 0 10px}
 .stagehead{font:700 26px/1.1 var(--display);margin:14px 0 12px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:14px}
 @media(max-width:480px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tile{min-height:200px!important;padding:18px 16px!important}.tile h3{font-size:24px!important}}
+/* computer: one row per stage, five shiurim across */
+@media(min-width:900px){.lib{max-width:1180px}.grid{grid-template-columns:repeat(5,minmax(0,1fr))}.tile{padding:20px 16px}.tile h3{font-size:clamp(20px,2vw,25px)!important}}
 .tile{color:var(--card);text-decoration:none;border-radius:22px;padding:22px 20px;min-height:220px;display:flex;flex-direction:column;gap:6px;box-shadow:0 14px 30px -18px rgba(20,10,30,.6);transition:transform .2s}
 .tile:hover{transform:translateY(-3px)}
 .tile small{font-size:13px;font-weight:700;opacity:.85}
@@ -85,3 +87,4 @@ header .lang{display:block;margin-bottom:18px}.meta .lang{min-height:40px;min-wi
 .card .orig{font:500 calc(16.5px*var(--fs))/1.5 var(--display);opacity:.85}
 [dir=ltr] .past{transform:translateX(-110%) rotate(-6deg)}[dir=ltr] .ahead{transform:translateX(110%) rotate(6deg)}
 [dir=ltr] .tile h3{font-size:26px}
+@media(max-width:480px){[dir=ltr] .tile h3{font-size:22px!important}}
