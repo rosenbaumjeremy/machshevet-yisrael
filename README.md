@@ -1,0 +1,37 @@
+# מחשבת ישראל
+
+Twenty short shiurim in Jewish thought, in Hebrew, each a swipeable deck of cards: a quoted source, a short
+explanation, a line that leads to the next source, and a closing card on where the thinkers disagree.
+
+A static site: `site/` is the finished output, deployed by Cloudflare Workers Builds on every push to `main`
+(see `wrangler.jsonc`).
+
+## Adding a shiur
+
+Append an entry to `site/data/shiurim.json`:
+
+```json
+{ "id": "shiur-21", "label": "שיעור 21", "category": "א", "title": "…", "subtitle": "the central question",
+  "minutes": 3, "cards": [ … ] }
+```
+
+`category` is the stage, א to ד. Cards, in order:
+
+- `preview`: the map of sources, `pts` = `[{"h": source, "d": card title}]`
+- source cards, `k` = `tanach`, `chazal`, `rishonim`, `kabbalah` or `modern`: `t` title, `q` quotation (leave out for a
+  paraphrase), `sub` reference, `src` link, `b` explanation, `next` the line leading to the next source
+- `dispute`: `pts` = one `{"h": voice, "d": position}` per voice
+- `reflect`: `q` the dividing question, `b` a question for discussion
+
+Then run `python scripts/check_shiurim.py`.
+
+## Sources
+
+Classical texts are quoted from [Sefaria](https://www.sefaria.org); the *Guide of the Perplexed* in Ibn Tibbon's
+Hebrew translation. Modern thinkers are paraphrased, marked פרפרזה, and have not been checked against the books.
+
+## Run locally
+
+```
+python -m http.server 8150 --directory site
+```

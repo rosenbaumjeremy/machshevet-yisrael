@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>מחשבת ישראל בכרטיסיות</title>
+<meta name="description" content="עשרים שיעורים קצרים במחשבת ישראל: המקורות, החיבור ביניהם והמחלוקת.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#241a2e">
+</head>
+<body>
+<main class="lib" id="lib">
+  <header><h1>מחשבת ישראל</h1><p class="lede">עשרים שיעורים קצרים. בכל אחד מקורות שעונים זה לזה, ובסופו כרטיס שאומר היכן הם חלוקים.</p></header>
+  <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><input type="search" id="q" placeholder="חיפוש נושא, הוגה או מקור" aria-label="חיפוש שיעור" autocomplete="off"></label>
+  <div id="shelves"></div>
+  <p class="note">המקורות הקלאסיים מצוטטים מספריא, ומורה נבוכים בתרגום אבן תיבון. הוגים מודרניים מובאים בפרפרזה ומסומנים כך. לפני הוראה כדאי לבדוק אותם במקור.</p>
+</main>
+<div class="app" id="app" hidden>
+  <div><div class="bars" id="bars" aria-hidden="true"></div>
+  <div class="meta"><button class="home" id="home">→ כל השיעורים</button><span class="right"><span class="size" role="group" aria-label="גודל הטקסט"><button id="smaller" aria-label="הקטנת הטקסט">א−</button><button id="larger" aria-label="הגדלת הטקסט">א+</button></span><span id="count" dir="ltr"></span></span></div></div>
+  <div class="stage" id="stage"></div>
+  <div class="controls"><button id="prev">הקודם</button><button id="next">הבא</button></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
