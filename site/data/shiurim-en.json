@@ -2525,5 +2525,834 @@
     "b": "None of the voices in this shiur says that the victims deserved it. What else, in your view, must not be said?"
    }
   ]
+ },
+ {
+  "id": "shiur-21",
+  "label": "Shiur 21",
+  "category": "ה",
+  "title": "Principles of faith",
+  "subtitle": "Does Judaism have a list of things one must believe?",
+  "minutes": 6,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Mishnah Sanhedrin 10:1",
+      "d": "Who is left outside"
+     },
+     {
+      "h": "Maimonides, Commentary on Mishnah Sanhedrin 10:1",
+      "d": "Entering the community of Israel"
+     },
+     {
+      "h": "Raavad's objection, Laws of Repentance 3:7",
+      "d": "Greater and better than he"
+     },
+     {
+      "h": "Hasdai Crescas, Or Hashem, Introduction",
+      "d": "A well-known error"
+     },
+     {
+      "h": "Joseph Albo, Sefer HaIkkarim 1:4",
+      "d": "Three, not thirteen"
+     },
+     {
+      "h": "Sefer HaIkkarim 1:2",
+      "d": "He is no heretic"
+     },
+     {
+      "h": "Isaac Abarbanel, Rosh Amanah (paraphrase)",
+      "d": "No major and no minor"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "Who is left outside",
+    "q": "And these are the ones who have no share in the world to come: one who says that the resurrection of the dead is not from the Torah, or that the Torah is not from Heaven, and an apikoros.",
+    "orig": "ואלו שאין להם חלק לעולם הבא: האומר: אין תחית המתים מן התורה, ואין תורה מן השמים, ואפיקורוס",
+    "sub": "Mishnah Sanhedrin 10:1",
+    "src": "https://www.sefaria.org/Mishnah_Sanhedrin.10.1?lang=bi",
+    "b": "The Mishnah opens with everyone: all Israel have a share in the world to come. Only afterwards come the exceptions.",
+    "b2": "This is the nearest thing to a list of beliefs in rabbinic literature, and it is phrased in the negative: not what one must believe but what one may not say. It is also very short, and has no explicit clause even on the existence of God. The Sages assumed that most people are inside. They did not set an entrance test, but marked a few exits.",
+    "next": "Maimonides, commenting on this very mishnah, turns the list into something else entirely."
+   },
+   {
+    "k": "rishonim",
+    "t": "Entering the community of Israel",
+    "q": "When a person believes all these principles, and his belief in them is clear to him, he enters into the community of Israel, and it is a mitzvah to love him, to have mercy on him, and to treat him with all the love and brotherhood that God commanded between one person and another.",
+    "orig": "וכאשר יאמין האדם אלה היסודות כלם ונתברר בה אמונתו בהם הוא נכנס בכלל ישראל ומצוה לאהבו ולרחם עליו ולנהוג עמו בכל מה שצוה הש\"י איש לחבירו מן האהבה והאחוה",
+    "sub": "Maimonides, Commentary on Mishnah Sanhedrin 10:1",
+    "src": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1?lang=bi",
+    "b": "After listing thirteen principles, Maimonides says what they do: they define who belongs, and whom we are obliged to love.",
+    "b2": "What follows is hard. One who sins out of desire remains inside, but one who doubts a single principle \"has left the community\", and it is even a mitzvah to hate him. For Maimonides a false idea of God is no small mistake: one who believes in a God with a body does not believe in God at all. And yet, in the Laws of Rebels, he is lenient with those who were raised in error, and regards them as people under compulsion. In time the principles became the hymn Yigdal, and the people sang what the philosopher had formulated.",
+    "next": "Among the heretics he counted anyone who thinks that God has a body. The Raavad read this, and protested."
+   },
+   {
+    "k": "rishonim",
+    "t": "Greater and better than he",
+    "q": "Why does he call this person a heretic? Many who were greater and better than he followed this opinion, according to what they saw in the verses, and even more from what they saw in words of aggadah that confuse the mind.",
+    "orig": "ולמה קרא לזה מין וכמה גדולים וטובים ממנו הלכו בזו המחשבה לפי מה שראו במקראות ויותר ממה שראו בדברי האגדות המשבשות את הדעות",
+    "sub": "Raavad's objection, Laws of Repentance 3:7",
+    "src": "https://www.sefaria.org/Hasagot_HaRaavad_on_Mishneh_Torah,_Repentance.3.7?lang=bi",
+    "b": "The Raavad does not say that God has a body. He says that good Jews believed so, and that they should not be called heretics.",
+    "b2": "Notice what misled them, in his view: the verses themselves and the words of the aggadah. One who read \"the hand of the Lord\" and understood a hand was reading innocently the book he had been given. A deeper dispute opens here than the question of the body: what makes a person a heretic, the mistake itself or the rebellion? For Maimonides truth is a condition. For the Raavad loyalty counts as well, and it can live beside error.",
+    "next": "Then can belief be commanded at all? Rabbi Hasdai Crescas asks a simple question, and an embarrassing one."
+   },
+   {
+    "k": "rishonim",
+    "t": "A well-known error",
+    "q": "He made a well-known error, he who counted belief in the existence of God as a positive commandment.",
+    "orig": "טעה טעות מפורסם מי שמנה במצות עשה להאמין מציאות האל יתברך",
+    "sub": "Hasdai Crescas, Or Hashem, Introduction",
+    "src": "https://www.sefaria.org/Ohr_Hashem,_Introduction_to_Ohr_Hashem?lang=bi",
+    "b": "Maimonides counted belief in God as the first mitzvah. Crescas replies: there is no command without a known commander. One who does not yet believe has not yet heard that he was commanded.",
+    "b2": "He carries the argument to its end: if belief in the Commander is also a commandment, we would need a belief before it, and another before that, without end. Crescas lived in Spain in the fourteenth century, and his son was murdered in the riots of 1391. For him belief is not an act one chooses on order. What is in our hands is the effort to inquire, and the joy in truth when it is found.",
+    "next": "His student, Rabbi Joseph Albo, tries to rescue the idea of principles by reducing them."
+   },
+   {
+    "k": "rishonim",
+    "t": "Three, not thirteen",
+    "q": "The general and necessary principles of divine religion are three: the existence of God, providence for reward and punishment, and Torah from Heaven.",
+    "orig": "העקרים הכוללים וההכרחיים לדת האלהית הם שלשה, והם מציאות השם, וההשגחה לשכר ולעונש, ותורה מן השמים",
+    "sub": "Joseph Albo, Sefer HaIkkarim 1:4",
+    "src": "https://www.sefaria.org/Sefer_HaIkkarim,_Maamar_1.4?lang=bi",
+    "b": "Albo asks what a divine religion could not exist without. The answer is short: God, providence with recompense, and revelation.",
+    "b2": "The method differs from that of Maimonides. Maimonides listed truths. Albo looks for the foundations of a building: remove one of them and everything falls. The coming of the Messiah, for example, is true in his eyes, but the house would stand without it. He wrote after the Disputation of Tortosa, in which the sages of Spain were made to debate Christians about the Messiah. It is easy to see why it mattered to him to say what Judaism stands on, and what it does not.",
+    "next": "And what of one who inquired honestly and reached a wrong conclusion? Here Albo is especially brave."
+   },
+   {
+    "k": "rishonim",
+    "t": "He is no heretic",
+    "q": "He is no heretic, but is among the sages of Israel and its pious, even though he is mistaken in his inquiry; he sins unintentionally and needs atonement.",
+    "orig": "אין זה כופר, אבל הוא בכלל חכמי ישראל וחסידיהם, אף על פי שהוא טועה בעיונו, והוא חוטא בשוגג וצריך כפרה",
+    "sub": "Sefer HaIkkarim 1:2",
+    "src": "https://www.sefaria.org/Sefer_HaIkkarim,_Maamar_1.2?lang=bi",
+    "b": "This is a person who holds to the Torah, inquired, and erred even about a principle. He is mistaken, but he is mistaken from within.",
+    "b2": "Albo gives surprising examples: Sages who said that the order of time preceded the world, and Rabbi Eliezer the Great, whose words suggest that the world was made from an earlier matter. If error removes a person from the community, he says, we would have to remove them as well. So he distinguishes between one who knows what the Torah says and denies it, and one who honestly thought that this is what it says. Rebellion is heresy. A mistake is \"unintentional\".",
+    "next": "One more possibility remains: to give up the list altogether."
+   },
+   {
+    "k": "rishonim",
+    "t": "No major and no minor",
+    "sub": "Isaac Abarbanel, Rosh Amanah (paraphrase)",
+    "b": "After defending Maimonides for most of the book against Crescas and Albo, Abarbanel says at its end that in a divine Torah there are no principles at all. Every story and every mitzvah matters equally.",
+    "b2": "His reasoning is sharp: scientists state axioms because a science is built from them. The Torah was given, not built, and we have no licence to decide what in it is central. He wrote this in the years after the expulsion from Spain, which he lived through himself. Then why did Maimonides take the trouble? In his view, to give people who could not study everything something to hold on to. A list is an aid for beginners, not an essence.",
+    "next": "So we have gone from thirteen to three, and from three to none, or to everything."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Maimonides",
+      "d": "Thirteen principles. Belief in them brings a person into the community of Israel, and denial puts him outside it."
+     },
+     {
+      "h": "Raavad",
+      "d": "One can be mistaken about something fundamental and still be great and good."
+     },
+     {
+      "h": "Crescas",
+      "d": "One cannot be commanded to believe in God, since a command assumes there is One who commands."
+     },
+     {
+      "h": "Albo",
+      "d": "Three principles are enough, and one who errs honestly in his inquiry is not a heretic."
+     },
+     {
+      "h": "Abarbanel",
+      "d": "There are no principles at all. Everything in the Torah is equally important (paraphrased)."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Does one belong to Judaism by what one believes, or by loyalty even when mistaken?",
+    "b": "If you were asked to write a list of three things Judaism cannot do without, what would you write?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-22",
+  "label": "Shiur 22",
+  "category": "ה",
+  "title": "These and those",
+  "subtitle": "How can two opposite opinions both be true?",
+  "minutes": 8,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Eruvin 13b",
+      "d": "One voice about two opinions"
+     },
+     {
+      "h": "Ritva on Eruvin 13b, in the name of the Sages of France",
+      "d": "Forty-nine faces"
+     },
+     {
+      "h": "Chagigah 3b",
+      "d": "An ear like a hopper"
+     },
+     {
+      "h": "Gittin 6b",
+      "d": "What does He say?"
+     },
+     {
+      "h": "Maimonides, Laws of Rebels 1:3",
+      "d": "No dispute in what was received"
+     },
+     {
+      "h": "Eruvin 13b",
+      "d": "Why they won"
+     },
+     {
+      "h": "Mishnah Eduyot 1:5",
+      "d": "The lone opinion"
+     },
+     {
+      "h": "Rav Kook, Olat Re'iyah (paraphrase)",
+      "d": "The peace that comes from many"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "One voice about two opinions",
+    "q": "For three years the House of Shammai and the House of Hillel disputed. These said: the law follows us; and those said: the law follows us. A heavenly voice went out and said: these and those are the words of the living God, and the law follows the House of Hillel.",
+    "orig": "שלש שנים נחלקו בית שמאי ובית הלל, הללו אומרים: הלכה כמותנו, והללו אומרים: הלכה כמותנו. יצאה בת קול ואמרה: אלו ואלו דברי אלהים חיים הן, והלכה כבית הלל",
+    "sub": "Eruvin 13b",
+    "src": "https://www.sefaria.org/Eruvin.13b?lang=bi",
+    "b": "For three years each side says \"the law follows us\". Then a voice comes from heaven, and instead of saying who is right it says: both of you.",
+    "b2": "But the voice does not stop there. In the same breath it rules: \"and the law follows the House of Hillel\". That is the wonder of the sentence. It separates two questions we usually confuse: what is true, and what one does. One can act by one opinion and go on studying the other as the words of God. Those who lost the ruling did not lose their place in the Torah.",
+    "next": "But how can this be? One forbids and the other permits! Already in the Middle Ages people asked this aloud."
+   },
+   {
+    "k": "rishonim",
+    "t": "Forty-nine faces",
+    "q": "When Moses went up on high to receive the Torah, he was shown for every matter forty-nine aspects to forbid and forty-nine aspects to permit. He asked the Holy One about this, and He said that it would be handed over to the Sages of Israel in each generation.",
+    "orig": "כשעלה משה למרום לקבל התורה הראו לו על כל דבר ודבר מ״ט פנים לאיסור ומ״ט פני׳ להיתר ושאל להקב״ה על זה ואמר שיהא זה מסור לחכמי ישראל שבכל דור ודור",
+    "sub": "Ritva on Eruvin 13b, in the name of the Sages of France",
+    "src": "https://www.sefaria.org/Ritva_on_Eruvin.13b?lang=bi",
+    "b": "On this answer, Moses did not receive a list of rulings. He received the reasons for both sides, and the right to decide.",
+    "b2": "Moses asks what the law is, and the answer is: it is given to the Sages of each generation. The Torah given at Sinai is, then, a space of reasoned possibilities, not a book of answers. Ritva says of this that \"it is right by way of homily\", and adds that there is also a mystical reason. He feels that the answer is beautiful, and that not everything has yet been said in it.",
+    "next": "And how does a young person study such a Torah, in which everything is disputed? Rabbi Elazar ben Azariah knows that fear."
+   },
+   {
+    "k": "chazal",
+    "t": "An ear like a hopper",
+    "q": "Lest a person say, \"How can I study Torah from now on?\", the verse teaches: \"all of them were given from one shepherd\".",
+    "orig": "שמא יאמר אדם: היאך אני למד תורה מעתה — תלמוד לומר: ״כולם נתנו מרועה אחד״",
+    "sub": "Chagigah 3b",
+    "src": "https://www.sefaria.org/Chagigah.3b?lang=bi",
+    "b": "These declare impure and those declare pure, these forbid and those permit. \"How can I study Torah from now on?\" The answer is not \"choose a side\" but \"all of them are from one shepherd\".",
+    "b2": "Practical guidance follows at once: \"make your ear like a hopper, and acquire an understanding heart to hear the words of those who declare impure and the words of those who declare pure\". A hopper is the wide funnel through which grain is poured into a mill. The ear must be wide, and the heart must grind. One who hears only those who agree with him is not learning. In the Tosefta those who report the teaching have come from Yavneh, the centre that rose after the destruction, at a time when there was fear that the Torah would crumble into fragments.",
+    "next": "Someone asked an even bolder question: and what does God Himself say when the Sages disagree?"
+   },
+   {
+    "k": "chazal",
+    "t": "What does He say?",
+    "q": "\"And what does He say?\" He said to him: \"Evyatar My son says this, and Yonatan My son says that.\" He said to him: \"Heaven forbid! Is there any doubt before Heaven?\" He said to him: \"These and those are the words of the living God.\"",
+    "orig": "ומאי קאמר? אמר ליה: אביתר בני כך הוא אומר, יונתן בני כך הוא אומר. אמר ליה: חס ושלום, ומי איכא ספיקא קמי שמיא?! אמר ליה: אלו ואלו דברי אלהים חיים הן",
+    "sub": "Gittin 6b",
+    "src": "https://www.sefaria.org/Gittin.6b?lang=bi",
+    "b": "Rabbi Evyatar and Rabbi Yonatan disagreed about the story of the concubine at Gibeah. Elijah reveals that God is studying the same passage and quotes them both by name. \"Is there doubt before Heaven?\" asks Rabbi Evyatar in alarm.",
+    "b2": "The answer here differs from that of the Sages of France. Elijah explains that both were right about the facts: the man found both a fly and a hair, and minded one and not the other. Each of them saw part of the event. There are, then, disputes in which the two opinions complete one picture. And the detail that stays in the memory is the tone: \"Evyatar My son says this, and Yonatan My son says that.\" God quotes His children.",
+    "next": "Maimonides was more cautious. He feared that this beautiful idea would unsettle the certainty of the tradition."
+   },
+   {
+    "k": "rishonim",
+    "t": "No dispute in what was received",
+    "q": "In matters of received tradition there is never any dispute, and anything in which you find a dispute is known not to be a tradition from Moses our teacher.",
+    "orig": "דברי קבלה אין בהן מחלקת לעולם וכל דבר שתמצא בו מחלקת בידוע שאינו קבלה ממשה רבנו",
+    "sub": "Maimonides, Laws of Rebels 1:3",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Rebels.1.3?lang=bi",
+    "b": "For Maimonides dispute is a sign. If they disagreed about something, it is known that it did not come from Sinai but was derived by reason.",
+    "b2": "There is a real worry here. If there were disputes even about what Moses handed down, one could claim that the tradition had been forgotten on the way. So he describes a time when the Great Court functioned and every doubt was settled. Only when the Great Court ceased, he writes, did disputes multiply. In the picture of the Sages of France, the many faces come from Sinai. For Maimonides they come from us. This is a deep difference about the nature of the Oral Torah.",
+    "next": "Let us return to the House of Hillel. If both opinions are the words of God, why did they in particular win?"
+   },
+   {
+    "k": "chazal",
+    "t": "Why they won",
+    "q": "Because they were gentle and forbearing, and taught their own words and the words of the House of Shammai; and not only that, but they put the words of the House of Shammai before their own.",
+    "orig": "מפני שנוחין ועלובין היו, ושונין דבריהן ודברי בית שמאי, ולא עוד אלא שמקדימין דברי בית שמאי לדבריהן",
+    "sub": "Eruvin 13b",
+    "src": "https://www.sefaria.org/Eruvin.13b?lang=bi",
+    "b": "It does not say that they were wiser. It says that they were gentle, and that they quoted their opponents before themselves.",
+    "b2": "This is a claim about character, but also about truth. One who can present the other side's position, and present it first, has probably understood the problem better. The Talmud brings as an example a mishnah in which the House of Hillel tell of \"the elders of the House of Shammai and the elders of the House of Hillel\", in that order. And from this it concludes: \"whoever humbles himself, the Holy One raises up\". The law was set by those who knew how to listen.",
+    "next": "And what becomes of the opinion that was rejected? Why keep it?"
+   },
+   {
+    "k": "chazal",
+    "t": "The lone opinion",
+    "q": "And why do they mention the words of an individual among those of the majority, since the law follows only the majority? So that if a court sees the words of the individual, it may rely on him.",
+    "orig": "ולמה מזכירין דברי היחיד בין המרבין, הואיל ואין הלכה אלא כדברי המרבין? שאם יראה בית דין את דברי היחיד ויסמך עליו",
+    "sub": "Mishnah Eduyot 1:5",
+    "src": "https://www.sefaria.org/Mishnah_Eduyot.1.5?lang=bi",
+    "b": "The Mishnah asks itself why it is full of opinions that are not the law. Its answer: perhaps a future court will rely on them.",
+    "b2": "The next mishnah brings an opposite explanation, from Rabbi Judah: the lone opinion is kept so that one who claims \"this is what I received\" can be told that it is an opinion that was rejected. So even about why disputes are kept there is a dispute. On the first explanation, the opinion that lost is a seed in storage. On the second it is a warning sign. Both reasons are sometimes right, and it is hard to know in advance which will apply.",
+    "next": "Rav Kook went further than all of them: he saw peace in the multiplicity itself."
+   },
+   {
+    "k": "modern",
+    "t": "The peace that comes from many",
+    "sub": "Rav Kook, Olat Re'iyah (paraphrase)",
+    "b": "On the saying \"Torah scholars increase peace in the world\" he says that some mistakenly think that peace is built from a single opinion. The opposite is true: it is built when we see how every side and approach has a place.",
+    "b2": "He uses the image of a building. One cannot build a house from stones that are all on one side. Even opinions that seem superfluous or contradictory turn out in the end to be part of the whole. But this is not \"everything is right\". Each opinion takes a certain place, and not every place. A reader of this site, in which every shiur has a card of dispute, may see here the reason that the card exists.",
+    "next": "A dispute for the sake of Heaven, says the Mishnah in Avot, will endure in the end. It is not the decision that endures, but the dispute."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "The Sages of France, in Ritva",
+      "d": "At Sinai reasons were given for both sides, and the decision was handed to the Sages."
+     },
+     {
+      "h": "Elijah, in Gittin",
+      "d": "The two opinions described different sides of the same event."
+     },
+     {
+      "h": "Maimonides",
+      "d": "There is no dispute about what was received at Sinai. Dispute is the product of human reasoning."
+     },
+     {
+      "h": "The Mishnah in Eduyot",
+      "d": "The minority opinion is kept because one day it may be relied upon."
+     },
+     {
+      "h": "Rav Kook",
+      "d": "Truth is built from the multitude of opinions, and this itself is peace (paraphrased)."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Is there one truth that we do not yet know, or is truth itself many-sided?",
+    "b": "Think of a dispute that matters to you. Can you present the other side so that someone who holds it would say, \"yes, that is my view\"?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-23",
+  "label": "Shiur 23",
+  "category": "ה",
+  "title": "The authority of the Sages",
+  "subtitle": "Must one listen to the Sages even when they seem to be wrong?",
+  "minutes": 8,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Deuteronomy 17:11",
+      "d": "Right or left"
+     },
+     {
+      "h": "Sifrei Deuteronomy 154",
+      "d": "Of right that it is left"
+     },
+     {
+      "h": "Jerusalem Talmud, Horayot 1:1",
+      "d": "Of right that it is right"
+     },
+     {
+      "h": "Mishnah Horayot 1:1",
+      "d": "One who knew"
+     },
+     {
+      "h": "Mishnah Rosh Hashanah 2:9",
+      "d": "With your staff and your money"
+     },
+     {
+      "h": "Ramban on Deuteronomy 17:11",
+      "d": "Several Torahs"
+     },
+     {
+      "h": "Derashot HaRan, Third Discourse",
+      "d": "The opposite of the truth"
+     },
+     {
+      "h": "Maimonides, Laws of Rebels 2:1",
+      "d": "The court of your generation"
+     }
+    ]
+   },
+   {
+    "k": "tanach",
+    "t": "Right or left",
+    "q": "You shall not turn aside from the word that they tell you, right or left.",
+    "orig": "לא תסור מן הדבר אשר יגידו לך ימין ושמאל",
+    "sub": "Deuteronomy 17:11",
+    "src": "https://www.sefaria.org/Deuteronomy.17.11?lang=bi",
+    "b": "The verse speaks of a case too difficult for the local judges, with which one goes up \"to the place that the Lord will choose\", to the priests and the judge.",
+    "b2": "Notice the limits. This is a particular court, in a particular place, deciding a conflict or a doubt. The verse does not speak of every rabbi and every question in life. And yet it became the basis for all rabbinic authority, and over the generations was widened again and again. That is why it matters so much what the words \"right or left\" mean, and the earliest answers already contradict each other.",
+    "next": "In the legal midrash the answer is extreme."
+   },
+   {
+    "k": "chazal",
+    "t": "Of right that it is left",
+    "q": "Even if they show you, in your eyes, of right that it is left and of left that it is right, listen to them.",
+    "orig": "אפילו מראים בעיניך על ימין שהוא שמאל ועל שמאל שהוא ימין – שמע להם",
+    "sub": "Sifrei Deuteronomy 154",
+    "src": "https://www.sefaria.org/Sifrei_Devarim.154?lang=bi",
+    "b": "Sifrei chooses an example with no room for doubt. Right and left are not a matter of opinion. And precisely there: listen to them.",
+    "b2": "But the words \"in your eyes\" matter. One can read: even if it seems to you that they are wrong. Perhaps it is you who are wrong. Rashi quotes the Sifrei and sharpens it, adding \"and all the more so when he tells you of right that it is right\". One should remember, too, that this concerns the Great Court in Jerusalem. In the very same passage Sifrei says that the court at Yavneh has a different status. Absolute obedience, if it exists, belongs to one institution.",
+    "next": "In the Land of Israel a tradition was preserved that reads the same words in exactly the opposite way."
+   },
+   {
+    "k": "chazal",
+    "t": "Of right that it is right",
+    "q": "Could it be that if they tell you of right that it is left and of left that it is right, you should listen to them? The verse teaches: \"to go right and left\", that they tell you of right that it is right and of left that it is left.",
+    "orig": "יכול אם יאמרו לך על ימין שהיא שמאל ועל שמאל שהיא ימין תשמע להם. תלמוד לומר ללכת ימין ושמאל. שיאמרו לך על ימין שהוא ימין ועל שמאל שהיא שמאל",
+    "sub": "Jerusalem Talmud, Horayot 1:1",
+    "src": "https://www.sefaria.org/Jerusalem_Talmud_Horayot.1.1?lang=bi",
+    "b": "\"Could it be that you should listen to them?\" asks the teaching, and answers: no. One must follow them only when they say of right that it is right.",
+    "b2": "Both sources are ancient, and both rest on the same two words. Commentators tried to reconcile them: perhaps Sifrei speaks of doubt, and the Jerusalem Talmud of certain error. Perhaps one speaks of a person who only thinks so, and the other of a person who knows. But the Jerusalem Talmud brings this at the opening of Horayot, an entire tractate about the mistakes of a court. A tradition that has such a tractate does not believe that Sages never err.",
+    "next": "And what does the Mishnah itself expect of one who knows that they were wrong?"
+   },
+   {
+    "k": "chazal",
+    "t": "One who knew",
+    "q": "If the court ruled, and one of them knew that they had erred, or a student fit to rule, and he went and acted on their word, whether they acted and he acted with them, whether they acted and he acted after them, or whether they did not act and he did, he is liable, because he did not rely on the court.",
+    "orig": "הורו בית דין, וידע אחד מהן שטעו, או תלמיד והוא ראוי להוראה, והלך ועשה על פיהן, בין שעשו ועשה עמהן, בין שעשו ועשה אחריהן, בין שלא עשו ועשה — הרי זה חיב, מפני שלא תלה בבית דין",
+    "sub": "Mishnah Horayot 1:1",
+    "src": "https://www.sefaria.org/Mishnah_Horayot.1.1?lang=bi",
+    "b": "A simple person who erred by following the court is exempt, because he relied on them. But one who knew that they erred, and followed them, is liable.",
+    "b2": "The Mishnah lays down a responsibility that is hard to escape. \"A student fit to rule\" cannot say \"I was only following instructions\". His knowledge obliges him. The Babylonian Talmud adds that perhaps he made a different kind of mistake: he thought that it is a mitzvah to listen to the Sages even when they err. In other words, someone really thought so, and the Talmud regards it as an error. This is the strongest source against too simple a reading of \"right or left\".",
+    "next": "But sometimes even one who knows must give way. Rabban Gamliel and Rabbi Joshua disagreed about when Yom Kippur fell."
+   },
+   {
+    "k": "chazal",
+    "t": "With your staff and your money",
+    "q": "Rabban Gamliel stood up and kissed him on his head. He said to him: Come in peace, my teacher and my student! My teacher in wisdom, and my student in that you accepted my words.",
+    "orig": "עמד רבן גמליאל ונשקו על ראשו, אמר לו: בוא בשלום, רבי ותלמידי! רבי בחכמה, ותלמידי שקבלת את דברי",
+    "sub": "Mishnah Rosh Hashanah 2:9",
+    "src": "https://www.sefaria.org/Mishnah_Rosh_Hashanah.2.9?lang=bi",
+    "b": "Rabban Gamliel accepted witnesses whom Rabbi Dosa thought were lying, and Rabbi Joshua sided with Rabbi Dosa. Rabban Gamliel ordered him to come to him with his staff and his money on the day that by his own reckoning was Yom Kippur. And Rabbi Joshua came.",
+    "b2": "Before that he sat in distress, and two colleagues comforted him. Rabbi Akiva said: the festivals are what you declare them to be, \"whether at their time or not at their time\". Rabbi Dosa said: if we challenge this man's court, we shall have to challenge every court since the days of Moses. Neither of them claimed that his reckoning was wrong. And the story ends with a kiss: \"my teacher in wisdom, and my student in that you accepted my words\". The victor acknowledges that the one who yielded is wiser.",
+    "next": "Ramban takes this story as the key to the whole verse."
+   },
+   {
+    "k": "rishonim",
+    "t": "Several Torahs",
+    "q": "The need for this mitzvah is very great, for the Torah was given to us in writing, and it is known that opinions will not agree in all matters that arise; disputes would multiply, and the Torah would become several Torahs.",
+    "orig": "והצרך במצוה הזאת גדול מאד, כי התורה נתנה לנו בכתב, וידוע הוא שלא ישתוו הדעות בכל הדברים הנולדים, והנה ירבו המחלוקות ותעשה התורה כמה תורות",
+    "sub": "Ramban on Deuteronomy 17:11",
+    "src": "https://www.sefaria.org/Ramban_on_Deuteronomy.17.11?lang=bi",
+    "b": "The Torah is written, but life produces cases that were not written. Opinions will never be the same. Without someone to decide, no single Torah will remain.",
+    "b2": "So he writes a sharp sentence: \"it was subject to their understanding that He gave me the Torah, even if they err\". The Torah was given from the start as the Sages of the Great Court would understand it. Then he softens it: \"all the more so you should think\" that they are right, for God's spirit is upon those who serve in His Temple. These are two different reasons, a public need for unity and trust in providence. The first holds even if the Sages erred. The second says that they will hardly ever err.",
+    "next": "Ran is ready to say without softening what Ramban said with care."
+   },
+   {
+    "k": "rishonim",
+    "t": "The opposite of the truth",
+    "q": "They all saw that Rabbi Eliezer agreed with the truth more than they did, that his signs were all true and right, and that Heaven had decided according to his words; and even so they acted according to their own agreement, since their reason inclined to declare impure.",
+    "orig": "הנה ראו כלם שר' אליעזר היה מסכים אל האמת יותר מהם, וכי אותותיו כלם אמיתים צודקים והכריעו מן השמים כדבריו ואעפ\"כ עשו מעשה כהסכמתם, אחר ששכלם היו נוטה לטמא",
+    "sub": "Derashot HaRan, Third Discourse",
+    "src": "https://www.sefaria.org/Derashot_HaRan.3?lang=bi",
+    "b": "Ran returns to the oven of Akhnai from the sixth shiur. In his view all the Sages understood from the signs that Rabbi Eliezer was closer to the truth, and ruled against him all the same.",
+    "b2": "Why? Because their duty was to rule by their own reason, and not by a voice from heaven. Had they declared it pure against their judgment, says Ran, \"they would have been transgressing their law\". Loyalty to the Torah, then, requires honesty here and not guesswork. This is a far-reaching view: the law is not a picture of the truth in heaven, but a human process that God authorised. And it has a price, which Ran admits openly: sometimes it will be \"the opposite of the truth\".",
+    "next": "If the decision is human, is it locked for ever? The answer of Maimonides is surprising."
+   },
+   {
+    "k": "rishonim",
+    "t": "The court of your generation",
+    "q": "If another court arose after them, and saw a different reason to overturn it, it may overturn it and rule as seems right in its own eyes, as it is said, \"to the judge who will be in those days\": you are obliged to follow only the court of your own generation.",
+    "orig": "ועמד אחריהם בית דין אחר ונראה לו טעם אחר לסתר אותו. הרי זה סותר ודן כפי מה שנראה בעיניו. שנאמר (דברים יז ט) \"אל השפט אשר יהיה בימים ההם\". אינך חיב ללכת אלא אחר בית דין שבדורך",
+    "sub": "Maimonides, Laws of Rebels 2:1",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Rebels.2.1?lang=bi",
+    "b": "In interpreting the Torah, a later Great Court may disagree with an earlier one, even if it is lesser. \"You are obliged to follow only the court of your own generation.\"",
+    "b2": "Maimonides goes on to distinguish: decrees and enactments are harder to cancel, and require a court greater in wisdom and number. But interpretation is a matter of understanding, and each generation understands for itself. All this is said of the Great Court, which has not existed for many centuries. In recent generations some circles have spoken of \"daas Torah\", an authority of great Torah scholars even in questions outside the law. Others have replied that the verse and its commentators promised no such thing. That dispute, too, is not yet decided.",
+    "next": "So the authority of the Sages is real, and it is also of its time: it belongs to those who are alive now."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Sifrei",
+      "d": "Yes, even if it seems to you that they say of right that it is left."
+     },
+     {
+      "h": "The Jerusalem Talmud",
+      "d": "Only when they say of right that it is right."
+     },
+     {
+      "h": "The Mishnah in Horayot",
+      "d": "One who knows that the court erred, and acted on its word, is himself liable."
+     },
+     {
+      "h": "Ramban",
+      "d": "Without a single decision the Torah would split into several, and it was given subject to the Sages' understanding."
+     },
+     {
+      "h": "Ran",
+      "d": "The decision binds even when it is the opposite of the truth."
+     },
+     {
+      "h": "Maimonides",
+      "d": "A later court may interpret differently and overturn an earlier one."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Do we listen to the Sages because they are right, or because someone has to decide?",
+    "b": "When, in your view, is obedience loyalty, and when is it an escape from responsibility?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-24",
+  "label": "Shiur 24",
+  "category": "ה",
+  "title": "How to read aggadah",
+  "subtitle": "Were the stories of the Sages meant literally?",
+  "minutes": 7,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Taanit 5b",
+      "d": "Jacob our father did not die"
+     },
+     {
+      "h": "Maimonides, Commentary on the Mishnah, Introduction to Chapter Helek",
+      "d": "Those who believe it all"
+     },
+     {
+      "h": "Maimonides, Commentary on the Mishnah, Introduction to Chapter Helek",
+      "d": "Outer and inner"
+     },
+     {
+      "h": "Guide of the Perplexed III:43",
+      "d": "Like poetry"
+     },
+     {
+      "h": "Jerusalem Talmud, Peah 2:4",
+      "d": "One does not learn from aggadot"
+     },
+     {
+      "h": "Ramban, Disputation of Barcelona, 1263 (paraphrase)",
+      "d": "The Barcelona Disputation"
+     },
+     {
+      "h": "Ramban on Genesis 49:33",
+      "d": "Bound in the bond of life"
+     },
+     {
+      "h": "Maharal of Prague, Be'er HaGolah, Fifth Well",
+      "d": "Glittering stones"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "Jacob our father did not die",
+    "q": "\"Jacob our father did not die.\" He said to him: \"Was it for nothing that the eulogisers eulogised, the embalmers embalmed and the buriers buried?\" He said to him: \"I am interpreting a verse.\"",
+    "orig": "יעקב אבינו לא מת. אמר ליה: וכי בכדי ספדו ספדניא וחנטו חנטייא וקברו קברייא? אמר ליה: מקרא אני דורש",
+    "sub": "Taanit 5b",
+    "src": "https://www.sefaria.org/Taanit.5b?lang=bi",
+    "b": "Rav Nahman hears something impossible from Rabbi Yitzhak, and asks what anyone would ask: then was he eulogised, embalmed and buried for nothing?",
+    "b2": "The answer \"I am interpreting a verse\" is a key. Rabbi Yitzhak does not deny the burial. He says that he is doing something else: reading a verse. The verse compares Jacob to his offspring, \"as his offspring are alive, so he is alive\". As long as his children live, his story has not ended. Is this the only way to understand him? The commentary attributed to Rashi reads it literally: Jacob was alive, and those who embalmed him only thought that he had died. The debate about aggadah begins inside the aggadah itself.",
+    "next": "Maimonides saw three kinds of readers around him, and described them without mercy."
+   },
+   {
+    "k": "rishonim",
+    "t": "Those who believe it all",
+    "q": "The first, and it is the majority of those I have seen, whose writings I have seen and of whom I have heard, believe them according to their plain sense, and do not suppose that they have any hidden meaning at all.",
+    "orig": "הראשונה והוא רוב מה שראיתי ואשר ראיתי חבוריו ומה ששמעתי עליו הם מאמינים אותם על פשטם ואין סוברין בהם פירוש נסתר",
+    "sub": "Maimonides, Commentary on the Mishnah, Introduction to Chapter Helek",
+    "src": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1?lang=bi",
+    "b": "The first group is the majority: people who accept every aggadah literally, even when it contradicts reason. Their intention is good, and the result is bad.",
+    "b2": "Maimonides fears that they degrade the very people they wish to honour. One who hears them will say: this nation is foolish. Worse in his eyes is the second group. It, too, reads literally, but in order to mock, and thinks itself wiser than the Sages. Notice what the two have in common: the simple believer and the scoffer read in exactly the same way. It occurred to neither that the Sages knew what a parable is.",
+    "next": "And the third group? It is so small, he says, that it is hard to call it a group."
+   },
+   {
+    "k": "rishonim",
+    "t": "Outer and inner",
+    "q": "Their words have an outer and an inner meaning, and in all the impossible things that they say, they spoke by way of riddle and parable, for this is the way of great sages.",
+    "orig": "שדבריהם יש לו נגלה ונסתר וכי הם בכל מה שאומרים מן הדברים הנמנעים דברו בהם בדרך חידה ומשל כי הוא זה דרך החכמים הגדולים",
+    "sub": "Maimonides, Commentary on the Mishnah, Introduction to Chapter Helek",
+    "src": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1?lang=bi",
+    "b": "One who recognises the greatness of the Sages will assume that they did not speak nonsense. If a thing is impossible, they meant a riddle or a parable.",
+    "b2": "This is a principle of trust: read the sage so that his words are worthy of a sage. Maimonides brings proof from King Solomon, who opened his book with \"to understand a proverb and a figure, the words of the wise and their riddles\". But there is also a danger here. Who decides what is impossible? What seemed impossible to a philosopher in the twelfth century is not necessarily what seems so to us. The rule is right, and using it requires humility.",
+    "next": "And the homilies on verses, which look not like parables but like commentary? In the Guide he has a fine answer."
+   },
+   {
+    "k": "rishonim",
+    "t": "Like poetry",
+    "q": "To them these are like the figures of poetry, and not that this is the meaning of that verse.",
+    "orig": "שהם אצלם כדמות מליצת השיר, לא שהדבר ההוא הוא ענין הפסוק ההוא",
+    "sub": "Guide of the Perplexed III:43",
+    "src": "https://www.sefaria.org/Guide_for_the_Perplexed,_Part_3.43?lang=bi",
+    "b": "The context is the four species and the many homilies about them. Maimonides says: the Sages knew very well that this is not the meaning of the verse. They were writing poetry.",
+    "b2": "Again he describes two mistakes. Some defend the homilies as though they were binding commentary, and some despise them because they are plainly not commentary. Both have missed the genre. One who hears a poem does not ask whether it is correct, but what it says. And this, says Maimonides, was a well-known practice in those days. When a Sage expounds \"do not read it so\", he is not correcting the Torah. He is playing with it in complete seriousness.",
+    "next": "But if aggadah is poetry, can one learn law from it? The Jerusalem Talmud has a short rule."
+   },
+   {
+    "k": "chazal",
+    "t": "One does not learn from aggadot",
+    "q": "One does not learn from the laws, nor from the aggadot, nor from the additions, but only from the Talmud.",
+    "orig": "אין למידין לא מן ההלכות ולא מן ההגדות ולא מן התוספות אלא מן התלמוד",
+    "sub": "Jerusalem Talmud, Peah 2:4",
+    "src": "https://www.sefaria.org/Jerusalem_Talmud_Peah.2.4?lang=bi",
+    "b": "Samuel lists sources from which one does not rule directly, and the aggadot are among them. Only the talmudic discussion decides.",
+    "b2": "The Geonim widened the rule and said that words of aggadah are estimations, to be relied on only as far as they make sense. But notice that the rule also lists laws and additions. The claim is not that aggadah is false, but that it is material and not a ruling. And in practice decisors did more than once learn from aggadah as well. A story can shape what seems right to us, even when it is not a clause in a law.",
+    "next": "Once the question of aggadah's authority became a matter of life and death, before a king."
+   },
+   {
+    "k": "rishonim",
+    "t": "The Barcelona Disputation",
+    "sub": "Ramban, Disputation of Barcelona, 1263 (paraphrase)",
+    "b": "A Jewish convert to Christianity tried to prove from aggadot that the Messiah had already come. Ramban answered that we have three kinds of books: Scripture, in which we all believe; the Talmud, which explains the mitzvot; and midrash, which is like sermons. If one believes in it, good. If one does not, no harm is done.",
+    "b2": "Readers have disagreed ever since about whether he meant it. Some say that this was a tactical answer by a man fighting for his community, since in his commentary on the Torah he treats aggadot with immense respect. Others find criticism of midrashim there too, and see his words as a sincere position. The king, by Ramban's own report, said that he had never seen a man who was in the wrong argue so well. Even so, Ramban was forced to leave Spain.",
+    "next": "And what did Ramban do with \"Jacob our father did not die\", when no opponent stood before him?"
+   },
+   {
+    "k": "rishonim",
+    "t": "Bound in the bond of life",
+    "q": "The meaning of this midrash is that the souls of the righteous are bound in the bond of life.",
+    "orig": "וענין המדרש הזה, כי נפשות הצדיקים צרורות בצרור החיים",
+    "sub": "Ramban on Genesis 49:33",
+    "src": "https://www.sefaria.org/Ramban_on_Genesis.49.33?lang=bi",
+    "b": "First he examines the plain sense: Jacob himself said, \"behold, I am dying\". Then he finds in the midrash a mystery about the life of the soul.",
+    "b2": "He neither throws the aggadah away nor forces it on the verse. He concedes that to Jacob's sons he was dead, and suggests that the midrash speaks of the state of the soul after death, in which the soul of the righteous still \"hovers\" over the body. For Maimonides aggadah is a parable for an idea. For Ramban it is a hint of a hidden reality. Both agree that a reader who stopped at the words themselves has not yet begun.",
+    "next": "Maharal wrote a whole book in defence of the strangest aggadot. He opens with a picture."
+   },
+   {
+    "k": "kabbalah",
+    "t": "Glittering stones",
+    "q": "They look like smooth stones of the brook, like pebbles and stones kept at a distance; but they are stones that glitter like lightning.",
+    "orig": "נראים אבני נחל חלקים, דומים צרורות ואבנים מרוחקים. והמה אבנים נוצצים כברקים",
+    "sub": "Maharal of Prague, Be'er HaGolah, Fifth Well",
+    "src": "https://www.sefaria.org/Be%27er_HaGolah,_Well_5?lang=bi",
+    "b": "From afar the aggadot look like pebbles. One who goes down into the depth of the water discovers that they are gems.",
+    "b2": "In this chapter he explains the travel stories of Rabbah bar bar Hannah: a frog the size of sixty houses, geese dripping with fat. The mockers said that these were old wives' tales. Maharal replies that the strangeness itself is the sign: a sage does not tell of a giant frog for no reason. The odder the story, the more it invites us to ask what it is about. He wrote this at the end of the sixteenth century, when criticism of aggadah came both from outside and from within.",
+    "next": "Between one who believes everything and one who mocks everything, the good reader is the one who asks."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "The first group in Maimonides",
+      "d": "All of it is literal, even the impossible."
+     },
+     {
+      "h": "The second group",
+      "d": "All of it is literal, and so it can be mocked."
+     },
+     {
+      "h": "Maimonides",
+      "d": "The words of the Sages have an outer and an inner meaning, and the impossible things are riddle and parable. Homilies are like poetry."
+     },
+     {
+      "h": "Ramban",
+      "d": "Aggadah does not bind like Scripture and law, and yet one can find a mystery in it (the disputation is paraphrased)."
+     },
+     {
+      "h": "Maharal",
+      "d": "What looks like a plain stone is a gem. Strangeness is an invitation to look deeper."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Does aggadah describe what happened, or what is true?",
+    "b": "Choose an aggadah that once troubled you. What changes when you read it as a poem?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-25",
+  "label": "Shiur 25",
+  "category": "ה",
+  "title": "Torah and science",
+  "subtitle": "What do we do when the words of the Sages do not fit what science knows?",
+  "minutes": 8,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Pesachim 94b",
+      "d": "Their words seem right"
+     },
+     {
+      "h": "Eikhah Rabbah 2:13",
+      "d": "Wisdom among the nations, believe it"
+     },
+     {
+      "h": "Maimonides, Sanctification of the New Month 17:24",
+      "d": "The author does not matter"
+     },
+     {
+      "h": "Guide of the Perplexed III:14",
+      "d": "The sages of those times"
+     },
+     {
+      "h": "Maimonides, Laws of Slaughter 10:13",
+      "d": "Only what the Sages listed"
+     },
+     {
+      "h": "Maharal of Prague, Be'er HaGolah, Sixth Well",
+      "d": "The cause of the cause"
+     },
+     {
+      "h": "Samson Raphael Hirsch, letter on the aggadot of the Sages (paraphrase)",
+      "d": "Masters of religion, not scientists"
+     },
+     {
+      "h": "Rav Kook, Letters (paraphrase)",
+      "d": "The Torah did not come to tell stories"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "Their words seem right",
+    "q": "The Sages of Israel say: by day the sun travels below the firmament, and by night above the firmament. And the sages of the nations say: by day the sun travels below the firmament, and by night below the ground. Rabbi said: their words seem more right than ours.",
+    "orig": "חכמי ישראל אומרים: ביום חמה מהלכת למטה מן הרקיע, ובלילה למעלה מן הרקיע. וחכמי אומות העולם אומרים: ביום חמה מהלכת למטה מן הרקיע, ובלילה למטה מן הקרקע. אמר רבי: ונראין דבריהן מדברינו",
+    "sub": "Pesachim 94b",
+    "src": "https://www.sefaria.org/Pesachim.94b?lang=bi",
+    "b": "Where does the sun go at night? The Sages of Israel said: above the firmament. The sages of the nations said: beneath the earth. And Rabbi Judah the Prince said: they are probably right.",
+    "b2": "He also brings a proof from nature: at night the springs are warm. The proof itself does not hold today, but the method is wonderful. The editor of the Mishnah tests a claim about the world by the world. He does not say \"this is what we received\". Not everyone was pleased: it is reported in the name of Rabbeinu Tam that the sages of the nations won the argument, but the truth is with the Sages of Israel. So already in the Middle Ages there were two ways of reading the same sentence.",
+    "next": "One midrash states a rule: there is one thing that can be learned from everyone, and one that cannot."
+   },
+   {
+    "k": "chazal",
+    "t": "Wisdom among the nations, believe it",
+    "q": "If a person tells you that there is wisdom among the nations, believe it, as it is written (Obadiah 1:8), \"I will destroy the wise out of Edom, and understanding out of the mount of Esau\"; that there is Torah among the nations, do not believe it.",
+    "orig": "אם יאמר לך אדם יש חכמה בגוים, תאמן, הדא הוא דכתיב (עובדיה א, ח): והאבדתי חכמים מאדום ותבונה מהר עשו. יש תורה בגוים, אל תאמן",
+    "sub": "Eikhah Rabbah 2:13",
+    "src": "https://www.sefaria.org/Eikhah_Rabbah.2.13?lang=bi",
+    "b": "Wisdom can be found anywhere, and one should believe a person who says so. Torah is something else.",
+    "b2": "The midrash is expounding hard verses from the time of the destruction, and within the pain it keeps its honesty: there is no reason to deny the wisdom of others. The distinction between \"wisdom\" and \"Torah\" allows a Jew to learn medicine and astronomy from a gentile without feeling that he has betrayed anything. But it also leaves a question: where does the line run? When the Torah seems to speak about nature, is that Torah or wisdom?",
+    "next": "Maimonides took the first half with complete seriousness when he calculated the calendar."
+   },
+   {
+    "k": "rishonim",
+    "t": "The author does not matter",
+    "q": "Since all these matters are established by clear proofs without flaw, which no one can question, we are not concerned about the author, whether prophets composed them or the nations did.",
+    "orig": "ומאחר שכל אלו הדברים בראיות ברורות הם שאין בהם דפי ואי אפשר לאדם להרהר אחריהם, אין חוששין למחבר בין שחברו אותם נביאים בין שחברו אותם האמות",
+    "sub": "Maimonides, Sanctification of the New Month 17:24",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Sanctification_of_the_New_Month.17.24?lang=bi",
+    "b": "Inside a book of law Maimonides admits that his astronomy comes from Greek books. The books of the early sages of Israel on the subject, he says, have not reached us.",
+    "b2": "And he does not apologise. When a thing has been proved by evidence without flaw, it makes no difference who said it, a prophet or a gentile. We rely \"on the proof that was discovered\". This is a revolutionary rule in a book of authority: in matters of nature the authority is the proof and not the person. The reverse follows as well: a claim about nature that has not been proved does not become true because a great person said it.",
+    "next": "What does this say about the words of the Sages themselves? In the Guide he says it openly."
+   },
+   {
+    "k": "rishonim",
+    "t": "The sages of those times",
+    "q": "Do not ask me to make everything they said about astronomy agree with how the matter is, for the mathematical sciences were deficient in those times, and they did not speak of them by way of tradition from the prophets, but as the sages of those generations in those matters.",
+    "orig": "ולא תבקש ממני שיסכים כל מה שזכרוהו מענין התכונה למה שהענין נמצא – כי החכמות הלימודיות היו בזמנים ההם חסרות, ולא דברו בהם על דרך קבלה מן הנביאים, אבל מאשר הם חכמי הדורות ההם בענינים ההם",
+    "sub": "Guide of the Perplexed III:14",
+    "src": "https://www.sefaria.org/Guide_for_the_Perplexed,_Part_3.14?lang=bi",
+    "b": "Do not ask me, writes Maimonides, to reconcile everything the Sages said about astronomy with reality. They spoke as the scholars of their time, not from a tradition of the prophets.",
+    "b2": "But the next sentence restores the balance: if their words can be interpreted so as to agree with what has been proved, that is what befits one who loves truth. Not contempt, but a fair effort, and after it an admission. His son, Rabbi Abraham, continued him sharply: the greatness of the Sages in Torah does not oblige us to accept their words in medicine and nature. His proof is Rabbi, who conceded to the sages of the nations. One who admits the truth is the faithful student.",
+    "next": "Does this mean that the law will change with every discovery? Here Maimonides stops."
+   },
+   {
+    "k": "rishonim",
+    "t": "Only what the Sages listed",
+    "q": "Even though it may appear, by the medical knowledge we have, that some of them are not fatal and that the animal might live with them, you have only what the Sages listed.",
+    "orig": "אף על פי שיראה בדרכי הרפואה שבידינו שמקצתן אינן ממיתין ואפשר שתחיה מהן אין לך אלא מה שמנו חכמים",
+    "sub": "Maimonides, Laws of Slaughter 10:13",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Ritual_Slaughter.10.13?lang=bi",
+    "b": "A terefah is an animal with a fatal defect. And if medicine shows that it could live? Maimonides, himself a physician, says: the law does not move.",
+    "b2": "And he supports this with the verse from the previous shiur, \"according to the Torah that they teach you\". How does the same man who said \"the author does not matter\" say the opposite here? Some explain that these defects were fixed as a legal concept, and not as a medical report to be updated. A law has a life of its own once it is set. Others think that he feared a law that would change with every generation of doctors. Either way, he distinguishes the question of what is true in nature from the question of what binds in law.",
+    "next": "Maharal chose another way entirely: there is no contradiction, because the Sages were not speaking about this at all."
+   },
+   {
+    "k": "kabbalah",
+    "t": "The cause of the cause",
+    "q": "For the Sages did not come to speak of the natural cause, since the natural cause is small and slight, and this is a matter fit for the scholars of nature or for physicians, not for the Sages.",
+    "orig": "כי לא באו חכמים לדבר מן הסבה הטבעית, כי קטון ופחות הסבה הטבעית, כי דבר זה יאות לחכמי הטבע, או לרופאים, לא לחכמים",
+    "sub": "Maharal of Prague, Be'er HaGolah, Sixth Well",
+    "src": "https://www.sefaria.org/Be%27er_HaGolah,_Well_6?lang=bi",
+    "b": "The mockers found in the Sages strange explanations for natural phenomena. Maharal replies: you looked in the wrong place. The natural cause is the business of physicians and researchers.",
+    "b2": "His example is the rainbow. The scholars of nature explained it by light and water, and the Torah says that it is the sign of a covenant. Both are right, for every natural cause has a deeper cause, \"the cause of the cause\". This position grants freedom to both sides: science does not threaten the Torah, and the Torah does not obstruct science. The price is that one must say of every puzzling statement that it did not mean what it seems to, and that is not always convincing.",
+    "next": "In modern times the question became sharper, and the answers more direct."
+   },
+   {
+    "k": "modern",
+    "t": "Masters of religion, not scientists",
+    "sub": "Samson Raphael Hirsch, letter on the aggadot of the Sages (paraphrase)",
+    "b": "The Sages were masters of God's law, who received His Torah and taught it. They were not particularly natural scientists, physicians or astronomers, except as far as they needed to be in order to keep the Torah.",
+    "b2": "Hirsch, the leader of German Orthodoxy in the nineteenth century, added that they cited what was known in their time, as every scholar does. That is no flaw in them, since they did not claim otherwise. He was more afraid of the opposite education: a student who was taught that every sentence about nature in the Talmud came from Sinai will lose everything on the day he discovers one mistake. One who defends too much may lose what is essential.",
+    "next": "And the Torah itself? Does it, too, depend on the world picture of its time?"
+   },
+   {
+    "k": "modern",
+    "t": "The Torah did not come to tell stories",
+    "sub": "Rav Kook, Letters (paraphrase)",
+    "b": "Asked about the evolution of species and the age of the world, Rav Kook replied that we have no need to refute the researchers. Even if they are right, they do not harm the Torah, for the account of creation is in any case among the mysteries of the Torah and not literal.",
+    "b2": "He also noted that theories change, and so there is no point in hurrying to hang faith on them or on their refutation. In other writings he even found beauty in the idea of evolution: a world that rises gradually suits the teachings of Kabbalah better than a world that stands still. The important question is not how long creation took, but what is asked of the one who was created. What a person must know in order to live well, he said, the Torah teaches.",
+    "next": "We have come back to the third shiur: Halevi said that even an eternal world would not destroy his faith. One who knows what he is standing on is not alarmed by a discovery."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Rabbi, in Pesachim",
+      "d": "One can admit that the words of the sages of the nations seem more right than ours."
+     },
+     {
+      "h": "Maimonides",
+      "d": "What has been proved is accepted from anyone, and the Sages' knowledge of nature was the knowledge of their time."
+     },
+     {
+      "h": "Maimonides in law",
+      "d": "And yet the list of fatal defects in animals does not change with medicine."
+     },
+     {
+      "h": "Maharal",
+      "d": "The Sages were not speaking of the natural cause at all, but of the cause of the cause."
+     },
+     {
+      "h": "Rabbi Hirsch and Rav Kook",
+      "d": "The Sages were masters of Torah and not natural scientists, and the Torah does not depend on any scientific theory (paraphrased)."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Did the Sages know nature, or did they know what to ask about it?",
+    "b": "If a statement about nature in the Talmud turns out to be wrong, what does that change in your trust in the Sages, and what does it not change?"
+   }
+  ]
  }
 ]

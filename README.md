@@ -1,6 +1,6 @@
 # מחשבת ישראל
 
-Twenty short shiurim in Jewish thought, in Hebrew and English (`?lang=en`), each a swipeable deck of cards: a quoted source, a short
+Twenty-five short shiurim in Jewish thought, in Hebrew and English (`?lang=en`), each a swipeable deck of cards: a quoted source, a short
 explanation, a line that leads to the next source, and a closing card on where the thinkers disagree.
 
 A static site: `site/` is the finished output, deployed by Cloudflare Workers Builds on every push to `main`
@@ -16,7 +16,7 @@ Append an entry to `site/data/shiurim.json` and its English twin, with the same 
   "minutes": 3, "cards": [ … ] }
 ```
 
-`category` is the stage, א to ד. Cards, in order:
+`category` is the stage, א to ה. Cards, in order:
 
 - `preview`: the map of sources, `pts` = `[{"h": source, "d": card title}]`
 - source cards, `k` = `tanach`, `chazal`, `rishonim`, `kabbalah` or `modern`: `t` title, `q` quotation (leave out for a

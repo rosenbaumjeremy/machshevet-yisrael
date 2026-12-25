@@ -6,17 +6,17 @@ const getJson=f=>fetch(f).then(r=>{if(!r.ok)throw Error(r.status);return r.json(
 const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const UI={
-he:{dir:'rtl',data:HE,title:'מחשבת ישראל',lede:'עשרים שיעורים קצרים. בכל אחד מקורות שעונים זה לזה, ובסופו כרטיס שאומר היכן הם חלוקים.',
+he:{dir:'rtl',data:HE,title:'מחשבת ישראל',lede:'עשרים וחמישה שיעורים קצרים. בכל אחד מקורות שעונים זה לזה, ובסופו כרטיס שאומר היכן הם חלוקים.',
  note:'המקורות הקלאסיים מצוטטים מספריא, ומורה נבוכים בתרגום אבן תיבון. הוגים מודרניים מובאים בפרפרזה ומסומנים כך. לפני הוראה כדאי לבדוק אותם במקור.',
  q:'חיפוש נושא, הוגה או מקור',none:'לא נמצא שיעור מתאים. נסו שם של הוגה או ספר.',min:'דק׳',home:'→ השיעורים',other:'English',otherShort:'EN',otherAria:'Switch to English',
- stage:{'א':'אלוהים, בריאה ותבונה','ב':'תורה, נבואה ומצוות','ג':'בחירה, רע ומידות','ד':'נפש, ישראל וגאולה'},
+ stage:{'א':'אלוהים, בריאה ותבונה','ב':'תורה, נבואה ומצוות','ג':'בחירה, רע ומידות','ד':'נפש, ישראל וגאולה','ה':'תורה וסמכות'},
  tag:{tanach:'מקרא',chazal:'חז"ל',rishonim:'ראשונים',kabbalah:'קבלה, מוסר וחסידות',modern:'העת החדשה',dispute:'המחלוקת',reflect:'למחשבה',preview:'מפת השיעור'},
  save:'שמירה',saved:'נשמר',start:'מתחילים',next:'הבא',prev:'הקודם',nextShiur:'לשיעור הבא',all:'לכל השיעורים',listen:'האזנה',stop:'עצירה',rate:'מהירות ההקראה',smaller:'הקטנת הטקסט',larger:'הגדלת הטקסט',card:'כרטיס',
  fail:'ההקראה לא התחילה במכשיר הזה. ייתכן שחסר קול בעברית. באנדרואיד: הגדרות, נגישות, פלט טקסט לדיבור, ושם להתקין נתוני קול בעברית. באייפון: הגדרות, נגישות, תוכן מוקרא, קולות, עברית.'},
-en:{dir:'ltr',data:EN,title:'Jewish Thought',lede:'Twenty short shiurim. In each, the sources answer one another, and a closing card says where they disagree.',
+en:{dir:'ltr',data:EN,title:'Jewish Thought',lede:'Twenty-five short shiurim. In each, the sources answer one another, and a closing card says where they disagree.',
  note:'Classical sources are quoted from Sefaria with our own English translations, and the Guide of the Perplexed from Ibn Tibbon\'s Hebrew. Modern thinkers are paraphrased and marked as such. Check them against the originals before teaching.',
  q:'Search a topic, thinker or source',none:'No shiur matches. Try the name of a thinker or a book.',min:'min',home:'← All shiurim',other:'עברית',otherShort:'עב',otherAria:'מעבר לעברית',
- stage:{'א':'God, creation and reason','ב':'Torah, prophecy and mitzvot','ג':'Freedom, evil and character','ד':'Soul, Israel and redemption'},
+ stage:{'א':'God, creation and reason','ב':'Torah, prophecy and mitzvot','ג':'Freedom, evil and character','ד':'Soul, Israel and redemption','ה':'Torah and authority'},
  tag:{tanach:'Bible',chazal:'The Sages',rishonim:'Medieval',kabbalah:'Kabbalah, Musar and Hasidism',modern:'Modern',dispute:'The dispute',reflect:'To think about',preview:'Map of the shiur'},
  save:'Save',saved:'Saved',start:'Start reading',next:'Next',prev:'Back',nextShiur:'Next shiur',all:'All shiurim',listen:'Listen',stop:'Stop',rate:'Reading speed',smaller:'Smaller text',larger:'Larger text',card:'Card',
  fail:'Reading aloud could not start on this device. It may have no English voice. On Android: Settings, Accessibility, Text-to-speech output, and install English voice data. On iPhone: Settings, Accessibility, Spoken Content, Voices, English.'}};
