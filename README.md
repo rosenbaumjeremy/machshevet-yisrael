@@ -18,7 +18,7 @@ Append an entry to `site/data/shiurim.json` and its English twin, with the same 
 
 `category` is the stage, א to ו. Cards, in order:
 
-- `preview`: the map of sources, `pts` = `[{"h": source, "d": card title}]`
+- `preview`: the path of the shiur, shown as numbered steps that open their cards, `pts` = `[{"h": source, "d": card title}]`
 - source cards, `k` = `tanach`, `chazal`, `rishonim`, `kabbalah` or `modern`: `t` title, `q` quotation (leave out for a
   paraphrase), `sub` reference, `src` link, `b` explanation, `b2` background and depth, `next` the line leading to the next source
   In the English file `q` is the translation and `orig` the Hebrew.

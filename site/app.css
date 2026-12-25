@@ -62,7 +62,7 @@ button:disabled{opacity:.35;cursor:default}
 .chazal{background:var(--chazal)}.rishonim{background:var(--rishonim)}.kabbalah{background:var(--kabbalah)}.modern{background:var(--modern)}.tanach{background:var(--tanach)}.dispute{background:var(--dispute)}
 .preview,.reflect{background:linear-gradient(200deg,var(--cover),var(--modern))}
 .card .ask{font:500 calc(25px*var(--fs))/1.3 var(--display)}
-.cover{background:linear-gradient(205deg,var(--cover),var(--rishonim) 60%,var(--dispute) 120%);justify-content:flex-end}
+.cover{background:linear-gradient(205deg,var(--cover),var(--rishonim) 60%,var(--dispute) 120%);justify-content:center;align-items:center;text-align:center}
 .cover h2{font-size:clamp(42px,12vw,56px);line-height:1}
 .cover p{font:500 calc(22px*var(--fs))/1.3 var(--display)}
 .controls{display:flex;gap:10px}
@@ -93,3 +93,16 @@ header .lang{display:block;margin-bottom:18px}.meta .lang{min-height:40px;min-wi
 .qt{font-family:var(--display);font-size:1.06em}
 .card .kind{align-self:flex-start;font-size:calc(12.5px*var(--fs));font-weight:700;opacity:.8;margin-bottom:-8px}
 .card .legend{font-size:calc(15px*var(--fs));opacity:.9}
+.cover .tag{align-self:center}
+.cover .legend{border-top:1px solid rgba(255,255,255,.28);padding-top:14px;margin-top:10px;max-width:32ch}
+/* The path of the shiur: numbered steps joined by a line */
+.path{margin:6px 0 0;padding:0;list-style:none}
+.path li{position:relative}
+.path li:not(:last-child)::before{content:"";position:absolute;inset-inline-start:16px;top:42px;bottom:-8px;width:2px;background:rgba(255,255,255,.28)}
+.path button{all:unset;box-sizing:border-box;width:100%;display:flex;gap:14px;align-items:flex-start;padding:8px 0;min-height:44px;cursor:pointer;touch-action:pan-y}
+.path button:focus-visible{outline:2px solid var(--card);outline-offset:2px;border-radius:10px}
+.path .num{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.18);font-weight:800;font-size:16px}
+.path b{display:block;font:500 calc(20px*var(--fs))/1.25 var(--display)}
+.path small{display:block;font-size:calc(14px*var(--fs));line-height:1.35;opacity:.8;margin-top:2px}
+.path button:hover b{text-decoration:underline;text-underline-offset:4px}
+[dir=ltr] .cover h2{font-size:clamp(36px,10.5vw,54px)}.cover p{text-wrap:balance}

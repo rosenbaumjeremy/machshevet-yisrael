@@ -40,12 +40,15 @@ function library(){
     return T.length?`<h2 class="stagehead">${U.stage[s]}</h2><div class="grid">${T.map(([l,i])=>`<a class="tile g${i%4}" href="#${l.id}"><small>${l.label} · ${l.minutes} ${U.min}</small><h3>${esc(l.title)}</h3><p>${esc(l.subtitle)}</p></a>`).join('')}</div>`:''}).join('')||`<p class="note">${U.none}</p>`;
 }
 const pts=a=>`<ul class="pts">${a.map(p=>`<li><b>${esc(p.h)}</b>${rich(p.d)}</li>`).join('')}</ul>`;
+// The second card: numbered steps, each opening its source card. Card 0 is the cover and card 1 this map, so step n is card n+2
+const path=a=>`<ol class="path">${a.map((p,n)=>`<li><button data-go="${n+2}"><span class="num" aria-hidden="true">${n+1}</span><span><b>${esc(p.d)}</b><small>${esc(p.h)}</small></span></button></li>`).join('')}</ol>`;
 function html(c,i){
   if(c.k==='cover')return `<span class="tag">${L.label} · ${U.stage[L.category]}</span><h2>${esc(L.title)}</h2><p>${esc(L.subtitle)}</p><p class="legend">${U.legend}</p>`;
+  if(c.k==='preview')return `<h2>${esc(c.t)}</h2><p>${esc(c.b)}</p>${path(c.pts)}`;
   return `<span class="tag">${U.tag[c.k]}</span><h2>${esc(c.t)}</h2>${!c.q?c.sub?`<small class="kind">${U.para}</small>`:'':c.k==='reflect'?`<p class="ask">${rich(c.q)}</p>`:`<small class="kind">${U.quote}</small><blockquote class="${c.q.length>170?'long':''}">${esc(c.q)}</blockquote>`}${c.orig?`<p class="orig" lang="he" dir="rtl">${esc(c.orig)}</p>`:''}`+
    (c.src?`<a class="src" href="${esc(c.src)}" target="_blank" rel="noopener">${esc(c.sub)} ↗</a>`:c.sub?`<span class="src">${esc(c.sub)}</span>`:'')+
    (c.b?`<p>${rich(c.b)}</p>`:'')+(c.b2?`<p>${rich(c.b2)}</p>`:'')+(c.pts?pts(c.pts):'')+(c.next?`<p class="next">${rich(c.next)}</p>`:'')+
-   (c.k==='preview'?'':`<div class="foot"><span>${esc(L.title)}</span><button class="save" data-i="${i}" aria-pressed="${saved.includes(i)}">${saved.includes(i)?U.saved:U.save}</button></div>`);
+   `<div class="foot"><span>${esc(L.title)}</span><button class="save" data-i="${i}" aria-pressed="${saved.includes(i)}">${saved.includes(i)?U.saved:U.save}</button></div>`;
 }
 function open(l){
   setListening(false);
@@ -85,7 +88,7 @@ $('smaller').onclick=()=>setSize(size-1);$('larger').onclick=()=>setSize(size+1)
 $('prev').onclick=()=>show(cur-1);$('next').onclick=fwd;$('home').onclick=()=>location.hash='all';
 addEventListener('keydown',e=>{if(!deck)return;const f=U.dir==='rtl'?'ArrowLeft':'ArrowRight',b=U.dir==='rtl'?'ArrowRight':'ArrowLeft';if(e.key===f&&cur<deck.length-1)show(cur+1);if(e.key===b)show(cur-1);if(e.key==='Escape')location.hash='all'});
 const st=$('stage');
-st.addEventListener('click',e=>{const s=e.target.closest('.save');if(!s)return;const i=+s.dataset.i;saved=saved.includes(i)?saved.filter(x=>x!==i):[...saved,i];const on=saved.includes(i);s.setAttribute('aria-pressed',on);s.textContent=on?U.saved:U.save;put('mi-saved-'+L.id,saved)});
+st.addEventListener('click',e=>{const go=e.target.closest('[data-go]');if(go){if(!(e.detail&&lock==='x'))show(+go.dataset.go);return}const s=e.target.closest('.save');if(!s)return;const i=+s.dataset.i;saved=saved.includes(i)?saved.filter(x=>x!==i):[...saved,i];const on=saved.includes(i);s.setAttribute('aria-pressed',on);s.textContent=on?U.saved:U.save;put('mi-saved-'+L.id,saved)});
 let sx=null,sy=0,lock=null;
 const down=(x,y)=>{sx=x;sy=y;lock=null},move=(x,y,e)=>{if(sx===null)return;const dx=x-sx,dy=y-sy;if(!lock&&(Math.abs(dx)>8||Math.abs(dy)>8))lock=Math.abs(dx)>Math.abs(dy)?'x':'y';if(lock!=='x')return;if(e.cancelable)e.preventDefault();const c=cards[cur];c.style.transition='none';c.style.transform=`translateX(${dx}px) rotate(${dx/30}deg)`},
 up=x=>{if(sx===null)return;const dx=x-sx,h=lock==='x',c=cards[cur];c.style.transition=c.style.transform='';sx=null;if(h&&Math.abs(dx)>60){if((dx<0)===(U.dir==='rtl'))show(cur-1);else if(cur<deck.length-1)show(cur+1)}};
@@ -130,8 +133,8 @@ function speak(g){
 }
 function readFrom(i){
   const g=++gen;segs=[];segAt=i;
-  cards[cur].querySelectorAll('h2,blockquote,.src,p:not(.orig),.pts li').forEach(el=>{
-    const b=el.matches('li')&&el.querySelector('b'),t=b?b.textContent+': '+el.textContent.slice(b.textContent.length):el.textContent;
+  cards[cur].querySelectorAll('h2,blockquote,.src,p:not(.orig),.pts li,.path li').forEach(el=>{
+    const b=el.matches('li')&&el.querySelector('b'),t=b?b.textContent+': '+(el.querySelector('small')?.textContent??el.textContent.slice(b.textContent.length)):el.textContent;
     chunks(t).forEach(t=>segs.push({el,t}))});
   if(TTS.speaking||TTS.pending){TTS.cancel();setTimeout(()=>speak(g),80)}else speak(g);   // the first start must stay inside the tap on iPhone
 }
