@@ -61,7 +61,7 @@ button:disabled{opacity:.35;cursor:default}
 .save[aria-pressed=true]{background:var(--card);color:#1d1724}
 .chazal{background:var(--chazal)}.rishonim{background:var(--rishonim)}.kabbalah{background:var(--kabbalah)}.modern{background:var(--modern)}.tanach{background:var(--tanach)}.dispute{background:var(--dispute)}
 .preview,.reflect{background:linear-gradient(200deg,var(--cover),var(--modern))}
-.reflect blockquote{font-size:calc(25px*var(--fs));line-height:1.3}
+.card .ask{font:500 calc(25px*var(--fs))/1.3 var(--display)}
 .cover{background:linear-gradient(205deg,var(--cover),var(--rishonim) 60%,var(--dispute) 120%);justify-content:flex-end}
 .cover h2{font-size:clamp(42px,12vw,56px);line-height:1}
 .cover p{font:500 calc(22px*var(--fs))/1.3 var(--display)}
@@ -88,3 +88,8 @@ header .lang{display:block;margin-bottom:18px}.meta .lang{min-height:40px;min-wi
 [dir=ltr] .past{transform:translateX(-110%) rotate(-6deg)}[dir=ltr] .ahead{transform:translateX(110%) rotate(6deg)}
 [dir=ltr] .tile h3{font-size:26px}
 @media(max-width:480px){[dir=ltr] .tile h3{font-size:22px!important;hyphens:auto}}
+/* What is quoted and what is not: a source's own words are always in italics */
+.card blockquote,.card .orig,.qt{font-style:italic;font-synthesis:style weight}
+.qt{font-family:var(--display);font-size:1.06em}
+.card .kind{align-self:flex-start;font-size:calc(12.5px*var(--fs));font-weight:700;opacity:.8;margin-bottom:-8px}
+.card .legend{font-size:calc(15px*var(--fs));opacity:.9}

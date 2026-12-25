@@ -7,19 +7,25 @@ const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const UI={
 he:{dir:'rtl',data:HE,title:'מחשבת ישראל',lede:'שלושים שיעורים קצרים. בכל אחד מקורות שעונים זה לזה, ובסופו כרטיס שאומר היכן הם חלוקים.',
- note:'המקורות הקלאסיים מצוטטים מספריא, ומורה נבוכים בתרגום אבן תיבון. הוגים מודרניים מובאים בפרפרזה ומסומנים כך. לפני הוראה כדאי לבדוק אותם במקור.',
+ legend:'<i class="qt">"כתב נטוי"</i> הוא לשון המקור. כל השאר הוא הסבר שלנו.',quote:'לשון המקור',para:'פרפרזה, לא ציטוט',
+ note:'כתב נטוי הוא לשון המקור, וכל השאר הוא הסבר שלנו. המקורות הקלאסיים מצוטטים מספריא, ומורה נבוכים בתרגום אבן תיבון. הוגים מודרניים מובאים בפרפרזה ומסומנים כך. לפני הוראה כדאי לבדוק אותם במקור.',
  q:'חיפוש נושא, הוגה או מקור',none:'לא נמצא שיעור מתאים. נסו שם של הוגה או ספר.',min:'דק׳',home:'→ השיעורים',other:'English',otherShort:'EN',otherAria:'Switch to English',
  stage:{'א':'אלוהים, בריאה ותבונה','ב':'תורה, נבואה ומצוות','ג':'בחירה, רע ומידות','ד':'נפש, ישראל וגאולה','ה':'תורה וסמכות','ו':'עבודת ה\' וחיי המעשה'},
  tag:{tanach:'מקרא',chazal:'חז"ל',rishonim:'ראשונים',kabbalah:'קבלה, מוסר וחסידות',modern:'העת החדשה',dispute:'המחלוקת',reflect:'למחשבה',preview:'מפת השיעור'},
  save:'שמירה',saved:'נשמר',start:'מתחילים',next:'הבא',prev:'הקודם',nextShiur:'לשיעור הבא',all:'לכל השיעורים',listen:'האזנה',stop:'עצירה',rate:'מהירות ההקראה',smaller:'הקטנת הטקסט',larger:'הגדלת הטקסט',card:'כרטיס',
  fail:'ההקראה לא התחילה במכשיר הזה. ייתכן שחסר קול בעברית. באנדרואיד: הגדרות, נגישות, פלט טקסט לדיבור, ושם להתקין נתוני קול בעברית. באייפון: הגדרות, נגישות, תוכן מוקרא, קולות, עברית.'},
 en:{dir:'ltr',data:EN,title:'Jewish Thought',lede:'Thirty short shiurim. In each, the sources answer one another, and a closing card says where they disagree.',
- note:'Classical sources are quoted from Sefaria with our own English translations, and the Guide of the Perplexed from Ibn Tibbon\'s Hebrew. Modern thinkers are paraphrased and marked as such. Check them against the originals before teaching.',
+ legend:'<i class="qt">"Words in italics"</i> are the source\'s own, in our translation. Everything else is our explanation.',quote:'Quotation',para:'Paraphrase, not a quotation',
+ note:'Words in italics are the source\'s own, and everything else is our explanation. Classical sources are quoted from Sefaria with our own English translations, and the Guide of the Perplexed from Ibn Tibbon\'s Hebrew. Modern thinkers are paraphrased and marked as such. Check them against the originals before teaching.',
  q:'Search a topic, thinker or source',none:'No shiur matches. Try the name of a thinker or a book.',min:'min',home:'← All shiurim',other:'עברית',otherShort:'עב',otherAria:'מעבר לעברית',
  stage:{'א':'God, creation and reason','ב':'Torah, prophecy and mitzvot','ג':'Freedom, evil and character','ד':'Soul, Israel and redemption','ה':'Torah and authority','ו':'Serving God in practice'},
  tag:{tanach:'Bible',chazal:'The Sages',rishonim:'Medieval',kabbalah:'Kabbalah, Musar and Hasidism',modern:'Modern',dispute:'The dispute',reflect:'To think about',preview:'Map of the shiur'},
  save:'Save',saved:'Saved',start:'Start reading',next:'Next',prev:'Back',nextShiur:'Next shiur',all:'All shiurim',listen:'Listen',stop:'Stop',rate:'Reading speed',smaller:'Smaller text',larger:'Larger text',card:'Card',
  fail:'Reading aloud could not start on this device. It may have no English voice. On Android: Settings, Accessibility, Text-to-speech output, and install English voice data. On iPhone: Settings, Accessibility, Spoken Content, Voices, English.'}};
+// A source's own words, in double quotation marks, are set in italics. Our own phrases use ‘single’ marks. Letters like ה or ש may stand
+// before an opening mark in Hebrew, and the mark inside an abbreviation (רמב"ם) is not a quotation.
+const QUOTE=/(^|[\s(\[–—\-\/:])([ושהבלכמ]{0,4})"([^"\s](?:[^"]|"(?=[א-ת]))*?)"(?=[\s.,;:?!)\]–—\-]|$)/g;
+const rich=s=>{let o='',at=0;for(const m of String(s).matchAll(QUOTE)){const i=m.index+m[1].length+m[2].length;o+=esc(s.slice(at,i))+`<i class="qt">${esc('"'+m[3]+'"')}</i>`;at=m.index+m[0].length}return o+esc(s.slice(at))};
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const norm=s=>s.replace(/["'״׳]/g,'').toLowerCase();
 const index=()=>hay=D.map(l=>norm([l.title,l.subtitle,l.label,...l.cards.flatMap(c=>[c.t,c.sub||'',...(c.pts||[]).map(p=>p.h)])].join(' ')));
@@ -33,12 +39,12 @@ function library(){
     const T=D.map((l,i)=>[l,i]).filter(([l,i])=>l.category===s&&hay[i].includes(q));
     return T.length?`<h2 class="stagehead">${U.stage[s]}</h2><div class="grid">${T.map(([l,i])=>`<a class="tile g${i%4}" href="#${l.id}"><small>${l.label} · ${l.minutes} ${U.min}</small><h3>${esc(l.title)}</h3><p>${esc(l.subtitle)}</p></a>`).join('')}</div>`:''}).join('')||`<p class="note">${U.none}</p>`;
 }
-const pts=a=>`<ul class="pts">${a.map(p=>`<li><b>${esc(p.h)}</b>${esc(p.d)}</li>`).join('')}</ul>`;
+const pts=a=>`<ul class="pts">${a.map(p=>`<li><b>${esc(p.h)}</b>${rich(p.d)}</li>`).join('')}</ul>`;
 function html(c,i){
-  if(c.k==='cover')return `<span class="tag">${L.label} · ${U.stage[L.category]}</span><h2>${esc(L.title)}</h2><p>${esc(L.subtitle)}</p>`;
-  return `<span class="tag">${U.tag[c.k]}</span><h2>${esc(c.t)}</h2>${c.q?`<blockquote class="${c.q.length>170?'long':''}">${esc(c.q)}</blockquote>`:''}${c.orig?`<p class="orig" lang="he" dir="rtl">${esc(c.orig)}</p>`:''}`+
+  if(c.k==='cover')return `<span class="tag">${L.label} · ${U.stage[L.category]}</span><h2>${esc(L.title)}</h2><p>${esc(L.subtitle)}</p><p class="legend">${U.legend}</p>`;
+  return `<span class="tag">${U.tag[c.k]}</span><h2>${esc(c.t)}</h2>${!c.q?c.sub?`<small class="kind">${U.para}</small>`:'':c.k==='reflect'?`<p class="ask">${rich(c.q)}</p>`:`<small class="kind">${U.quote}</small><blockquote class="${c.q.length>170?'long':''}">${esc(c.q)}</blockquote>`}${c.orig?`<p class="orig" lang="he" dir="rtl">${esc(c.orig)}</p>`:''}`+
    (c.src?`<a class="src" href="${esc(c.src)}" target="_blank" rel="noopener">${esc(c.sub)} ↗</a>`:c.sub?`<span class="src">${esc(c.sub)}</span>`:'')+
-   (c.b?`<p>${esc(c.b)}</p>`:'')+(c.b2?`<p>${esc(c.b2)}</p>`:'')+(c.pts?pts(c.pts):'')+(c.next?`<p class="next">${esc(c.next)}</p>`:'')+
+   (c.b?`<p>${rich(c.b)}</p>`:'')+(c.b2?`<p>${rich(c.b2)}</p>`:'')+(c.pts?pts(c.pts):'')+(c.next?`<p class="next">${rich(c.next)}</p>`:'')+
    (c.k==='preview'?'':`<div class="foot"><span>${esc(L.title)}</span><button class="save" data-i="${i}" aria-pressed="${saved.includes(i)}">${saved.includes(i)?U.saved:U.save}</button></div>`);
 }
 function open(l){

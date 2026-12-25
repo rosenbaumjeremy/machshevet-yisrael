@@ -43,3 +43,8 @@ list. The manifest and icons let the site be added to a phone's home screen.
 ```
 python -m http.server 8150 --directory site
 ```
+
+## Quotations
+
+Double quotation marks are only for a source's own words: the site sets them in italics. Use ‘single’ marks for our own phrases,
+imagined speech and terms. A card with a reference but no `q` is shown as a paraphrase.
