@@ -87,4 +87,4 @@ header .lang{display:block;margin-bottom:18px}.meta .lang{min-height:40px;min-wi
 .card .orig{font:500 calc(16.5px*var(--fs))/1.5 var(--display);opacity:.85}
 [dir=ltr] .past{transform:translateX(-110%) rotate(-6deg)}[dir=ltr] .ahead{transform:translateX(110%) rotate(6deg)}
 [dir=ltr] .tile h3{font-size:26px}
-@media(max-width:480px){[dir=ltr] .tile h3{font-size:22px!important}}
+@media(max-width:480px){[dir=ltr] .tile h3{font-size:22px!important;hyphens:auto}}

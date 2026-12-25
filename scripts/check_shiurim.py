@@ -15,7 +15,7 @@ for n, s in enumerate(shiurim):
     ids.add(w)
     for k in ("id", "label", "category", "title", "subtitle", "minutes", "cards"):
         if not s.get(k): errors.append(f"{w}: '{k}' missing")
-    if s.get("category") not in {"א", "ב", "ג", "ד", "ה"}: errors.append(f"{w}: category must be א-ה")
+    if s.get("category") not in {"א", "ב", "ג", "ד", "ה", "ו"}: errors.append(f"{w}: category must be א-ו")
     kinds = [c.get("k") for c in s["cards"]]
     if kinds[0] != "preview" or kinds[-2:] != ["dispute", "reflect"]:
         errors.append(f"{w}: must open with preview and end with dispute, reflect")

@@ -3354,5 +3354,846 @@
     "b": "If a statement about nature in the Talmud turns out to be wrong, what does that change in your trust in the Sages, and what does it not change?"
    }
   ]
+ },
+ {
+  "id": "shiur-26",
+  "label": "Shiur 26",
+  "category": "ו",
+  "title": "Love and awe",
+  "subtitle": "Can one love the One of whom one stands in awe?",
+  "minutes": 7,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Sifrei Deuteronomy 32",
+      "d": "Only here do they meet"
+     },
+     {
+      "h": "Jerusalem Talmud, Berakhot 9:5",
+      "d": "Two guards"
+     },
+     {
+      "h": "Sotah 31a",
+      "d": "One from love and one from fear"
+     },
+     {
+      "h": "Maimonides, Foundations of the Torah 2:2",
+      "d": "At once he loves"
+     },
+     {
+      "h": "Moshe Chaim Luzzatto, Mesillat Yesharim, chapter 24",
+      "d": "Two fears"
+     },
+     {
+      "h": "Shneur Zalman of Liadi, Tanya, Likkutei Amarim, chapter 41",
+      "d": "The beginning of service"
+     },
+     {
+      "h": "Joseph B. Soloveitchik, And From There You Shall Seek (paraphrase)",
+      "d": "Running and returning"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "Only here do they meet",
+    "q": "There is no love in the place of fear, or fear in the place of love, except in relation to God alone.",
+    "orig": "שאין לך אהבה במקום יראה ויראה במקום אהבה אלא במדת מקום בלבד",
+    "sub": "Sifrei Deuteronomy 32",
+    "src": "https://www.sefaria.org/Sifrei_Devarim.32?lang=bi",
+    "b": "Among human beings, says Sifrei, one who fears another keeps away from him when he can. Only in relation to God do the two feelings live together.",
+    "b2": "Sifrei opens with another point: Scripture \"distinguished between one who acts from love and one who acts from fear\", and the reward of the one who loves is doubled. Love, then, is preferable. But at once it adds this surprising sentence. The Torah itself commands both: \"you shall love the Lord your God\" in chapter 6, and \"you shall fear the Lord your God\" a few verses later. If both are commanded, we have to understand how one heart holds them.",
+    "next": "The Jerusalem Talmud explains what each of them is for."
+   },
+   {
+    "k": "chazal",
+    "t": "Two guards",
+    "q": "Act out of love and act out of fear. Act out of love, so that if you come to hate, know that you love, and one who loves does not hate. Act out of fear, so that if you come to kick, know that you fear, and one who fears does not kick.",
+    "orig": "עשה מאהבה ועשה מיראה. עשה מאהבה שאם באת לשנוא דע כי אתה אוהב ואין אוהב שונא. עשה מיראה שאם באת לבעוט דע שאתה ירא. ואין ירא מבעט",
+    "sub": "Jerusalem Talmud, Berakhot 9:5",
+    "src": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.5?lang=bi",
+    "b": "There are days when a person is angry with God, and days when he treats Him lightly. Against each such day the Jerusalem Talmud posts a different guard.",
+    "b2": "This is fine psychology. One who has only love may feel too much at home, until he permits himself everything. One who has only fear may one day come to hate. The Jerusalem Talmud goes on to list seven kinds of \"Pharisees\", people who display their piety or keep accounts with God, a mitzvah against a debt. And it ends by saying that none is as beloved as the Pharisee of love, like Abraham. Both are needed, and yet one of them is loved more.",
+    "next": "The Babylonian Talmud states this preference openly, and then tells a story that softens it."
+   },
+   {
+    "k": "chazal",
+    "t": "One from love and one from fear",
+    "q": "He said to them: You are both completely righteous scholars; one from love, and one from fear.",
+    "orig": "אמר להו: תרוייכו רבנן צדיקי גמורי אתון. מר מאהבה, ומר מיראה",
+    "sub": "Sotah 31a",
+    "src": "https://www.sefaria.org/Sotah.31a?lang=bi",
+    "b": "\"Greater is one who acts from love than one who acts from fear\", said Rabbi Shimon ben Elazar. But two students of Rava had dreams, each hearing a different verse, and Rava told them: you are both completely righteous.",
+    "b2": "One was read in his dream \"how great is Your goodness, which You have hidden for those who fear You\", and the other \"let all who take refuge in You rejoice ... those who love Your name\". Rava did not rank them. He recognised the nature of each. A possibility opens here that was not in the Sifrei: perhaps love and fear are not only rungs on one ladder, but also two types of person. Some live from closeness and some from reverence, and God finds them both.",
+    "next": "And how does one get there? Maimonides gives a simple instruction: go outside and look."
+   },
+   {
+    "k": "rishonim",
+    "t": "At once he loves",
+    "q": "When a person contemplates His wondrous and great works and creatures, and sees in them His wisdom, which has no measure and no end, at once he loves, praises and glorifies, and longs with a great longing to know the great Name, as David said, \"my soul thirsts for God, for the living God\". And when he considers these same things, at once he draws back and is afraid, and knows that he is a small, lowly and dark creature, standing with slight and meagre understanding before the One whose knowledge is perfect.",
+    "orig": "בשעה שיתבונן האדם במעשיו וברואיו הנפלאים הגדולים ויראה מהן חכמתו שאין לה ערך ולא קץ מיד הוא אוהב ומשבח ומפאר ומתאוה תאוה גדולה לידע השם הגדול. כמו שאמר דוד (תהילים מב ג) \"צמאה נפשי לאלהים לאל חי\". וכשמחשב בדברים האלו עצמן מיד הוא נרתע לאחוריו ויפחד ויודע שהוא בריה קטנה שפלה אפלה עומדת בדעת קלה מעוטה לפני תמים דעות",
+    "sub": "Maimonides, Foundations of the Torah 2:2",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Foundations_of_the_Torah.2.2?lang=bi",
+    "b": "The same look at the stars gives birth to two movements. First a fierce desire to know, and after it a recoil: who am I before all this?",
+    "b2": "The two commandments, which looked like opposites, are for Maimonides two moments of one experience. Notice the order: love is first, and awe comes \"when he considers these same things\". And notice what is missing. There is no punishment here and no dread of it. Awe is the smallness a person feels before something vast and beautiful. That is why, for him, the study of nature is a gate to the service of God. One who learns how the world is built falls in love with the One who made it.",
+    "next": "But most people, when they hear the word \"fear\", think of being afraid. Luzzatto separates the two."
+   },
+   {
+    "k": "kabbalah",
+    "t": "Two fears",
+    "q": "The second kind is awe of God's exaltedness: that a person keeps away from sins and does not commit them because of His great honour.",
+    "orig": "המין השני הוא יראת הרוממות, והוא שהאדם ירחק מן החטאים, ולא יעשה מפני כבודו הגדול",
+    "sub": "Moshe Chaim Luzzatto, Mesillat Yesharim, chapter 24",
+    "src": "https://www.sefaria.org/Mesillat_Yesharim.24?lang=bi",
+    "b": "Some hold back from sin because they are afraid for themselves. Others hold back because they would be ashamed to do such a thing before One whom they love and honour.",
+    "b2": "Of the first kind Luzzatto says that it is very easy, \"for every person loves himself\". Fear of punishment is really self-love. The second kind is hard, and requires long reflection, because God's exaltedness is not tangible to us. This distinction changes the whole debate. If fear means being afraid, love is far better. If it means reverence, it is almost love.",
+    "next": "Then where does one begin? Rabbi Shneur Zalman of Liadi, founder of Chabad Hasidism, answers against expectation."
+   },
+   {
+    "k": "kabbalah",
+    "t": "The beginning of service",
+    "q": "It is not enough to arouse love alone for \"do good\"; at the least one must first arouse the natural fear that is hidden in the heart of all Israel.",
+    "orig": "לא די לעורר האהבה לבדה ל״ועשה טוב״, ולפחות צריך לעורר תחלה היראה הטבעית המסותרת בלב כל ישראל",
+    "sub": "Shneur Zalman of Liadi, Tanya, Likkutei Amarim, chapter 41",
+    "src": "https://www.sefaria.org/Tanya,_Part_I;_Likkutei_Amarim.41?lang=bi",
+    "b": "We would expect Hasidism, a teaching of joy, to begin with love. The Tanya says the opposite: \"the beginning, essence and root of service\" is fear.",
+    "b2": "Fear leads a person to turn away from evil, and love leads him to do good. Then why is love not enough even for good deeds? The Tanya asks first for the acceptance of God's kingship. One can understand it this way: without a yoke, a person does only what he enjoys. A servant acts even when he has no desire to. But notice the word \"hidden\". One need not produce fear from nothing. It is already in the heart, and the work is to wake it. Maimonides began with a love born of looking at the world. The Tanya begins with a loyalty that came before any look.",
+    "next": "In the twentieth century Rabbi Soloveitchik returned to Maimonides, and found a whole story inside the two movements."
+   },
+   {
+    "k": "modern",
+    "t": "Running and returning",
+    "sub": "Joseph B. Soloveitchik, And From There You Shall Seek (paraphrase)",
+    "b": "A person runs toward God out of longing, and draws back from Him out of dread. He cannot stay far away, and he cannot stand too close.",
+    "b2": "This movement, back and forth, is religious life itself and not a fault in it. But it is not the end of the road. Rabbi Soloveitchik describes a level at which fear is tempered into love, and a person cleaves to God in freedom, as though God's will had become his own. Those who know this from family life will understand: between parent and child, too, there is closeness and there is distance, and growing up cancels neither.",
+    "next": "We opened by asking whether the two feelings can live together. Perhaps they do not live together but alternate, like breathing."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Sifrei and Sotah",
+      "d": "Love is greater than fear."
+     },
+     {
+      "h": "The Jerusalem Talmud",
+      "d": "Both are needed: love guards against hatred, and fear against contempt."
+     },
+     {
+      "h": "Maimonides",
+      "d": "Both are born from one contemplation of the world, and love comes first."
+     },
+     {
+      "h": "Luzzatto",
+      "d": "There are two fears. Fear of punishment is easy and small, and awe of God's greatness is the high level."
+     },
+     {
+      "h": "Tanya",
+      "d": "Fear is the beginning and root of service, and without it one cannot start."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Is awe a stage on the way to love, or does it remain even afterwards?",
+    "b": "What brings you to do the right thing on a day when you have no desire to: love, respect or fear?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-27",
+  "label": "Shiur 27",
+  "category": "ו",
+  "title": "Trust and effort",
+  "subtitle": "If everything is in the hands of Heaven, why work?",
+  "minutes": 8,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Berakhot 35b",
+      "d": "What will become of the Torah"
+     },
+     {
+      "h": "Pesachim 64b",
+      "d": "Does one rely on a miracle"
+     },
+     {
+      "h": "Bachya ibn Pakuda, Duties of the Heart, Gate of Trust, chapter 4",
+      "d": "To plough and to trust"
+     },
+     {
+      "h": "Maimonides, Commentary on Mishnah Pesachim 4:9",
+      "d": "The illness of hunger"
+     },
+     {
+      "h": "Ramban on Leviticus 26:11",
+      "d": "They took to medicine"
+     },
+     {
+      "h": "Derashot HaRan, Tenth Discourse",
+      "d": "Who gives you strength"
+     },
+     {
+      "h": "Moshe Chaim Luzzatto, Mesillat Yesharim, chapter 21",
+      "d": "A tax"
+     },
+     {
+      "h": "The Chazon Ish, Faith and Trust (paraphrase)",
+      "d": "Trust is not a forecast"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "What will become of the Torah",
+    "q": "\"Conduct yourself in them by the way of the world\": these are the words of Rabbi Ishmael. Rabbi Shimon bar Yochai says: Can it be that a person ploughs at ploughing time, sows at sowing time, reaps at reaping time, threshes at threshing time and winnows when there is wind? What will become of the Torah?",
+    "orig": "הנהג בהן מנהג דרך ארץ, דברי רבי ישמעאל. רבי שמעון בן יוחאי אומר: אפשר אדם חורש בשעת חרישה, וזורע בשעת זריעה, וקוצר בשעת קצירה, ודש בשעת דישה, וזורה בשעת הרוח, תורה מה תהא עליה",
+    "sub": "Berakhot 35b",
+    "src": "https://www.sefaria.org/Berakhot.35b?lang=bi",
+    "b": "Two Sages read one verse, \"you shall gather your grain\". Rabbi Ishmael hears in it a permission and even an instruction: work. Rabbi Shimon hears in it a curse: this is what happens when people do not do God's will.",
+    "b2": "Rabbi Shimon is not lazy. He fears that the field will swallow life, and elsewhere it is told that he came out of the cave and found it hard to understand people who plough and sow. Abaye sums up the debate without a theoretical decision, only from experience: \"many did as Rabbi Ishmael and it succeeded; as Rabbi Shimon bar Yochai, and it did not succeed\". There are rare individuals who can live like that. A whole society cannot.",
+    "next": "The question returns sharply in the Temple: may one build on a miracle?"
+   },
+   {
+    "k": "chazal",
+    "t": "Does one rely on a miracle",
+    "q": "Abaye said: we learned \"they were locked\"; as many as entered, entered, and we rely on a miracle. Rava said: we learned \"they lock\", and we do not rely on a miracle.",
+    "orig": "אביי אמר: ננעלו תנן, כמה דעיילו מעלו, וסמכינן אניסא. רבא אמר: נועלין תנן, ולא סמכינן אניסא",
+    "sub": "Pesachim 64b",
+    "src": "https://www.sefaria.org/Pesachim.64b?lang=bi",
+    "b": "On the eve of Passover crowds pressed into the Temple court. Did the doors lock by themselves, or did someone have to lock them? Abaye: they were locked, and we rely on a miracle. Rava: they lock them, and we do not rely.",
+    "b2": "The dispute hangs on a letter or two, but it stands at the heart of this shiur. Even Abaye is speaking of the Temple, a place where miracles were common, and not of a busy street. And elsewhere, in Tractate Shabbat, Rabbi Yannai tells everyone: do not stand in a place of danger and say that a miracle will be done for you. Perhaps it will not. And if it is, it will be deducted from your merits. One whose faith is strong does not put God to the test.",
+    "next": "So one must act. But what does one who trusts think while he is acting? Bachya ibn Pakuda wrote a whole gate about this."
+   },
+   {
+    "k": "rishonim",
+    "t": "To plough and to trust",
+    "q": "To plough it, to clear it of thorns, to sow it, and to water it if water is at hand; and he should trust in the Creator to make it fruitful and guard it from mishaps, and its yield will increase.",
+    "orig": "לחרש אותה ולנקותה מן הקוצים ולזרעה ולהשקותה אם יזדמנו לו מים ויבטח על הבורא יתברך להפרותה ולשמרה מן הפגעים ותרבה תבואתה",
+    "sub": "Bachya ibn Pakuda, Duties of the Heart, Gate of Trust, chapter 4",
+    "src": "https://www.sefaria.org/Duties_of_the_Heart,_Fourth_Treatise_on_Trust.4?lang=bi",
+    "b": "The farmer who trusts looks exactly like the farmer who does not. He ploughs, weeds, sows and waters. The whole difference is inside.",
+    "b2": "Bachya adds that he has no right to leave the field unworked and say that God will make it grow without seed. But if his living came through a certain business, let him not trust in the business. God can bring it another way. What does one gain from all this? Not more money but quiet: \"the rest of soul of one who trusts\". Such a person does not flatter the rich and is not terrified by loss. Trust does not replace work. It replaces worry.",
+    "next": "Maimonides took the same principle into the sickroom, and sharply."
+   },
+   {
+    "k": "rishonim",
+    "t": "The illness of hunger",
+    "q": "Just as I thank God when I eat, for providing me with something to satisfy me and remove my hunger, so that I live and endure, so I shall thank Him for providing me with a medicine that heals my illness, when I am healed by it.",
+    "orig": "כאשר נודה לשם בעת האכילה שהמציא לי מה שישביע אותי ויסיר רעבתנותי ואחיה ואתקיים כן אודה לו שהמציא לי רפואה ירפא חליי כשאתרפא ממנו",
+    "sub": "Maimonides, Commentary on Mishnah Pesachim 4:9",
+    "src": "https://www.sefaria.org/Rambam_on_Mishnah_Pesachim.4.9?lang=bi",
+    "b": "The Talmud relates that King Hezekiah hid away a book of remedies, and was praised for it. Some explained: so that the sick would trust in God and not in doctors. Maimonides, a physician, is furious.",
+    "b2": "By that logic, he says, a hungry man who goes to bread has also despaired of God, since hunger is an illness and bread its medicine. But we give thanks for bread, and so we give thanks for medicine. In his view the book was hidden because it held worthless cures or because people misused it. The point is deep: there is not one area in which nature acts and another in which God does. One who gives thanks for the medicine does not trust less.",
+    "next": "Ramban, also a physician, read it differently, and dreamed of a world in which doctors would not be needed."
+   },
+   {
+    "k": "rishonim",
+    "t": "They took to medicine",
+    "q": "What share have doctors in the house of those who do God's will, after He promised, \"He will bless your bread and your water, and I will remove illness from your midst\"?",
+    "orig": "ומה חלק לרופאים בבית עושי רצון השם אחר שהבטיח \"וברך את לחמך ואת מימיך והסרתי מחלה מקרבך\"",
+    "sub": "Ramban on Leviticus 26:11",
+    "src": "https://www.sefaria.org/Ramban_on_Leviticus.26.11?lang=bi",
+    "b": "This is the famous sentence. In a nation that was whole, in the time of prophecy, one who fell ill asked the prophet what he had done wrong, and not the doctor what to take.",
+    "b2": "But do not stop here, for Ramban does not. People \"took to medicine\", and God \"left them to the accidents of nature\". So the doctor is permitted to heal, and may not refuse out of fear or because the Lord is the healer. And the Torah, he writes, does not build its laws on miracles. Ramban himself practised medicine, and in another work wrote that a doctor is commanded to heal. The dream of another world is not an instruction to today's patient. One who is ill goes to a doctor.",
+    "next": "Ran has an answer that honours both God and the hand that did the work."
+   },
+   {
+    "k": "rishonim",
+    "t": "Who gives you strength",
+    "q": "Although your power makes this wealth, remember the One who gives that power.",
+    "orig": "כי עם היות שכחך עושה את החיל הזה תזכור נותן הכח ההוא",
+    "sub": "Derashot HaRan, Tenth Discourse",
+    "src": "https://www.sefaria.org/Derashot_HaRan.10?lang=bi",
+    "b": "The Torah warns against \"my power and the might of my hand made me this wealth\". Ran notices that it does not say that this is false.",
+    "b2": "Had it wanted to deny the human share, it would have said \"the Lord gives you wealth\". It says \"who gives you power to make wealth\". People really are gifted, says Ran, one in wisdom and another in business, and the gift is a true cause of success. The mistake is not pride in the deed but forgetting its source. This is a healthy reading: it allows a person to say \"I did it\" and \"thank you\" in the same breath.",
+    "next": "Luzzatto thinks that even this gives a person too much."
+   },
+   {
+    "k": "kabbalah",
+    "t": "A tax",
+    "q": "It is not that effort is what helps, but that effort is compulsory; and once one has made an effort, he has fulfilled his obligation.",
+    "orig": "לא שההשתדלות הוא המועיל, אלא שההשתדלות מכרח, וכיון שהשתדל הרי יצא ידי חובתו",
+    "sub": "Moshe Chaim Luzzatto, Mesillat Yesharim, chapter 21",
+    "src": "https://www.sefaria.org/Mesillat_Yesharim.21?lang=bi",
+    "b": "Man was fined with \"by the sweat of your brow you shall eat bread\", and work is the payment of the fine. It is an obligation, but it is not what brings the bread.",
+    "b2": "A practical conclusion follows: one who has paid the tax is exempt. There is no point in paying it twice. Work beyond what is needed adds nothing, and only steals time from what matters. Compare Ran. For him a person's power is a true cause, and for Luzzatto it is almost a ritual. The question between them touches everyone's life: when you succeeded, did your work cause it, or did it only give the blessing a place to rest?",
+    "next": "And what if you worked and trusted, and the result was bad? The Chazon Ish corrects a common mistake."
+   },
+   {
+    "k": "modern",
+    "t": "Trust is not a forecast",
+    "sub": "The Chazon Ish, Faith and Trust (paraphrase)",
+    "b": "Many think that to trust means to be sure that things will turn out well. This is a mistake, says the Chazon Ish. Without prophecy nobody knows what will be.",
+    "b2": "Trust is the belief that there is no accident in the world, and that everything that happens under the sun comes from God. So one can trust and still not know how it will end. This difference matters at a sickbed. One who is taught that if only he trusts enough all will be well will feel guilty if it is not. For the Chazon Ish, a bad outcome is no evidence of weak trust. Against him, others hoped that trust itself draws down good, and that too is an old tradition.",
+    "next": "A farmer, a doctor, a merchant and a patient have passed before us. None of them was asked to sit with folded hands."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Rabbi Ishmael",
+      "d": "Live by the way of the world. The Torah itself expects you to gather your grain."
+     },
+     {
+      "h": "Rabbi Shimon bar Yochai",
+      "d": "If they work all day, what will become of the Torah?"
+     },
+     {
+      "h": "Bachya",
+      "d": "Work as if everything depended on the deed, and know that nothing depends on it."
+     },
+     {
+      "h": "Maimonides",
+      "d": "To refuse medicine in the name of trust is like refusing bread."
+     },
+     {
+      "h": "Ramban",
+      "d": "A generation that was whole would seek a prophet and not a doctor. But since people have taken to doctors, the doctor must heal."
+     },
+     {
+      "h": "Ran",
+      "d": "Your power is real; remember who gave it to you."
+     },
+     {
+      "h": "Luzzatto",
+      "d": "Effort is not what helps. It is a tax that must be paid."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Is what we do a true cause, or only a duty that we fulfil?",
+    "b": "Where in your life is it harder: to make the effort, or to stop making it and trust?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-28",
+  "label": "Shiur 28",
+  "category": "ו",
+  "title": "Holiness",
+  "subtitle": "What makes a person, a place or a thing holy?",
+  "minutes": 7,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Sifra, Kedoshim 1:1",
+      "d": "Be separate"
+     },
+     {
+      "h": "Ramban on Leviticus 19:2",
+      "d": "Beyond the law"
+     },
+     {
+      "h": "Maimonides, Book of the Commandments, Fourth Principle",
+      "d": "Be holy by doing"
+     },
+     {
+      "h": "Taanit 11a",
+      "d": "Sinner or holy"
+     },
+     {
+      "h": "Judah Halevi, Kuzari 2:50",
+      "d": "Awe, love and joy"
+     },
+     {
+      "h": "Moshe Chaim Luzzatto, Mesillat Yesharim, chapter 26",
+      "d": "It begins as effort"
+     },
+     {
+      "h": "Meir Simcha of Dvinsk, Meshekh Chokhmah, Ki Tisa",
+      "d": "Broken tablets"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "Be separate",
+    "q": "Because most of the essentials of Torah depend on it. \"You shall be holy\": be separate. \"For I, the Lord your God, am holy.\"",
+    "orig": "מפני שרוב גופי תורה תלוים בה. \"קדושים תהיו\" – פרושים תהיו. \"כי קדוש אני ה' אלקיכם\"",
+    "sub": "Sifra, Kedoshim 1:1",
+    "src": "https://www.sefaria.org/Sifra,_Kedoshim,_Section_1.1?lang=bi",
+    "b": "\"You shall be holy\" was said to the whole people in one assembly. Not to the priests, not to a chosen few. And the Sifra translates the word: separate, set apart.",
+    "b2": "Set apart from what? Rashi answers: from forbidden unions and from sin. Wherever you find a fence around sexual conduct, he says, you find holiness mentioned. The context supports him, since the previous chapter lists the forbidden unions. Such a reading gives holiness a clear content: there are boundaries, and one who keeps them is holy. On the other hand, the passage itself moves at once to reverence for parents, the Sabbath, gleanings for the poor and love of one's neighbour. Holiness is spread over the whole day.",
+    "next": "Ramban read Rashi, and asked: and what of one who keeps every boundary, and still lives like a scoundrel?"
+   },
+   {
+    "k": "rishonim",
+    "t": "Beyond the law",
+    "q": "In my opinion this separateness is not separation from forbidden unions, as the Rabbi says; it is the separateness mentioned throughout the Talmud, whose practitioners are called \"the separate ones\".",
+    "orig": "ולפי דעתי אין הפרישות הזו לפרש מן העריות כדברי הרב, אבל הפרישות היא המזכרת בכל מקום בתלמוד שבעליה נקראים \"פרושים\"",
+    "sub": "Ramban on Leviticus 19:2",
+    "src": "https://www.sefaria.org/Ramban_on_Leviticus.19.2?lang=bi",
+    "b": "In the twelfth shiur we met the \"scoundrel with the Torah's permission\": a person who breaks no prohibition, and gorges himself and fouls his mouth with everything that is allowed.",
+    "b2": "So, says Ramban, the Torah first lists the prohibitions, and then says something general: be separate even from what is permitted. He finds the same principle in social life: after the laws comes \"you shall do what is right and good\". Law can never spell out everything, and so it commands the spirit as well. And the goal for him is closeness: \"that we may merit to cleave to Him by being holy\". Here holiness is not a line that must not be crossed, but a direction in which one can always go further.",
+    "next": "Maimonides, who did not agree to count this verse as a commandment, worried precisely about separating holiness from the commandments."
+   },
+   {
+    "k": "rishonim",
+    "t": "Be holy by doing",
+    "q": "\"You shall be holy\" and \"sanctify yourselves and be holy\" are commands to keep the whole Torah, as though He said: be holy by doing all that I commanded you, and be careful of all that I warned you against.",
+    "orig": "שאמרו קדושים תהיו והתקדשתם והייתם קדושים הם צוויין לקיים כל התורה, כאלו יאמר היה קדוש בעשותך כל מה שצויתיך ונזהר מכל מה שהזהרתיך ממנו",
+    "sub": "Maimonides, Book of the Commandments, Fourth Principle",
+    "src": "https://www.sefaria.org/Sefer_HaMitzvot,_Shorashim.4?lang=bi",
+    "b": "For Maimonides nothing extra is meant here. \"Be holy\" means: do what I commanded and beware of what I forbade. Holiness is not an addition to the commandments. It is their name.",
+    "b2": "He cites the Mekhilta: \"when the Holy One gives Israel a new commandment, He adds holiness to them\". Every commandment, then, is an opportunity to become holy. The blessing \"who has sanctified us with His commandments\" says exactly this. The two approaches seem close, but they disagree about whether one who has done all that is required of him has finished. Maimonides would answer that the commandments, properly understood, already train us to the right measure. Ramban would answer that it is always possible to keep the letter and miss the spirit.",
+    "next": "And if separateness is good, is more of it better? About the Nazirite the Sages disagreed sharply."
+   },
+   {
+    "k": "chazal",
+    "t": "Sinner or holy",
+    "q": "Against what soul did this one sin? Only that he distressed himself by abstaining from wine. And is it not an inference from the lesser to the greater: if one who distressed himself only by abstaining from wine is called a sinner, one who distresses himself by abstaining from everything, all the more so! Rabbi Elazar says: he is called holy.",
+    "orig": "וכי באיזה נפש חטא זה? אלא שציער עצמו מן היין. והלא דברים קל וחומר: ומה זה, שלא ציער עצמו אלא מן היין — נקרא חוטא, המצער עצמו מכל דבר ודבר — על אחת כמה וכמה. רבי אלעזר אומר: נקרא קדוש",
+    "sub": "Taanit 11a",
+    "src": "https://www.sefaria.org/Taanit.11a?lang=bi",
+    "b": "The Nazirite gave up wine. The Torah requires an atonement offering from him, and also says of him, \"he shall be holy\". Rabbi Elazar HaKappar seizes on the first verse, and Rabbi Elazar on the second.",
+    "b2": "Both generalise: if this is the case of one who gave up only wine, all the more so one who afflicts himself in everything. For one he is a great sinner, for the other a great saint. The Talmud tries to reconcile them, and reports that Rabbi Elazar himself said that a person should treat his body as though something holy dwelt within him. So even one who praises abstinence warns that the body itself is a sanctuary. And in his code Maimonides spoke sharply against those who forbid themselves more and more.",
+    "next": "Halevi, the poet, especially loved this side."
+   },
+   {
+    "k": "rishonim",
+    "t": "Awe, love and joy",
+    "q": "Our Torah is divided among awe, love and joy; draw near to your God through each of them. Your submission on fast days is no nearer to God than your joy on Sabbaths and festivals.",
+    "orig": "תורתנו נחלקת בין היראה והאהבה והשמחה, תתקרב אל אלהיך בכל אחת מהנה, ואין כניעתך בימי התענית יותר קרובה אל האלהים משמחתך בימי השבתות והמועדים",
+    "sub": "Judah Halevi, Kuzari 2:50",
+    "src": "https://www.sefaria.org/Kuzari.2.50?lang=bi",
+    "b": "Halevi's pious man is no ascetic. He sits at the Sabbath meal, sings and dances, and knows before whom.",
+    "b2": "There is a condition here: \"when your joy is with intention and a whole heart\". Joy is not holy by itself, but neither is a fast. Both need intention. Halevi also writes that for one whose body is weak and whose desires are faint, fasting is no service, and he does better to treat his body gently. His pious man is like a just ruler: he gives every power of soul and body its share. The opposite of holiness is imbalance, not enjoyment.",
+    "next": "Luzzatto joins the two sides: a constant ascent, at whose end even food becomes holy."
+   },
+   {
+    "k": "kabbalah",
+    "t": "It begins as effort",
+    "q": "It begins as service and ends as reward; it begins as effort and ends as a gift. That is: it begins with a person sanctifying himself, and ends with his being sanctified.",
+    "orig": "תחלתו עבודה וסופו גמול, תחלתו השתדלות וסופו מתנה. והינו: שתחלתו הוא מה שהאדם מקדש עצמו, וסופו מה שמקדשים אותו",
+    "sub": "Moshe Chaim Luzzatto, Mesillat Yesharim, chapter 26",
+    "src": "https://www.sefaria.org/Mesillat_Yesharim.26?lang=bi",
+    "b": "This is the last chapter of the book, and it ends at a level one cannot climb to alone. A person does his part, and then something is given to him.",
+    "b2": "Luzzatto relies on the Talmud in Yoma: \"a person sanctifies himself a little, and he is sanctified much\". Then he describes the holy person: even \"his physical acts turn into matters of actual holiness\". His example is the priests, whose eating of the offerings was an act of service. The pure person, he explains, performs physical acts only out of necessity. In the holy person they themselves become service. Abstinence, then, is a road and not a destination. At its end the world returns, lit up.",
+    "next": "So much for people. And what of things: a stone, a book, a place? Meshekh Chokhmah says something that shakes us."
+   },
+   {
+    "k": "modern",
+    "t": "Broken tablets",
+    "q": "The tablets, the writing of God, are also not holy in themselves but only for your sake; and when the bride was unfaithful under her canopy, they are regarded as mere potsherds, and have no holiness in themselves, only for your sake, because you keep them.",
+    "orig": "הלוחות מכתב אלקים, גם המה אינם קדושים בעצם רק בשבילכם, וכאשר זנתה כלה בתוך חופתה המה נחשבים לנבלי חרש ואין בהם קדושה מצד עצמם, רק בשבילכם שאתם שומרים אותם",
+    "sub": "Meir Simcha of Dvinsk, Meshekh Chokhmah, Ki Tisa",
+    "src": "https://www.sefaria.org/Meshekh_Chokhmah,_Ki_Tisa?lang=bi",
+    "b": "Why did Moses break the tablets? To teach a people that had just made a calf that no object is holy in itself. Not even an object that God wrote.",
+    "b2": "He continues: the people thought that Moses was the source of holiness, and when he vanished they looked for a replacement. Moses shows them that the sanctuary, the ark and the cherubim are only signs, and that only the Creator \"is holy in His necessary existence\". His proof is beautiful: in the ark there lay side by side the fragments of the tablets that God made and the whole tablets that a man carved. Others, like Halevi, saw a real holiness in the land and the people. Meshekh Chokhmah warns: a holiness that does not depend on our deeds may turn into a calf.",
+    "next": "And so the thing that was called holy turns a question back on us: what have you done to make it so?"
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Sifra and Rashi",
+      "d": "Holiness is separation from what is forbidden."
+     },
+     {
+      "h": "Ramban",
+      "d": "Holiness begins with the permitted, where the law is silent."
+     },
+     {
+      "h": "Maimonides",
+      "d": "\"Be holy\" is not a separate commandment. The holy person is one who keeps the commandments."
+     },
+     {
+      "h": "Rabbi Elazar HaKappar",
+      "d": "One who afflicts himself needlessly is called a sinner."
+     },
+     {
+      "h": "Halevi",
+      "d": "Joy on the Sabbath brings one as near to God as fasting."
+     },
+     {
+      "h": "Luzzatto",
+      "d": "Holiness begins as work and ends as a gift, and even eating becomes holy."
+     },
+     {
+      "h": "Meshekh Chokhmah",
+      "d": "No created thing is holy in itself, not even the tablets."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Is holiness a quality that things have, or something that our actions create?",
+    "b": "Which ordinary part of your day could be holy, and what would have to change in it?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-29",
+  "label": "Shiur 29",
+  "category": "ו",
+  "title": "Torah for its own sake",
+  "subtitle": "What does one study Torah for?",
+  "minutes": 8,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Taanit 7a",
+      "d": "A drug of life and a drug of death"
+     },
+     {
+      "h": "Pesachim 50b",
+      "d": "From \"not for its own sake\""
+     },
+     {
+      "h": "Nedarim 62a",
+      "d": "Study from love"
+     },
+     {
+      "h": "Maimonides, Laws of Repentance 10:5",
+      "d": "Not from fear and not for reward"
+     },
+     {
+      "h": "Shneur Zalman of Liadi, Tanya, Likkutei Amarim, chapter 5",
+      "d": "To bind his soul"
+     },
+     {
+      "h": "Hayyim of Volozhin, Nefesh HaChayim 4:2",
+      "d": "For the sake of the Torah"
+     },
+     {
+      "h": "Rav Kook, Orot HaTorah, chapter 2",
+      "d": "A new light"
+     },
+     {
+      "h": "Avraham Borenstein of Sochaczew, Eglei Tal, Introduction (paraphrase)",
+      "d": "One may enjoy it"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "A drug of life and a drug of death",
+    "q": "Whoever engages in Torah for its own sake, his Torah becomes a drug of life for him, as it is said, \"it is a tree of life to those who hold fast to it\"; and it says, \"it shall be healing to your navel\"; and it says, \"for one who finds me finds life\". And whoever engages in Torah not for its own sake, it becomes a drug of death for him.",
+    "orig": "כל העוסק בתורה לשמה — תורתו נעשית לו סם חיים, שנאמר: ״עץ חיים היא למחזיקים בה״, ואומר: ״רפאות תהי לשרך״, ואומר: ״כי מצאי מצא חיים״. וכל העוסק בתורה שלא לשמה — נעשית לו סם המות",
+    "sub": "Taanit 7a",
+    "src": "https://www.sefaria.org/Taanit.7a?lang=bi",
+    "b": "The same medicine heals one person and kills another. For Rabbi Bana'ah, Torah is not neutral. It strengthens what is already in a person.",
+    "b2": "The sharpness is hard to miss. Religious wisdom in the hands of one who seeks power is more dangerous than ignorance, because he can justify anything with a verse. The passage goes on to compare a scholar to a tree of the field: if he is worthy, eat from him, and if not, keep away. What is tested is the person and not only his knowledge. And a hard question remains: who can know of himself that his motives are pure?",
+    "next": "Had this been the last word, most students would close the book. Rav comes and leaves the door open."
+   },
+   {
+    "k": "chazal",
+    "t": "From \"not for its own sake\"",
+    "q": "A person should always engage in Torah and mitzvot even if not for their own sake, for out of doing it not for its own sake he comes to do it for its own sake.",
+    "orig": "לעולם יעסוק אדם בתורה ומצות אף על פי שלא לשמה, שמתוך שלא לשמה בא לשמה",
+    "sub": "Pesachim 50b",
+    "src": "https://www.sefaria.org/Pesachim.50b?lang=bi",
+    "b": "Rav does not say that motive is unimportant. He says that it changes. Habit comes before intention, and sometimes gives birth to it.",
+    "b2": "Every teacher knows this: a child studies for a grade or for praise, and one day forgets to ask what the grade was. But how does this fit with the drug of death? The Tosafists distinguish. One who studies to be honoured should study, and there is hope. One who studies in order to provoke and defeat others is the one of whom the hard words were said. Not every outside motive is poison. Some motives are a ladder, and some are a weapon.",
+    "next": "One early teaching describes the ladder from within, with the temptations of each rung."
+   },
+   {
+    "k": "chazal",
+    "t": "Study from love",
+    "q": "A person should not say: I shall read so that they call me a sage, I shall study so that they call me Rabbi, I shall review so that I become an elder and sit in the academy. Rather, study from love, and in the end the honour will come.",
+    "orig": "שלא יאמר אדם: אקרא שיקראוני ״חכם״, אשנה שיקראוני ״רבי״, אשנן שאהיה זקן ואשב בישיבה. אלא למד מאהבה, וסוף הכבוד לבא",
+    "sub": "Nedarim 62a",
+    "src": "https://www.sefaria.org/Nedarim.62a?lang=bi",
+    "b": "Sage, Rabbi, elder, head of an academy: this teaching knows all the titles. It does not say that they are bad, but that one does not study for them.",
+    "b2": "And there is a small smile at the end: \"study from love, and in the end the honour will come\". Honour will reach precisely the one who did not chase it. And Rabbi Eliezer son of Rabbi Tzadok adds: \"do things for the sake of their Maker, and speak of them for their own sake\". Do not make them a crown to glorify yourself, or a spade to dig with. A crown is pride and a spade is a livelihood. That short phrase, \"speak of them for their own sake\", will stand at the centre of a great debate many generations later.",
+    "next": "Maimonides defines \"for its own sake\" in one word, and the word is love."
+   },
+   {
+    "k": "rishonim",
+    "t": "Not from fear and not for reward",
+    "q": "Whoever engages in it not from fear and not to receive reward, but because of love of the Lord of all the earth, who commanded it, is engaging in it for its own sake.",
+    "orig": "וכל העוסק בה לא ליראה ולא לקבל שכר אלא מפני אהבת אדון כל הארץ שצוה בה הרי זה עוסק בה לשמה",
+    "sub": "Maimonides, Laws of Repentance 10:5",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Repentance.10.5?lang=bi",
+    "b": "One who studies to receive reward, even reward in the world to come, is studying not for its own sake. The definition is strict, and it includes almost everyone.",
+    "b2": "And so Maimonides at once becomes an educator. Beginners, he says, are taught through fear and the hope of reward, and \"this secret is revealed to them little by little\". The secret revealed in the end is that no reward is needed. In the thirteenth shiur we met Antigonus, who asked us to serve the Master without expecting a prize. Maimonides turns this into a curriculum: one begins from where the person is, and not from where we would like him to be.",
+    "next": "But love of whom? Of God, or of the Torah itself? At the end of the eighteenth century two movements divided over this."
+   },
+   {
+    "k": "kabbalah",
+    "t": "To bind his soul",
+    "q": "That is, in order to bind his soul to God by grasping the Torah, each person according to his mind.",
+    "orig": "היינו כדי לקשר נפשו לה׳ על ידי השגת התורה, איש כפי שכלו",
+    "sub": "Shneur Zalman of Liadi, Tanya, Likkutei Amarim, chapter 5",
+    "src": "https://www.sefaria.org/Tanya,_Part_I;_Likkutei_Amarim.5?lang=bi",
+    "b": "For the Tanya, when a person understands a law, his mind wraps around it and it wraps around him. He becomes one with the will of God. It is a closeness like no other.",
+    "b2": "Notice that here, too, the way passes through the mind: \"by grasping the Torah\". The Tanya does not say to leave study and be moved. But the goal is the bond. Torah is the food of the soul, he writes, and the commandments are its garments. Other Hasidic circles stressed cleaving during study even more, and some would pause from time to time to remember before whom they were sitting.",
+    "next": "In Volozhin they heard this and were alarmed. Rabbi Hayyim, student of the Vilna Gaon, replied."
+   },
+   {
+    "k": "kabbalah",
+    "t": "For the sake of the Torah",
+    "q": "The clear truth is that \"for its own sake\" does not mean cleaving, as most of the world now thinks.",
+    "orig": "האמת הברור. כי לשמה אין פירושו דביקות כמו שסוברים עתה רוב העולם",
+    "sub": "Hayyim of Volozhin, Nefesh HaChayim 4:2",
+    "src": "https://www.sefaria.org/Nefesh_HaChayim,_Gate_IV.2?lang=bi",
+    "b": "Rabbi Hayyim argues from common sense: if it meant cleaving, it would be enough to recite psalms all day, or to repeat a single mishnah with fervour. Why then did Rabban Yohanan ben Zakkai study everything?",
+    "b2": "In the next chapter he returns to \"speak of them for their own sake\" from Nedarim, and explains: \"to know and to understand, and to add learning and analysis\". A commandment is done for the sake of God, but Torah is studied for the sake of the Torah. When a person struggles to understand the law of an ox that gored a cow, he need not think about God. He is already occupied with His words. And this lifts a heavy load from the student: do not keep checking what you feel. Understand.",
+    "next": "Rav Kook, who grew up between the two worlds, found a wording that both could have signed."
+   },
+   {
+    "k": "modern",
+    "t": "A new light",
+    "q": "Everyone who studies Torah brings the existence of its wisdom from potential to actual through his own soul; and surely the light renewed by the Torah's joining with this soul is not like the light born of its joining with another soul.",
+    "orig": "כל הלומד תורה הוא מוציא מהכח אל הפעל את מציאות חכמתה מצד נפשו, ובודאי אינו דומה האור המתחדש מצד חבור התורה לנפש זו לאור הנולד מהתחברותה לנפש אחרת",
+    "sub": "Rav Kook, Orot HaTorah, chapter 2",
+    "src": "https://www.sefaria.org/Orot_HaTorah.2?lang=bi",
+    "b": "Rav Kook opens like Nefesh HaChayim: \"for the sake of the Torah\". But at once he explains what happens to the Torah when it is studied. It grows.",
+    "b2": "Divine wisdom wants to be revealed in the world, and it can be revealed only through people. You understand the passage a little differently from me, and so the light born in you could not have been born in me. To study for its own sake, then, means giving the Torah what it lacks, your understanding. Notice how the question has turned over. We began with \"what do I get from study\", and ended with \"what does study get from me\".",
+    "next": "The author of Eglei Tal added one remark, and it sets us free."
+   },
+   {
+    "k": "modern",
+    "t": "One may enjoy it",
+    "sub": "Avraham Borenstein of Sochaczew, Eglei Tal, Introduction (paraphrase)",
+    "b": "Some mistakenly think, he writes, that one who enjoys his study, finds new ideas in it and is glad, is not studying for its own sake as much as one who studies with no pleasure at all. This is a well-known error.",
+    "b2": "On the contrary: the enjoyment is the essence of the mitzvah, because when a person is happy in his study, the words are absorbed into his blood and he is joined to them. There is no need to suffer in order to be pure. All the speakers in this shiur feared outside motives, such as honour, money and power. Joy in understanding is not an outside motive. It is what one feels when the motive is right.",
+    "next": "Rabbi Bana'ah said that Torah is a drug of life. Anyone who has suddenly smiled at a passage that came clear has tasted it."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Rabbi Bana'ah",
+      "d": "Torah not for its own sake becomes a deadly drug."
+     },
+     {
+      "h": "Rav",
+      "d": "Let him study even not for its own sake, for through it he will come to study for its own sake."
+     },
+     {
+      "h": "Maimonides",
+      "d": "For its own sake means from love of the One who commanded, without thought of reward."
+     },
+     {
+      "h": "Tanya",
+      "d": "For its own sake means binding the soul to God by grasping the Torah."
+     },
+     {
+      "h": "Nefesh HaChayim",
+      "d": "It does not mean cleaving. It means for the Torah's sake: to know, to understand and to add."
+     },
+     {
+      "h": "Rav Kook",
+      "d": "One who studies brings into being a light that was not in the world, for each soul adds its own."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Does one study Torah in order to come close to God, or in order to understand it?",
+    "b": "Think of something that you studied out of love. How did it begin?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-30",
+  "label": "Shiur 30",
+  "category": "ו",
+  "title": "Kingship and the state",
+  "subtitle": "Does the Torah want a king, and what does it want from a state?",
+  "minutes": 9,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Judges 8:23",
+      "d": "I will not rule"
+     },
+     {
+      "h": "Sanhedrin 20b",
+      "d": "Commandment or complaint"
+     },
+     {
+      "h": "Maimonides, Laws of Kings 4:10",
+      "d": "To raise up true religion"
+     },
+     {
+      "h": "Derashot HaRan, Eleventh Discourse",
+      "d": "Two systems"
+     },
+     {
+      "h": "Isaac Abarbanel on Deuteronomy 17:14",
+      "d": "Why not many?"
+     },
+     {
+      "h": "Netziv, Haamek Davar on Deuteronomy 17:14",
+      "d": "The consent of the people"
+     },
+     {
+      "h": "Rav Kook, Orot, War, section 3",
+      "d": "A state without wickedness"
+     },
+     {
+      "h": "Yeshayahu Leibowitz, Judaism, Human Values and the Jewish State (paraphrase)",
+      "d": "A state is a tool"
+     }
+    ]
+   },
+   {
+    "k": "tanach",
+    "t": "I will not rule",
+    "q": "I will not rule over you, and my son will not rule over you; the Lord shall rule over you.",
+    "orig": "לא אמשל אני בכם ולא ימשל בני בכם, ה' ימשל בכם",
+    "sub": "Judges 8:23",
+    "src": "https://www.sefaria.org/Judges.8.23?lang=bi",
+    "b": "After the victory over Midian the people offer Gideon a dynasty: \"rule over us, you, your son and your son's son\". He refuses.",
+    "b2": "This is a statement against the very idea of a human ruler. But the book itself is not naive. Gideon's son, Abimelech, seizes power by murdering his brothers, and at the end of Judges a verse returns about days when there is no king in Israel and everyone does what is right in his own eyes. And the Torah, in Deuteronomy 17, speaks of appointing a king, but limits him at once: not many horses, not many wives, not much silver, and a Torah scroll always at his side.",
+    "next": "Then is this a commandment or a concession? The Sages disagreed."
+   },
+   {
+    "k": "chazal",
+    "t": "Commandment or complaint",
+    "q": "Israel was commanded three commandments when they entered the land: to appoint a king for themselves, to cut off the seed of Amalek, and to build themselves the chosen House. Rabbi Nehorai says: this passage was said only in response to their complaints, as it is said, \"and you will say, I will set a king over me\", and so on.",
+    "orig": "שלש מצות נצטוו ישראל בכניסתן לארץ – להעמיד להם מלך, ולהכרית זרעו של עמלק, ולבנות להם בית הבחירה. רבי נהוראי אומר: לא נאמרה פרשה זו אלא כנגד תרעומתן, שנאמר: ״ואמרת אשימה עלי מלך וגו׳״",
+    "sub": "Sanhedrin 20b",
+    "src": "https://www.sefaria.org/Sanhedrin.20b?lang=bi",
+    "b": "For Rabbi Judah the king is the first of three national commandments. For Rabbi Nehorai the Torah only knew in advance that the people would complain and ask to be like all the nations.",
+    "b2": "Yet the prophet Samuel was angry when they asked him for a king, and God told him: \"it is not you they have rejected, but Me\". One who thinks that this is a commandment must explain the anger. Rabbi Eliezer answers in the same passage: the elders asked properly, \"give us a king to judge us\", and the common people spoiled it when they said \"we too shall be like all the nations\". The very same request can come from justice, and can come from imitation.",
+    "next": "Maimonides ruled like Rabbi Judah. But read what he demands of the one who sits on the throne."
+   },
+   {
+    "k": "rishonim",
+    "t": "To raise up true religion",
+    "q": "In all of it his deeds shall be for the sake of Heaven, and his aim and thought shall be to raise up the religion of truth, to fill the world with justice, to break the arm of the wicked and to fight the wars of the Lord; for a king is appointed in the first place only to do justice and to wage wars.",
+    "orig": "ובכל יהיו מעשיו לשם שמים. ותהיה מגמתו ומחשבתו להרים דת האמת. ולמלאות העולם צדק. ולשבר זרוע הרשעים ולהלחם מלחמות ה'. שאין ממליכין מלך תחלה אלא לעשות משפט ומלחמות",
+    "sub": "Maimonides, Laws of Kings 4:10",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Kings_and_Wars.4.10?lang=bi",
+    "b": "Maimonides gives the king great powers, such as taxes, an army and property. And then he ties them all to one purpose: justice.",
+    "b2": "The king does not stand above the Torah. He must write himself a Torah scroll, and one whom the king orders to neglect a commandment, says Maimonides, does not obey: \"the words of the Master and the words of the servant, the Master's come first\". But there is also something troubling here. One who believes that he is filling the world with justice and breaking the arm of the wicked may allow himself a great deal. Maimonides relies on the king to study. The history of the kings of Israel, as the prophets write it, shows how rare that is.",
+    "next": "Ran asked a more practical question: if there is Torah and there are judges, why is a king needed at all?"
+   },
+   {
+    "k": "rishonim",
+    "t": "Two systems",
+    "q": "And since political order is not completed by this alone, God completed its repair with the commandment of the king.",
+    "orig": "ומפני שהסדור המדיני לא ישלם בזה לבדו השלים האל תיקונו במצות המלך",
+    "sub": "Derashot HaRan, Eleventh Discourse",
+    "src": "https://www.sefaria.org/Derashot_HaRan.11?lang=bi",
+    "b": "By the laws of the Torah, to punish a murderer one needs witnesses and a warning, and he must say that he acts in spite of the warning. This is true justice, says Ran. And one cannot run a city that way.",
+    "b2": "So the Torah divided the roles. The task of the judges, he writes, is \"to judge the people by law that is just and true in itself\", and no more than that. The judges embody the law as it ought to be, and the king sees to it that \"shedders of blood do not multiply\". Ran adds something surprising to hear from a rabbi: in the laws of the nations there is sometimes what serves political order better than the laws of the Torah, because the purpose of the Torah's laws is higher, to bring the divine abundance upon us. Some have read here a basis for a state with civil law beside the halakhah. Others see only an emergency power.",
+    "next": "Abarbanel knew kings from close up. He served them as a financier, and fled from them."
+   },
+   {
+    "k": "rishonim",
+    "t": "Why not many?",
+    "q": "It is not absurd that a people should have many leaders who gather, unite and agree on one counsel, and by whom government and justice are carried out. And why should their terms not run from year to year, or for three years, or less? And when the turn of other judges and officers comes, they will rise in their place and examine whether the first ones failed in their trust.",
+    "orig": "שאינו מהבטל שיהיו בעם מנהיגים רבים מתקבצי' ומתאחדים ומסכימים בעצה אחת ועל פיהם תהיה ההנהגה והמשפט וזהו כנגד התנאי הראשון, ולמה לא תהיינה הנהגותיהם משנה לשנה או לג' שנים כשני שכיר או פחות מזה, ובהגיע תור שופטים ושוטרים אחרים יקומו תחתיהם ויחקרו את פשעו הראשונים באמונתם",
+    "sub": "Isaac Abarbanel on Deuteronomy 17:14",
+    "src": "https://www.sefaria.org/Abarbanel_on_Torah,_Deuteronomy.17.14?lang=bi",
+    "b": "It was said that a king is needed for unity, continuity and power. Abarbanel rejects all three: many can agree, a short term of office is better, and power should be limited by law.",
+    "b2": "He brings evidence from the world he knew: Rome in the days of the consuls ruled everything and afterwards declined, and in his own day Venice and Florence flourish without a king. So the verses about the king are not a commandment but a permission, and what follows them is a restriction: if you want a king, these are the terms. This was written around the year 1500, centuries before the democracies of today. He also says that where there already is a king, one may not rebel against him. He was suspicious of power, but also of revolutions.",
+    "next": "A few centuries later, the Netziv of Volozhin adds the word that was missing: consent."
+   },
+   {
+    "k": "modern",
+    "t": "The consent of the people",
+    "q": "Because the government of a state differs, according to whether it is run by the will of a monarchy or by the will of the people and their elected ones. There is a state that cannot bear the will of a monarchy, and there is a state that without a king is like a ship without a captain.",
+    "orig": "דמשום דהנהגת המדינה משתנה אם מתנהג עפ״י דעת מלוכה או עפ״י דעת העם ונבחריהם. ויש מדינה שאינה יכולה לסבול דעת מלוכה. ויש מדינה שבלא מלך הרי היא כספינה בלי קברניט",
+    "sub": "Netziv, Haamek Davar on Deuteronomy 17:14",
+    "src": "https://www.sefaria.org/Haamek_Davar_on_Deuteronomy.17.14?lang=bi",
+    "b": "Netziv accepts that there is a commandment to appoint a king. And yet the Torah wrote \"and you will say, I will set a king over me\". The people must say it first.",
+    "b2": "Why? Because the government of the public touches on danger to life, and so no form of rule can be imposed. There are nations that a king would ruin, and there are nations that without a king are like a ship without a captain. The Torah knows the difference. The conclusion is far-reaching: as long as it has not won the consent of the people, there is nothing for the Sanhedrin to do. He wrote this in the Russia of the tsars. For Abarbanel politics is entrusted to reason, and for Netziv to consent.",
+    "next": "And then Jews began to speak again of a real state. Rav Kook wrote about it during the First World War."
+   },
+   {
+    "k": "modern",
+    "t": "A state without wickedness",
+    "q": "We left world politics under a compulsion that had in it an inner will, until a happy time should come, when it would be possible to run a state without wickedness and barbarity.",
+    "orig": "עזבנו את הפוליטיקה העולמית מאונס שיש בו רצון פנימי, עד אשר תבא עת מאושרה, שיהיה אפשר לנהל ממלכה בלא רשעה וברבריות",
+    "sub": "Rav Kook, Orot, War, section 3",
+    "src": "https://www.sefaria.org/Orot,_Lights_from_Darkness,_War.3?lang=bi",
+    "b": "Two thousand years without a state look like a disaster. Rav Kook finds a kindness in them as well: we did not have to shed blood in order to rule.",
+    "b2": "All Europe was drowning in blood when he wrote this. Exile, says Rav Kook, was a compulsion \"that had in it an inner will\": the soul recoiled from \"the terrible sins of running a state in an evil time\". And now, he believes, a time is coming when a state can be run \"on foundations of goodness, wisdom, uprightness\". This is a great hope, and also a hard measure. If the reason to return to politics is that it can be conducted without wickedness, every wickedness in it is a question.",
+    "next": "Yeshayahu Leibowitz lived in that state, and thought that this hope was dangerous."
+   },
+   {
+    "k": "modern",
+    "t": "A state is a tool",
+    "sub": "Yeshayahu Leibowitz, Judaism, Human Values and the Jewish State (paraphrase)",
+    "b": "A state, says Leibowitz, is a mechanism. It is needed so that people can live, and it has no value of its own. One who attributes holiness to it makes it an idol.",
+    "b2": "He was a Zionist, and wanted Jews to govern themselves. But holiness, in his view, belongs to God alone, and what human beings do is not holy unless it is the performance of a mitzvah. He demanded that religion be separated from the state, not to weaken religion but so that it would not be the servant of a government. One can hear an echo of Meshekh Chokhmah from the twenty-eighth shiur: no created thing is holy in itself. And one can also ask him: if the state is only a tool, what will stop it from forgetting what it was built for?",
+    "next": "We have come back to Gideon. He feared that a man would rule in God's place. Leibowitz feared that the state would sit on His throne."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Gideon",
+      "d": "The Lord shall rule over you, and not I."
+     },
+     {
+      "h": "Rabbi Judah and Maimonides",
+      "d": "It is a commandment to appoint a king, and his task is to do justice."
+     },
+     {
+      "h": "Rabbi Nehorai",
+      "d": "The passage was said only in answer to the people's complaints."
+     },
+     {
+      "h": "Ran",
+      "d": "Two systems are needed: the just law of the judges, and the political order of the king."
+     },
+     {
+      "h": "Abarbanel",
+      "d": "A king is not necessary. Better many leaders, for a limited term, who are held to account."
+     },
+     {
+      "h": "Netziv",
+      "d": "The form of government depends on the consent of the people."
+     },
+     {
+      "h": "Rav Kook and Leibowitz",
+      "d": "For Rav Kook a state can carry a divine light. For Leibowitz it is only a tool, and sanctifying it is a danger (paraphrased)."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Can a state be holy, or only what is done in it?",
+    "b": "If you were writing the Torah's \"passage of the king\" today, what three limits would you place on those who hold power?"
+   }
+  ]
  }
 ]
