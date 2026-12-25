@@ -8,6 +8,12 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="app.css">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
+<!-- "Add to Home Screen": iOS needs a PNG and rounds the corners itself -->
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="מחשבת ישראל">
 <meta name="theme-color" content="#241a2e">
 </head>
 <body>
@@ -21,8 +27,10 @@
   <div><div class="bars" id="bars" aria-hidden="true"></div>
   <div class="meta"><button class="home" id="home">→ כל השיעורים</button><span class="right"><span class="size" role="group" aria-label="גודל הטקסט"><button id="smaller" aria-label="הקטנת הטקסט">א−</button><button id="larger" aria-label="הגדלת הטקסט">א+</button></span><span id="count" dir="ltr"></span></span></div></div>
   <div class="stage" id="stage"></div>
-  <div class="controls"><button id="prev">הקודם</button><button id="next">הבא</button></div>
+  <div class="controls"><button id="prev">הקודם</button><button id="listen" aria-pressed="false" hidden><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="i-stop" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor"/><rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor"/></svg><span>האזנה</span></button><button id="rate" aria-label="מהירות ההקראה" dir="ltr" hidden>1×</button><button id="next">הבא</button></div>
+  <div class="toast" id="toast" role="status" hidden></div>
 </div>
 <script src="app.js"></script>
+<script src="offline.js"></script>
 </body>
 </html>

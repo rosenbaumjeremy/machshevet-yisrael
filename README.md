@@ -30,6 +30,12 @@ Then run `python scripts/check_shiurim.py`.
 Classical texts are quoted from [Sefaria](https://www.sefaria.org); the *Guide of the Perplexed* in Ibn Tibbon's
 Hebrew translation. Modern thinkers are paraphrased, marked פרפרזה, and have not been checked against the books.
 
+## Read aloud and offline
+
+**האזנה** reads the cards with the device's own Hebrew voice (no outside service) and moves on until the deck ends.
+`sw.js` keeps a copy of the site on the device, so it opens without a connection: add any new site file to its `SHELL`
+list. The manifest and icons let the site be added to a phone's home screen.
+
 ## Run locally
 
 ```

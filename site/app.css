@@ -66,3 +66,14 @@ button:disabled{opacity:.35;cursor:default}
 .controls{display:flex;gap:10px}
 .controls button{border:1px solid var(--line);background:var(--chip);color:var(--fg);border-radius:99px;height:50px;font-size:16px;font-weight:700;padding:0 22px;cursor:pointer}
 .controls #next{flex:1;background:var(--fg);color:var(--bg);border-color:var(--fg)}
+
+/* Read aloud: a Listen button, a speed chip while reading, and the part being read lit up */
+.controls button{white-space:nowrap;padding:0 18px}
+#listen{display:inline-flex;align-items:center;gap:7px}#listen svg{width:19px;flex:none}
+#listen .i-stop,#listen[aria-pressed=true] .i-play{display:none}#listen[aria-pressed=true] .i-stop{display:block}
+.controls #listen[aria-pressed=true]{background:var(--dispute);border-color:var(--dispute);color:#fff}
+.controls #rate{padding:0 10px;min-width:54px}
+.speaking{background:rgba(255,255,255,.17);box-shadow:0 0 0 6px rgba(255,255,255,.17);border-radius:6px}
+@media(max-width:400px){#listen[aria-pressed=true] span{display:none}.controls{gap:8px}.controls button{padding:0 14px}}
+.toast{position:fixed;inset-inline:16px;bottom:calc(84px + env(safe-area-inset-bottom,0px));max-width:420px;margin:auto;background:var(--fg);color:var(--bg);border-radius:16px;padding:14px 16px;font-size:15px;z-index:5;cursor:pointer}
+.offline-note{text-align:center;font-size:14px;color:var(--muted);margin:0}
