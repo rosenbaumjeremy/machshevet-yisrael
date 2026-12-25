@@ -1,0 +1,2529 @@
+[
+ {
+  "id": "shiur-1",
+  "label": "Shiur 1",
+  "category": "א",
+  "title": "Faith and reason",
+  "subtitle": "Does faith rest on proof, or on what happened to us?",
+  "minutes": 3,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Kuzari 1:11",
+      "d": "A king asks a Jew what he believes"
+     },
+     {
+      "h": "Saadya, Emunot veDeot, Introduction 6",
+      "d": "Two reasons to inquire"
+     },
+     {
+      "h": "Guide of the Perplexed III:51",
+      "d": "Who is left circling the house"
+     }
+    ]
+   },
+   {
+    "k": "rishonim",
+    "t": "A king asks a Jew what he believes",
+    "q": "We believe in the God of Abraham, Isaac and Jacob, who brought the children of Israel out of Egypt with signs and wonders.",
+    "orig": "אנחנו מאמינים באלהי אברהם יצחק ויעקב המוציא את בני ישראל ממצרים באותות ובמופתים",
+    "sub": "Kuzari 1:11",
+    "src": "https://www.sefaria.org/Kuzari.1.17?lang=bi",
+    "b": "The Khazar king expected to hear about the Creator of the world. Instead the Rabbi tells him a family story. Halevi begins from what happened, not from what can be proved.",
+    "b2": "The king had already questioned a philosopher, a Christian and a Muslim. When he complains that the Rabbi should have begun with the Creator, he is reminded how the Ten Commandments open: not \"who created the world\" but \"who brought you out of the land of Egypt\". What a whole people lived through and handed to its children, he argues, is stronger than what one mind has inferred.",
+    "next": "But if faith rests on what we were told, why inquire at all?"
+   },
+   {
+    "k": "rishonim",
+    "t": "Two reasons to inquire",
+    "q": "We investigate the matters of our Torah for two purposes: that what we learned from God's prophets should become clear to us in actuality, and that we may answer anyone who disputes a matter of our Torah.",
+    "orig": "אנחנו חוקרים ומעיינים בעניני תורתנו בשני ענינים. האחד מהם שיתברר אצלנו בפעל מה שידענו מנביאי האלהים במדע, והשני שנשיב על כל מי שטוען עלינו בדבר מדברי תורתנו",
+    "sub": "Saadya, Emunot veDeot, Introduction 6",
+    "src": "https://www.sefaria.org/HaEmunot_veHaDeot,_Introduction.6?lang=bi",
+    "b": "Saadya, who lived about two centuries before Halevi, had already answered. We inquire so that what we received from the prophets becomes truly clear to us, and so that we can answer those who challenge it. Reason confirms what has already been given.",
+    "b2": "And if reason can reach the truth alone, why were prophets sent? Saadya answers with a sum of money to be divided. One who is told the remainder can rely on it at once and finish the arithmetic at leisure. Without prophecy we would have no way to live until the inquiry was over, and some people never finish it.",
+    "next": "Maimonides takes the same tool and makes it the road itself. He pictures a king in his palace and asks: who gets in?"
+   },
+   {
+    "k": "rishonim",
+    "t": "Who is left circling the house",
+    "q": "Those who reach the house and walk around it are the talmudists, who believe true opinions by way of tradition and study the practice of worship, but have not trained themselves to look into the roots of the Torah, and have not inquired at all to verify a belief.",
+    "orig": "והמגיעים אל הבית ההולכים סביבו – הם התלמודיים אשר הם מאמינים דעות אמיתיות מצד הקבלה, ולומדים מעשי העבודות, ולא הרגילו בעיון שרשי התורה ולא חקרו כלל לאמת אמונה",
+    "sub": "Guide of the Perplexed III:51",
+    "src": "https://www.sefaria.org/Guide_for_the_Perplexed,_Part_3.51?lang=bi",
+    "b": "These are scholars whose opinions are true and whose deeds are right, but they received everything from tradition and never inquired. They have reached the walls and not found the gate.",
+    "b2": "The parable lists many ranks: those outside the city, those with their backs to the palace, the mass of the observant, the scholars circling the house, those in the antechamber, and the one who stands before the king. The chapter caused a storm. The commentator Shem Tov tells of rabbis who found it hard to believe that Maimonides wrote it. Yet he does not dismiss practice. Practice prepares a person for understanding, and understanding for love.",
+    "next": "Notice who is left outside: not the sinner, but the one who knows what to do and never asked why."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Halevi",
+      "d": "Faith begins in history. Reason alone reaches a God one infers, not a God one has met."
+     },
+     {
+      "h": "Saadya",
+      "d": "Tradition and reason reach the same truth, and reason verifies and defends it."
+     },
+     {
+      "h": "Maimonides",
+      "d": "Understanding is itself nearness to God. One who practises without understanding stays outside the house."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Is reason the guard at the door of faith, or the door itself?",
+    "b": "Think of one thing you believe. Did you receive it, prove it, or meet it?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-2",
+  "label": "Shiur 2",
+  "category": "א",
+  "title": "Knowing God",
+  "subtitle": "If God cannot be described, what are we saying when we praise Him?",
+  "minutes": 4,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Maimonides, Foundations of the Torah 1:1",
+      "d": "To know that He is"
+     },
+     {
+      "h": "Berakhot 33b",
+      "d": "Have you finished all the praises?"
+     },
+     {
+      "h": "Berakhot 33b",
+      "d": "Silver praise for a king of gold"
+     },
+     {
+      "h": "Guide of the Perplexed I:58",
+      "d": "Describing by \"not\""
+     },
+     {
+      "h": "Kuzari 4:16",
+      "d": "A God one would die for"
+     }
+    ]
+   },
+   {
+    "k": "rishonim",
+    "t": "To know that He is",
+    "q": "The foundation of foundations and pillar of wisdom is to know that there is a First Being.",
+    "orig": "יסוד היסודות ועמוד החכמות לידע שיש שם מצוי ראשון",
+    "sub": "Maimonides, Foundations of the Torah 1:1",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Foundations_of_the_Torah.1.1?lang=bi",
+    "b": "Maimonides opens his code of law with a duty that sounds simple: to know that there is a First Being.",
+    "b2": "The first four Hebrew words begin with the letters of God's own Name. And what follows is sharp. If He did not exist, nothing else could; if nothing else existed, He still would. Dependence runs one way only. Notice the verb, too: not \"to believe\" but \"to know\".",
+    "next": "To know that He is, yes. But may we say what He is? In the Talmud, someone tried."
+   },
+   {
+    "k": "chazal",
+    "t": "Have you finished all the praises?",
+    "q": "Have you finished all the praises of your Master?",
+    "orig": "סיימתינהו לכולהו שבחי דמרך",
+    "sub": "Berakhot 33b",
+    "src": "https://www.sefaria.org/Berakhot.33b?lang=bi",
+    "b": "A prayer leader piled title upon title: the great, the mighty, the awesome, the glorious, the powerful. Rabbi Hanina waited until he finished, and then asked his question.",
+    "b2": "Rabbi Hanina is not against prayer. He explains that we would not dare to say even \"the great, the mighty and the awesome\", had Moses not said them in the Torah and the Men of the Great Assembly not set them in the prayer. Our words are not an exact description of God. They are words we were given permission to say.",
+    "next": "And why is much praise worse than little? He explains with a parable."
+   },
+   {
+    "k": "chazal",
+    "t": "Silver praise for a king of gold",
+    "q": "It is like a king who had a million gold dinars, and people praised him for silver ones. Is that not an insult to him?",
+    "orig": "משל למלך בשר ודם שהיו לו אלף אלפים דינרי זהב, והיו מקלסין אותו בשל כסף. והלא גנאי הוא לו",
+    "sub": "Berakhot 33b",
+    "src": "https://www.sefaria.org/Berakhot.33b?lang=bi",
+    "b": "Gold and silver teach that the flaw is one of kind, not of amount. The praise is not too small. It is in the wrong currency.",
+    "b2": "Maimonides read this parable closely in the Guide. Rabbi Hanina did not say that the king has a thousand gold coins and is praised for a hundred. That would be a difference of quantity. He said gold against silver: what we attribute to God is not found in Him in that sense at all. His wisdom is not our kind of wisdom, only larger.",
+    "next": "Maimonides turns this hint into a complete system."
+   },
+   {
+    "k": "rishonim",
+    "t": "Describing by \"not\"",
+    "q": "To describe God by negations is the true description, which no imprecision touches, and in which there is no deficiency whatever with regard to God.",
+    "orig": "תאור האלוה ית׳ בשלילות הוא התאור האמיתי, אשר לא ישיגהו הדבר מן ההקל, ואין בו חסרון בחוק האלוה כלל ולא בשום ענין",
+    "sub": "Guide of the Perplexed I:58",
+    "src": "https://www.sefaria.org/Guide_for_the_Perplexed,_Part_1.58?lang=bi",
+    "b": "When we call a person wise, we add a quality to him. Nothing can be added to God. So one approaches Him by removing errors: He is not lacking, not weak, not many.",
+    "b2": "How can one come closer to someone through \"not\"? In the Guide, Maimonides describes a person who has heard the word \"ship\" and does not know what it is. He is told that it is not a mineral, not a plant, not flat, not a sphere, and with each denial he comes nearer. With God, however, the process does not end in a picture. It ends in wonder, and in a silence that contains knowledge.",
+    "next": "So the mind approaches by negation. But can the heart live there?"
+   },
+   {
+    "k": "rishonim",
+    "t": "A God one would die for",
+    "q": "That taste brings the one who attains it to give his soul for love of Him, and to die for it.",
+    "orig": "והטעם ההוא יביא מי שיגיע אליו שימסר נפשו על אהבתו ושימות עליה",
+    "sub": "Kuzari 4:16",
+    "src": "https://www.sefaria.org/Kuzari.4.16?lang=bi",
+    "b": "The Khazar king finally grasps the difference between the God of Aristotle and the God of Abraham. The first is honoured as long as it costs little. For the second, people give their lives.",
+    "b2": "Halevi hangs the difference on two names. \"Elohim\" is a general term, for a power whose existence can be inferred from the world. The four-letter Name is a proper name, of the One who turned to a human being and spoke. Abraham, he says, had reached conclusions about God on his own, but once God was revealed to him he no longer needed them. One who has tasted does not ask for proof.",
+    "next": "Maimonides would answer: it is easy to love a picture. It is harder, and purer, to love the One who has none."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Rabbi Hanina",
+      "d": "Add nothing to the praises fixed by Moses and the Men of the Great Assembly."
+     },
+     {
+      "h": "Maimonides",
+      "d": "Every positive description makes God resemble a creature. Only negation is accurate."
+     },
+     {
+      "h": "Halevi",
+      "d": "A God reached by logic alone cannot be loved unto death. One needs \"taste\"."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Does removing every image bring God nearer, or push Him away?",
+    "b": "What picture of God did you have as a child? What did you gain, and what did you lose, when you parted from it?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-3",
+  "label": "Shiur 3",
+  "category": "א",
+  "title": "Creation or eternity",
+  "subtitle": "What would Judaism lose if the world had always existed?",
+  "minutes": 4,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Bereshit Rabbah 3:7",
+      "d": "Our world was not the first"
+     },
+     {
+      "h": "Guide of the Perplexed II:25",
+      "d": "The gates of interpretation are open"
+     },
+     {
+      "h": "Guide of the Perplexed II:25",
+      "d": "What collapses without creation"
+     },
+     {
+      "h": "Ramban on Genesis 1:1",
+      "d": "A very fine foundation"
+     },
+     {
+      "h": "Kuzari 1:67",
+      "d": "It would be no flaw"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "Our world was not the first",
+    "q": "He would create worlds and destroy them, until He created these.",
+    "orig": "בורא עולמות ומחריבן, עד שברא את אלו",
+    "sub": "Bereshit Rabbah 3:7",
+    "src": "https://www.sefaria.org/Bereishit_Rabbah.3.7?lang=bi",
+    "b": "Rabbi Abbahu is not afraid to say that other worlds came before ours and were destroyed.",
+    "b2": "He finds a hint in the wording: the verse does not say \"let there be evening\" but \"and there was evening\", as though the order of time already existed. Rabbi Pinhas adds the end of the chapter, \"and behold, it was very good\": this one pleases Me, and the earlier ones did not. The midrash is not science, and it is not an article of faith. It shows how much freedom the Sages allowed themselves beside the first verse of the Torah.",
+    "next": "If the Sages spoke so freely, must a Jew insist on a beginning?"
+   },
+   {
+    "k": "rishonim",
+    "t": "The gates of interpretation are open",
+    "q": "The gates of interpretation are not closed to us, nor barred to us in the matter of the creation of the world. We could have interpreted the verses, as we did in denying that God is a body.",
+    "orig": "ולא שערי הפרוש סתומים בפנינו ולא נמנעים לנו בענין חידוש העולם, אבל היה אפשר לנו לפרשם כמו שעשינו בהרחקת הגשמות",
+    "sub": "Guide of the Perplexed II:25",
+    "src": "https://www.sefaria.org/Guide_for_the_Perplexed,_Part_2.25?lang=bi",
+    "b": "Maimonides concedes something surprising: he does not rest his case on the verses. Just as he interpreted verses that seem to give God a body, he could have interpreted these.",
+    "b2": "What, then, is the difference? That God has no body has been proved, so every verse that seems otherwise must be interpreted. The eternity of the world was never proved. It is a reasonable opinion, against which there are arguments too, and one does not uproot verses for the sake of a hypothesis. Here is a complete rule of reading: a proof obliges us to reinterpret, a conjecture does not.",
+    "next": "Then why not follow Aristotle? Because of what would collapse along with creation."
+   },
+   {
+    "k": "rishonim",
+    "t": "What collapses without creation",
+    "q": "But to believe in eternity in the way Aristotle sees it, by necessity, so that no nature ever changes and nothing departs from its custom: this contradicts the religion from its foundation, and necessarily denies every sign.",
+    "orig": "אמונת הקדמות על הצד אשר יראה אותו אריסטו שהוא על צד החיוב ולא ישתנה טבע כלל ולא יצא דבר חוץ ממנהגו – הנה היא סותרת הדת מעיקרה ומכזבת לכל אות בהכרח",
+    "sub": "Guide of the Perplexed II:25",
+    "src": "https://www.sefaria.org/Guide_for_the_Perplexed,_Part_2.25?lang=bi",
+    "b": "In a world where everything follows by necessity there is no will. Without will there is no miracle, no command and no Torah. The question is whether the world is a fact or a gift.",
+    "b2": "Maimonides says so openly. If the world was created by will, the hard questions can be answered. Why was prophecy given to this person and not another? Why to this people, at this time? \"So He willed.\" If all is necessity, there is no one to ask. He adds that Plato's view, that the heavens were made from an earlier matter, would not destroy the Torah, because there too Someone acts by will.",
+    "next": "Creation, then, protects God's freedom. But from what was the world made? Ramban wants to be exact."
+   },
+   {
+    "k": "rishonim",
+    "t": "A very fine foundation",
+    "q": "He brought forth from utter, absolute nothing a very fine foundation, without substance.",
+    "orig": "הוציא מן האפס הגמור המחלט יסוד דק מאד, אין בו ממש",
+    "sub": "Ramban on Genesis 1:1",
+    "src": "https://www.sefaria.org/Ramban_on_Genesis.1.1?lang=bi",
+    "b": "God brought only one thing out of nothing, an almost insubstantial first matter, and from it He formed everything.",
+    "b2": "Ramban reads the verse as a philosopher and a grammarian at once. Only the verb \"bara\" means bringing something from nothing, and the Torah uses it here for that single act. Afterwards come \"formed\" and \"made\", verbs of shaping. That fine matter, he says, is what the Greeks call hyle. He takes a Greek term and gives it something the Greeks never did: a beginning.",
+    "next": "For Maimonides and Ramban much depends on this. Halevi is calmer, and that is surprising."
+   },
+   {
+    "k": "rishonim",
+    "t": "It would be no flaw",
+    "q": "If a believer in the Torah were compelled to accept primordial matter, and many worlds before this one, it would be no flaw in his faith.",
+    "orig": "ואם היה מצטרך בעל תורה להאמין ולהודות בהיולי קדמון ועולמות רבים קדם העולם הזה, לא היה בזה פגם באמונתו",
+    "sub": "Kuzari 1:67",
+    "src": "https://www.sefaria.org/Kuzari.1.73?lang=bi",
+    "b": "Halevi accepts creation from tradition. But even if a believer were compelled to accept primordial matter, his faith would not be damaged.",
+    "b2": "In his view the arguments for creation and for eternity are evenly balanced, and reason alone will not decide. What tips the scale is the tradition from Adam, Noah and Moses. But he distinguishes between what we have received and what faith depends on. One who conceded an eternal matter could still believe that this world began at a known time, and that Adam and Noah were its first people.",
+    "next": "Where does this calm come from? Go back to the first shiur: his faith stands on the Exodus, not on physics."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Maimonides",
+      "d": "An eternal, necessary world, as Aristotle taught, contradicts the Torah, for it leaves no room for will, miracle or command."
+     },
+     {
+      "h": "Ramban",
+      "d": "Creation from absolute nothing, once. Everything after that was formed from the first matter."
+     },
+     {
+      "h": "Halevi",
+      "d": "Creation is the tradition, yet even eternal matter would not destroy faith."
+     },
+     {
+      "h": "Gersonides",
+      "d": "The world had a beginning, but was formed from a formless matter that always existed (summarised here, not quoted)."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Is creation from nothing the pillar of Judaism, or one belief among many?",
+    "b": "If it were discovered tomorrow that the universe has always existed, what in your faith would change?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-4",
+  "label": "Shiur 4",
+  "category": "א",
+  "title": "Miracles and nature",
+  "subtitle": "Does a miracle break nature, or is it part of the design?",
+  "minutes": 4,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Shabbat 53b",
+      "d": "How great, how lowly"
+     },
+     {
+      "h": "Bereshit Rabbah 5:5",
+      "d": "The condition with the sea"
+     },
+     {
+      "h": "Maimonides, Foundations of the Torah 8:1",
+      "d": "A flaw in the heart"
+     },
+     {
+      "h": "Ramban on Exodus 13:16",
+      "d": "From the open to the hidden"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "How great, how lowly",
+    "q": "Rav Yosef said: Come and see how great this man is, that such a miracle was done for him! Abaye said to him: On the contrary, how lowly is this man, that the order of creation was changed for him.",
+    "orig": "אמר רב יוסף: בא וראה כמה גדול אדם זה שנעשה לו נס כזה! אמר ליה אביי: אדרבה כמה גרוע אדם זה שנשתנו לו סדרי בראשית",
+    "sub": "Shabbat 53b",
+    "src": "https://www.sefaria.org/Shabbat.53b?lang=bi",
+    "b": "A poor widower could not pay a wet nurse, and by a miracle he nursed his own son. Two Sages look at the same event and see opposite things.",
+    "b2": "The passage does not end with the dispute. Rav Yehuda adds: see how hard it is to provide for a person, that the order of creation had to be changed for him. And Rav Nahman notes soberly that miracles do happen, but food is not created in a person's house. Behind the miracle stand a poor man, a hungry child, and a society in which no one was found to pay for a nurse.",
+    "next": "Abaye loves the order of creation. The Midrash finds a way to keep both the order and the miracle."
+   },
+   {
+    "k": "chazal",
+    "t": "The condition with the sea",
+    "q": "The Holy One made a condition with the sea, that it should split before Israel.",
+    "orig": "תנאין התנה הקדוש ברוך הוא עם הים שיהא נקרע לפני ישראל",
+    "sub": "Bereshit Rabbah 5:5",
+    "src": "https://www.sefaria.org/Bereishit_Rabbah.5.5?lang=bi",
+    "b": "The splitting of the sea was not a breach of law. It was a clause in the contract, from the day of creation.",
+    "b2": "Rabbi Yirmiyah ben Elazar widens the idea: not only with the sea did God make a condition, but with everything created in the six days. The sun would stand still for Joshua, the lions would not harm Daniel, the fish would release Jonah. The Mishnah in Avot, too, lists ten things created \"on the eve of the Sabbath at twilight\", in the moment between nature and Shabbat. The exception enters the plan.",
+    "next": "Maimonides quotes this midrash and calls it strange. He has a deeper worry, about those who lean on wonders."
+   },
+   {
+    "k": "rishonim",
+    "t": "A flaw in the heart",
+    "q": "Israel did not believe in Moses our teacher because of the signs he performed, for one who believes because of signs has a flaw in his heart.",
+    "orig": "משה רבנו לא האמינו בו ישראל מפני האותות שעשה. שהמאמין על פי האותות יש בלבו דפי",
+    "sub": "Maimonides, Foundations of the Torah 8:1",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Foundations_of_the_Torah.8.1?lang=bi",
+    "b": "One who believes because of a sign always keeps a doubt: perhaps it was sorcery. Belief in Moses was born at Sinai, not from wonders.",
+    "b2": "Maimonides goes through the wonders of the wilderness one by one and shows that each came to meet a need. The Egyptians were pursuing, so the sea was split. The people were hungry, so the manna fell. No one was asked to believe because of them. What created belief was the stand at Sinai, which \"our own eyes saw, and not a stranger's\". So even a prophet who performs wonders is not heeded if he comes to abolish the Torah.",
+    "next": "Then a miracle proves nothing. Ramban answers: it was never meant to prove, but to teach us to see."
+   },
+   {
+    "k": "rishonim",
+    "t": "From the open to the hidden",
+    "q": "From the great, famous miracles a person comes to acknowledge the hidden miracles, which are the foundation of the whole Torah.",
+    "orig": "ומן הנסים הגדולים המפרסמים אדם מודה בנסים הנסתרים שהם יסוד התורה כלה",
+    "sub": "Ramban on Exodus 13:16",
+    "src": "https://www.sefaria.org/Ramban_on_Exodus.13.16?lang=bi",
+    "b": "The open miracle trains the eye. After it one sees that rain, health and bread are miracles as well, only hidden ones.",
+    "b2": "Before this sentence Ramban explains why so many mitzvot are \"a remembrance of the Exodus\". God will not perform a sign in every generation before every sceptic, so He commanded us always to remember what we have already seen. One who buys a mezuzah for a single zuz and fixes it to his door, he writes, has already acknowledged creation, God's knowledge and His providence. A small mitzvah is the memory of a great miracle.",
+    "next": "And he adds that no one has a share in the Torah of Moses until he believes that all that befalls us is miracle."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Rav Yosef and Abaye",
+      "d": "Is a miracle an honour, or a sign that something had to be bent for this person?"
+     },
+     {
+      "h": "The Midrash",
+      "d": "Miracles were agreed in advance, so nature is never really broken."
+     },
+     {
+      "h": "Maimonides",
+      "d": "Nature is stable, miracles are passing, and signs are no basis for faith."
+     },
+     {
+      "h": "Ramban",
+      "d": "What we call \"nature\" is itself a hidden miracle."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Do we meet God in the regularity of the world, or in its being given anew at every moment?",
+    "b": "What in your morning fits the word \"nature\", and what fits the word \"miracle\"?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-5",
+  "label": "Shiur 5",
+  "category": "א",
+  "title": "Providence",
+  "subtitle": "Whom does God watch over, and how closely?",
+  "minutes": 4,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Chullin 7b",
+      "d": "Even a finger"
+     },
+     {
+      "h": "Moed Katan 28a",
+      "d": "Not merit but mazal"
+     },
+     {
+      "h": "Shabbat 156a",
+      "d": "There is mazal, there is no mazal"
+     },
+     {
+      "h": "Guide of the Perplexed III:18",
+      "d": "Not equally"
+     },
+     {
+      "h": "Ramban on Exodus 13:16",
+      "d": "There is no nature in them"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "Even a finger",
+    "q": "A person does not bruise his finger below unless it is proclaimed about him above.",
+    "orig": "אין אדם נוקף אצבעו מלמטה, אלא אם כן מכריזין עליו מלמעלה",
+    "sub": "Chullin 7b",
+    "src": "https://www.sefaria.org/Chullin.7b?lang=bi",
+    "b": "Rabbi Hanina leaves no room for chance. Even the smallest wound was first proclaimed in heaven.",
+    "b2": "The sentence comes right after a short story about Rabbi Hanina himself. A woman tried to bewitch him, and he told her: go and try, you will not succeed, for \"there is none besides Him\". The Talmud admits that not everyone can speak that way, and that his merit was great. This, then, is the saying of a man who lived with such trust, and not a formula to throw at someone who is hurt.",
+    "next": "But the Talmud also holds Rava, who watched two righteous men live very different lives."
+   },
+   {
+    "k": "chazal",
+    "t": "Not merit but mazal",
+    "q": "Life, children and sustenance depend not on merit but on mazal.",
+    "orig": "חיי, בני ומזוני, לא בזכותא תליא מילתא, אלא במזלא תליא מילתא",
+    "sub": "Moed Katan 28a",
+    "src": "https://www.sefaria.org/Moed_Katan.28a?lang=bi",
+    "b": "Length of life, children and livelihood depend on mazal, not on merit. The evidence is painful: Rabbah and Rav Hisda were both righteous. One lived forty years, the other ninety-two.",
+    "b2": "Rava gives the details. In Rav Hisda's house sixty weddings were celebrated, and in Rabbah's house sixty calamities struck. In one, fine bread was given to the dogs; in the other, barley bread was sought for people and not found. Both men could pray and bring rain. Rava blames no one and invents no hidden sin. He would sooner say \"mazal\" than accuse a righteous man.",
+    "next": "Is Israel, too, under the stars? Here the Sages openly disagree."
+   },
+   {
+    "k": "chazal",
+    "t": "There is mazal, there is no mazal",
+    "q": "Rabbi Hanina says: mazal makes wise, mazal makes rich, and there is mazal for Israel. Rabbi Yohanan said: there is no mazal for Israel.",
+    "orig": "רבי חנינא אומר: מזל מחכים, מזל מעשיר, ויש מזל לישראל. רבי יוחנן אמר: אין מזל לישראל",
+    "sub": "Shabbat 156a",
+    "src": "https://www.sefaria.org/Shabbat.156a?lang=bi",
+    "b": "For Rabbi Yohanan, we are not the finished product of the circumstances into which we were born.",
+    "b2": "The Talmud illustrates this with Abraham. He looks at the stars and sees that no son will be born to him, and the Holy One tells him: leave your astrology. It goes on to tell of people whose death had been foretold and whom an act of charity saved. The point is not that circumstances do not exist. It is that they are not a final verdict, and that one good deed can open a door in the wall.",
+    "next": "So who is watched over, and how closely? Maimonides offers a measure."
+   },
+   {
+    "k": "rishonim",
+    "t": "Not equally",
+    "q": "Divine providence, then, will not be equal for all human beings. The advantage in providence of some over others will be like the advantage in their human perfection.",
+    "orig": "ולא תהיה, אם כן, ההשגחה האלהית בבני אדם כולם בשוה, אבל יהיה יתרון ההשגחה עליהם כיתרון שלמותם האנושי זה על זה",
+    "sub": "Guide of the Perplexed III:18",
+    "src": "https://www.sefaria.org/Guide_for_the_Perplexed,_Part_3.18?lang=bi",
+    "b": "A leaf falls by chance. A person is watched over to the degree that he knows God. This is graded providence, and it should trouble us: is the simple woman who recites Psalms less seen than the philosopher?",
+    "b2": "Before this he surveys five opinions: Epicurus, that all is chance; Aristotle, that providence covers species only; the Ash'arites, that everything is decreed, even a falling leaf; the Mu'tazilites, that every creature is justly compensated; and the view of our Torah. His measure follows from what he thinks providence is: not interference from outside but a bond, and the bond runs through the mind. One whose thought is with God is watched over.",
+    "next": "Ramban comes from the other side, and in his hidden miracles there is no such gap."
+   },
+   {
+    "k": "rishonim",
+    "t": "There is no nature in them",
+    "q": "They are all miracles; there is no nature or ordinary course of the world in them, whether for the many or for the individual.",
+    "orig": "שכלם נסים אין בהם טבע ומנהגו של עולם, בין ברבים בין ביחיד",
+    "sub": "Ramban on Exodus 13:16",
+    "src": "https://www.sefaria.org/Ramban_on_Exodus.13.16?lang=bi",
+    "b": "Not only the history of the people but the life of the individual is not merely \"the custom of the world\".",
+    "b2": "Ramban phrases this as a condition of belonging: without this belief, a person has no share in the Torah of Moses. What looks like a natural course, success after a good deed or failure after a wrong, is for him a decree from above clothed in nature. Even so, his commentaries on Genesis and Job contain narrower formulations, and scholars disagree over how far he meant this to apply to every person at every moment.",
+    "next": "Rabbi Soloveitchik (in paraphrase) suggests reading Maimonides as a task and not as a verdict: providence is something one grows into."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Rabbi Hanina",
+      "d": "Every bruise of a finger is decreed from above."
+     },
+     {
+      "h": "Rava",
+      "d": "The great matters of life depend on mazal, not on merit."
+     },
+     {
+      "h": "Rabbi Yohanan",
+      "d": "Israel is not subject to that rule: \"there is no mazal for Israel\"."
+     },
+     {
+      "h": "Maimonides",
+      "d": "Providence over individuals exists only in the human species, and in proportion to intellect."
+     },
+     {
+      "h": "Ramban",
+      "d": "What befalls us, as a people and as individuals, is hidden miracle. Many scholars think he limits this elsewhere to the pious."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Is providence given to all, or grown into?",
+    "b": "Try replacing the question \"Does God see me?\" with \"Is there yet someone in me to be seen?\""
+   }
+  ]
+ },
+ {
+  "id": "shiur-6",
+  "label": "Shiur 6",
+  "category": "ב",
+  "title": "Torah from Heaven",
+  "subtitle": "What exactly was given from Heaven, and what was handed to us?",
+  "minutes": 4,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Menachot 29b",
+      "d": "Moses in the last row"
+     },
+     {
+      "h": "Bava Metzia 59b",
+      "d": "It is not in Heaven"
+     },
+     {
+      "h": "Maimonides, Commentary on Mishnah Sanhedrin 10:1, eighth principle",
+      "d": "All of it, from the mouth of the Almighty"
+     },
+     {
+      "h": "Ibn Ezra on Deuteronomy 1:2",
+      "d": "The secret of the twelve"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "Moses in the last row",
+    "q": "His strength failed. When they reached a certain matter, his students said to Akiva: Rabbi, from where do you know this? He said to them: it is a law given to Moses at Sinai. And Moses' mind was set at ease.",
+    "orig": "תשש כחו. כיון שהגיע לדבר אחד, אמרו לו תלמידיו: רבי, מנין לך? אמר להן: ״הלכה למשה מסיני״, נתיישבה דעתו",
+    "sub": "Menachot 29b",
+    "src": "https://www.sefaria.org/Menachot.29b?lang=bi",
+    "b": "Moses sits in Rabbi Akiva's study hall and understands nothing. Then a student asks for the source of a law, and Akiva replies: it is a law given to Moses at Sinai. And Moses is calmed.",
+    "b2": "Earlier, Moses had seen the Holy One tying crowns to the letters, and asked for whom they were meant. For one man, he was told, who will derive heaps upon heaps of laws from every thorn. And the end of the story is hard. Moses asks to see Rabbi Akiva's reward, and sees his flesh weighed in the market. \"This is Torah, and this is its reward?\" The answer is: be silent. There are things that even Moses does not understand, in the Torah and in the world.",
+    "next": "The Torah has outgrown Moses, and it is still his. How far may it grow?"
+   },
+   {
+    "k": "chazal",
+    "t": "It is not in Heaven",
+    "q": "\"It is not in Heaven!\" What does this mean? Rabbi Yirmiyah said: the Torah was already given at Mount Sinai, so we pay no heed to a heavenly voice.",
+    "orig": "״לא בשמים היא!״ מאי ״לא בשמים היא״? אמר רבי ירמיה: שכבר נתנה תורה מהר סיני, אין אנו משגיחין בבת קול",
+    "sub": "Bava Metzia 59b",
+    "src": "https://www.sefaria.org/Bava_Metzia.59b?lang=bi",
+    "b": "A voice from Heaven rules like Rabbi Eliezer, and Rabbi Joshua rises to his feet and refuses. The Torah has already been given, and from now on its interpretation is in our hands.",
+    "b2": "Before the voice, a carob tree was uprooted, a stream flowed backwards and the walls of the study hall leaned over, all on Rabbi Eliezer's side. Later Elijah reports what the Holy One did at that hour: He smiled and said, \"My children have defeated Me.\" But the story is not only a celebration. Rabbi Eliezer was placed under a ban, and what follows describes his pain as a disaster. The authority of the majority, too, has its price.",
+    "next": "So its meaning is settled here below. But the words themselves? Here Maimonides draws a line."
+   },
+   {
+    "k": "rishonim",
+    "t": "All of it, from the mouth of the Almighty",
+    "q": "This whole Torah, given through Moses our teacher, is entirely from the mouth of the Almighty.",
+    "orig": "כל התורה הזאת הנתונה ע\"י משה רבינו ע\"ה שהיא כולה מפי הגבורה",
+    "sub": "Maimonides, Commentary on Mishnah Sanhedrin 10:1, eighth principle",
+    "src": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1?lang=bi",
+    "b": "This is the eighth of the thirteen principles. Not part of it, but all of it.",
+    "b2": "Maimonides stresses that the Torah has no important verses and marginal ones: there is no difference between \"the sons of Ham were Cush and Egypt\" and \"Hear, O Israel\". Moses was like a scribe writing what is dictated to him. And in the same breath he adds a reservation: we call this \"speech\" only by way of metaphor, and no one knows how it arrived except the one to whom it came. The certainty concerns the source. The manner remains a secret.",
+    "next": "\"All of it.\" Yet Ibn Ezra, writing not long before Maimonides, had left a riddle beside certain verses."
+   },
+   {
+    "k": "rishonim",
+    "t": "The secret of the twelve",
+    "q": "And if you understand the secret of the twelve…",
+    "orig": "ואם תבין סוד (השרים) [צ״ל השנים] עשר",
+    "sub": "Ibn Ezra on Deuteronomy 1:2",
+    "src": "https://www.sefaria.org/Ibn_Ezra_on_Deuteronomy.1.2?lang=bi",
+    "b": "He lists several more verses and concludes: \"you will recognise the truth\". He is generally understood to hint that the last twelve verses of the Torah, and a few others, were written after Moses.",
+    "b2": "The verses he lists are \"the Canaanite was then in the land\", \"on the mountain where the Lord is seen\", \"and Moses wrote\", and the bed of Og, king of Bashan. All sound as if written from a later vantage point. A medieval commentator, Rabbi Joseph Bonfils, explained the secret openly, and argued that if we believe in prophecy, it makes no difference whether Moses or another prophet wrote it. Centuries later Spinoza relied on the same riddle for far more radical conclusions.",
+    "next": "He does not shout. He whispers, and leaves the reader to decide whether he has understood."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Rabbi Joshua, against Rabbi Eliezer",
+      "d": "Interpretation belongs to the majority of the Sages, even against a voice from Heaven."
+     },
+     {
+      "h": "Maimonides",
+      "d": "The entire Torah reached Moses from the mouth of the Almighty."
+     },
+     {
+      "h": "Ibn Ezra",
+      "d": "Hints that a few verses are later than Moses, and sees no flaw in the Torah for it."
+     },
+     {
+      "h": "Heschel and Tamar Ross",
+      "d": "Heschel describes two schools among the Sages. Ross suggests that revelation continues through interpretation (both summarised)."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Where does God's part end and ours begin: in the words, or in their meaning?",
+    "b": "Does Rabbi Akiva uncover what was in the Torah, or create it?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-7",
+  "label": "Shiur 7",
+  "category": "ב",
+  "title": "Prophecy",
+  "subtitle": "Is prophecy a human achievement or a divine gift?",
+  "minutes": 3,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Maimonides, Foundations of the Torah 7:1",
+      "d": "On whom it rests"
+     },
+     {
+      "h": "Guide of the Perplexed II:36",
+      "d": "An overflow on mind and imagination"
+     },
+     {
+      "h": "Guide of the Perplexed II:32",
+      "d": "It may be that he will not prophesy"
+     },
+     {
+      "h": "Kuzari 1:95",
+      "d": "Heart and husk"
+     }
+    ]
+   },
+   {
+    "k": "rishonim",
+    "t": "On whom it rests",
+    "q": "Prophecy rests only on one great in wisdom, mighty in character, whose impulse never overcomes him in anything.",
+    "orig": "ואין הנבואה חלה אלא על חכם גדול בחכמה, גבור במדותיו, ולא יהא יצרו מתגבר עליו בדבר בעולם",
+    "sub": "Maimonides, Foundations of the Torah 7:1",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Foundations_of_the_Torah.7.1?lang=bi",
+    "b": "Wisdom, strength of character and mastery over impulse. Maimonides is describing a person who has worked on himself.",
+    "b2": "Even after all the preparation, prophecy is not assured. Maimonides describes disciples of the prophets who sit alone, joyful and focused, and still \"it is possible that the Presence will rest on them, and possible that it will not\". And when it comes, the prophet's limbs tremble and his strength fails. Only Moses was different: he prophesied awake and standing, \"as a man speaks to his friend\".",
+    "next": "This describes an achievement. What is added from above?"
+   },
+   {
+    "k": "rishonim",
+    "t": "An overflow on mind and imagination",
+    "q": "The truth and essence of prophecy is an overflow from God, by means of the Active Intellect, first upon the rational faculty and then upon the imaginative faculty. This is the highest of the human ranks, and the utmost perfection that can exist in the species.",
+    "orig": "אמיתת הנבואה ומהותה הוא שפע שופע מאת האלוה ית׳ וית׳ באמצעות השכל הפועל, על הכח הדברי תחלה, ואחר כן ישפע על הכח המדמה. וזאת היא היותר עליונה שבמדרגות האדם ותכלית השלמות אשר אפשר שימצא למינו",
+    "sub": "Guide of the Perplexed II:36",
+    "src": "https://www.sefaria.org/Guide_for_the_Perplexed,_Part_2.36?lang=bi",
+    "b": "The overflow comes first to the intellect and then to the imagination. That is why prophets see visions: a chariot, a boiling pot, a rod of almond.",
+    "b2": "If the overflow stops at the intellect, the result is a sage. If it touches only the imagination, the result is a politician or a diviner. Only when both are perfect is there a prophet. This explains why anger and sadness drive prophecy away: they damage the imagination. So, says Maimonides, the holy spirit did not rest on Jacob all the days he mourned for Joseph. And so he explains why prophecy ceased in exile.",
+    "next": "Does the perfected person, then, simply become a prophet? The philosophers say yes. Maimonides stops one step short."
+   },
+   {
+    "k": "rishonim",
+    "t": "It may be that he will not prophesy",
+    "q": "One who is fit for prophecy and has prepared himself for it may yet not prophesy, and this is by a divine will.",
+    "orig": "שהראוי לנבואה המכין עצמו לה, אפשר שלא יתנבא וזה – ברצון אלהי",
+    "sub": "Guide of the Perplexed II:32",
+    "src": "https://www.sefaria.org/Guide_for_the_Perplexed,_Part_2.32?lang=bi",
+    "b": "Were prophecy automatic, it would be an achievement and not a conversation. This is the same divine will that Maimonides defended in the shiur on creation.",
+    "b2": "Maimonides lists three opinions on prophecy, and matches them to the three opinions on creation. The crowd thinks that God picks whomever He likes, even a fool. The philosophers think that a perfect person must prophesy. Our Torah agrees with the philosophers except on one point. His example is Baruch son of Neriah, who prepared himself under Jeremiah and hoped for prophecy, and was told: \"Do you seek great things for yourself? Do not seek them.\"",
+    "next": "Halevi asks a different question: not what one must be, but from whom one must come."
+   },
+   {
+    "k": "rishonim",
+    "t": "Heart and husk",
+    "q": "In Abel's place He gave him Seth, who was like Adam; he was the treasure and the heart, and the others were like a husk.",
+    "orig": "נתן לו תחתיו שת, והיה דומה לאדם, והיה סגלה ולב וזולתו כקליפה",
+    "sub": "Kuzari 1:95",
+    "src": "https://www.sefaria.org/Kuzari.1.101?lang=bi",
+    "b": "After Abel's death the capacity passes to Seth, and from there one soul inherits it in each generation, until it rests on all the children of Jacob.",
+    "b2": "Adam, says Halevi, was made by God Himself, without parents and without the flaws of upbringing, and so he was complete in this power. Cain did not inherit it, and hence his jealousy. Halevi adds a second condition: the Land. Whoever prophesied did so \"only in it or for its sake\". As a vineyard needs a variety, a soil and labour, so prophecy needs a people, a land and mitzvot.",
+    "next": "The heart inherits and the husk does not. Remember the price of this image, for we shall meet it again in the eighteenth shiur."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "The philosophers, as Maimonides presents them",
+      "d": "Prophecy follows of itself from human perfection."
+     },
+     {
+      "h": "Maimonides",
+      "d": "Perfection is a condition, but God can still withhold."
+     },
+     {
+      "h": "Halevi",
+      "d": "It is a special capacity that needs the right lineage, and then the land and the deeds."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Is prophecy the summit of the human, or a power beyond it?",
+    "b": "Why does it matter to Maimonides to leave God the right to refuse?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-8",
+  "label": "Shiur 8",
+  "category": "ב",
+  "title": "Reasons for the mitzvot",
+  "subtitle": "Does knowing the reason strengthen a mitzvah or endanger it?",
+  "minutes": 4,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Sanhedrin 21b",
+      "d": "Why the reasons were hidden"
+     },
+     {
+      "h": "Guide of the Perplexed III:31",
+      "d": "A sickness of the soul"
+     },
+     {
+      "h": "Ramban on Deuteronomy 22:6, quoting Bereshit Rabbah",
+      "d": "To refine people"
+     },
+     {
+      "h": "Nefesh HaChayim 1:3",
+      "d": "Ruler over worlds"
+     },
+     {
+      "h": "Yeshayahu Leibowitz, \"Religious Praxis\" (paraphrase)",
+      "d": "Service of God, or of man"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "Why the reasons were hidden",
+    "q": "Why were the reasons of the Torah not revealed? Because in two verses the reasons were revealed, and the greatest man in the world stumbled over them.",
+    "orig": "מפני מה לא נתגלו טעמי תורה? שהרי שתי מקראות נתגלו טעמן, ונכשל בהן גדול העולם",
+    "sub": "Sanhedrin 21b",
+    "src": "https://www.sefaria.org/Sanhedrin.21b?lang=bi",
+    "b": "\"The greatest man in the world\" is King Solomon. The Torah said \"he shall not have many wives, lest his heart turn away\", and he said: I will have many and will not turn. One who knows the reason thinks he is the exception.",
+    "b2": "There was a second verse as well. The Torah forbade the king to acquire many horses, \"that he not return the people to Egypt\". Solomon said: I will acquire them and not return, and in the end chariots were brought from Egypt for silver. In neither case did a fool stumble, but the wisest of men. It is the person who understands the purpose well who can persuade himself that in his case it is achieved without the rule.",
+    "next": "This is a strong argument for silence. Maimonides refuses to be silent."
+   },
+   {
+    "k": "rishonim",
+    "t": "A sickness of the soul",
+    "q": "There are people for whom it is burdensome that a reason be given for any of the mitzvot. They prefer that no meaning at all be grasped for a command or a prohibition. What brings them to this is a sickness they find in their souls.",
+    "orig": "מבני אדם אנשים שיכבד עליהם נתינת סיבה למצוה מן המצוות, והטוב אצלם – שלא יושכל למצוה ולאזהרה ענין כלל. ואשר יביאם אל זה הוא חלי שימצאוהו בנפשם",
+    "sub": "Guide of the Perplexed III:31",
+    "src": "https://www.sefaria.org/Guide_for_the_Perplexed,_Part_3.31?lang=bi",
+    "b": "Some people are uncomfortable when a reason is given for a mitzvah. To them a useful law is a human law. So they make God less purposeful than man.",
+    "b2": "Maimonides brings a proof from the Torah itself. It says that the nations will hear the statutes and say, \"surely this great nation is a wise and understanding people\". If the statutes had no reason, why would anyone be impressed? So he looks for a purpose in every mitzvah, even in sacrifices. God did not uproot at one stroke a form of worship the people were used to, but turned it toward Himself, as one raises an infant step by step.",
+    "next": "If every law has a purpose, whom does it serve? God? The Midrash asked, and Ramban adopted the answer."
+   },
+   {
+    "k": "rishonim",
+    "t": "To refine people",
+    "q": "What does it matter to the Holy One whether one slaughters from the throat or from the nape? The mitzvot were given only to refine people through them.",
+    "orig": "וכי מה אכפת לו להקב\"ה בין שוחט מן הצואר לשוחט מן הערף, הא לא נתנו המצות אלא לצרף בהם את הבריות",
+    "sub": "Ramban on Deuteronomy 22:6, quoting Bereshit Rabbah",
+    "src": "https://www.sefaria.org/Ramban_on_Deuteronomy.22.6?lang=bi",
+    "b": "Like a smith removing dross from silver. We send the mother bird away so that cruelty will not settle in us, not because God needs it.",
+    "b2": "Maimonides had explained that sending away the mother bird spares her pain. Ramban shifts the gaze from the bird to the person. It is not that God's mercy extends to the bird, since He permitted slaughter, but \"to teach us the quality of mercy, that we not become cruel\". He is careful on the other side as well: these are not arbitrary decrees. Every mitzvah has a reason and a benefit, but the benefit is ours.",
+    "next": "So the mitzvah changes the one who does it. Only him? Rabbi Hayyim of Volozhin says: look up."
+   },
+   {
+    "k": "kabbalah",
+    "t": "Ruler over worlds",
+    "q": "He, blessed be He, created man and gave him rule over countless myriads of powers and worlds.",
+    "orig": "ברא הוא יתברך את האדם והשליטו על רבי רבוון כחות ועולמות אין מספר",
+    "sub": "Nefesh HaChayim 1:3",
+    "src": "https://www.sefaria.org/Nefesh_HaChayim,_Gate_I.3?lang=bi",
+    "b": "Every movement, word and thought of a person acts in worlds he does not see. The mitzvah is not only self-improvement.",
+    "b2": "This is his reading of \"the image of God\": as God guides and sustains the worlds, so He handed man the power to build or destroy them. Rabbi Hayyim, disciple of the Vilna Gaon and founder of the Volozhin yeshiva, sees in this an alarming responsibility, not a compliment. A person may not say \"what am I, and what can I do\". Even a passing thought leaves its mark in a place he cannot see.",
+    "next": "Each of them has enlarged the deed by giving it a further purpose. Leibowitz answers them all."
+   },
+   {
+    "k": "modern",
+    "t": "Service of God, or of man",
+    "sub": "Yeshayahu Leibowitz, \"Religious Praxis\" (paraphrase)",
+    "b": "A mitzvah done for any human benefit, physical, moral or spiritual, is a service to man. Only a mitzvah done because we were commanded is service of God.",
+    "b2": "Leibowitz points to the first two paragraphs of the Shema. \"If you hearken\" promises rain and grain, but \"you shall love\" commands love with no promise and no justification, and that is his ideal. He was an observant Jew and a scientist, and he did not belittle morality or usefulness. He only insisted on not calling them the service of God. So he angered the religious and the secular alike.",
+    "next": "He is very severe, but he guards something: Solomon's mistake was to put the reason in place of the command."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Rabbi Yitzhak",
+      "d": "A published reason is dangerous."
+     },
+     {
+      "h": "Maimonides",
+      "d": "Every mitzvah has a purpose, and to deny it is an insult to God's wisdom."
+     },
+     {
+      "h": "Ramban",
+      "d": "There are reasons, and the benefit is the refinement of the person, not a need of God's."
+     },
+     {
+      "h": "Rabbi Hayyim of Volozhin",
+      "d": "The deed acts in the higher worlds."
+     },
+     {
+      "h": "Leibowitz",
+      "d": "The only reason that counts is that we were commanded (paraphrased)."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Does the reason deepen obedience, or replace it?",
+    "b": "Choose one mitzvah you love. Would you keep it without the reason?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-9",
+  "label": "Shiur 9",
+  "category": "ב",
+  "title": "Religion and morality",
+  "subtitle": "Is the good good because God commanded it?",
+  "minutes": 6,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Genesis 18:25",
+      "d": "Abraham argues"
+     },
+     {
+      "h": "Eruvin 100b",
+      "d": "Modesty from a cat"
+     },
+     {
+      "h": "Yoma 67b",
+      "d": "It is right that they be written"
+     },
+     {
+      "h": "Yoma 67b",
+      "d": "I, the Lord, decreed it"
+     },
+     {
+      "h": "Maimonides, Eight Chapters 6",
+      "d": "I desire it, but what can I do"
+     },
+     {
+      "h": "Ramban on Deuteronomy 6:18",
+      "d": "Beyond what is written"
+     },
+     {
+      "h": "Genesis 22:12",
+      "d": "The last word"
+     }
+    ]
+   },
+   {
+    "k": "tanach",
+    "t": "Abraham argues",
+    "q": "Shall the Judge of all the earth not do justice?",
+    "orig": "השפט כל הארץ לא יעשה משפט",
+    "sub": "Genesis 18:25",
+    "b": "Abraham holds even God to the standard of justice. To ask this, he must already know what justice is.",
+    "b2": "Just before this the Torah says why God revealed His plan to Abraham: \"for I have known him, that he may command his children... to do righteousness and justice\". He seems to be inviting the argument. Abraham does not ask only that the righteous be saved. He asks that for their sake everyone be spared, the wicked too, and he goes down from fifty to ten. His descendants learned from him that one can love God and make demands of Him.",
+    "next": "How does he know? Rabbi Yohanan would say: look around you."
+   },
+   {
+    "k": "chazal",
+    "t": "Modesty from a cat",
+    "q": "Had the Torah not been given, we would have learned modesty from the cat, and not to rob from the ant.",
+    "orig": "אילמלא לא ניתנה תורה, היינו למידין צניעות מחתול, וגזל מנמלה",
+    "sub": "Eruvin 100b",
+    "src": "https://www.sefaria.org/Eruvin.100b?lang=bi",
+    "b": "The good is written in nature as well. From the ant we would have learned not to rob.",
+    "b2": "The list goes on: fidelity from the dove, and courtesy from the rooster, which appeases before it approaches. Rabbi Yohanan leans on a verse in Job, \"who teaches us through the beasts of the earth\". But one might also learn cruelty from animals. To know that one should learn honesty from the ant and not predation from the wolf, one must already have some sense of what is good. Nature teaches those who know what to look for.",
+    "next": "Is the whole Torah written in nature? No, says the Talmud in Yoma, and it divides the mitzvot in two. Of the first kind it says:"
+   },
+   {
+    "k": "chazal",
+    "t": "It is right that they be written",
+    "q": "Had they not been written, it is right that they should be written; and these are they: idolatry, sexual immorality, bloodshed, robbery and blasphemy.",
+    "orig": "דין הוא שיכתבו, ואלו הן: עבודה זרה, וגלוי עריות, ושפיכות דמים, וגזל, וברכת השם",
+    "sub": "Yoma 67b",
+    "src": "https://www.sefaria.org/Yoma.67b?lang=bi",
+    "b": "Had these not been written, they ought to have been. Conscience recognises them by itself. (The Hebrew says \"blessing the Name\", a clean expression for cursing it.)",
+    "b2": "These are called \"ordinances\", and Saadya called them rational commandments. A society with no ban on murder and robbery cannot exist, so every people arrives at them. And still the Torah wrote them down. Reason knows that robbery is wrong, but it is also expert at finding excuses. The command gives force to what we already knew, at the moment when it is convenient to forget.",
+    "next": "Of the second kind, such as pork and shaatnez, something quite different is said."
+   },
+   {
+    "k": "chazal",
+    "t": "I, the Lord, decreed it",
+    "q": "I, the Lord, decreed it, and you have no right to question them.",
+    "orig": "אני ה׳ חקקתיו, ואין לך רשות להרהר בהן",
+    "sub": "Yoma 67b",
+    "src": "https://www.sefaria.org/Yoma.67b?lang=bi",
+    "b": "Here there is no explanation. There is a command.",
+    "b2": "These are the \"statutes\", and the Talmud admits frankly that Satan and the nations raise objections to them. It fears that we will say, \"these are empty acts\". Its answer is not an explanation but a relationship: \"I am the Lord.\" Some things we do because we understand them, and some because we trust the one who asked. Between people who are close, too, both kinds exist.",
+    "next": "Now a question for the soul: when I refrain, may I also desire?"
+   },
+   {
+    "k": "rishonim",
+    "t": "I desire it, but what can I do",
+    "q": "Let a person not say, \"I have no desire to eat meat with milk, to wear shaatnez, to enter a forbidden union.\" Rather: \"I do desire it, but what can I do, since my Father in Heaven has decreed this for me?\"",
+    "orig": "לא יאמר אדם אי אפשי לאכול בשר בחלב, אי אפשי ללבוש שעטנז, אי אפשי לבוא על הערוה, אלא אפשי ומה אעשה ואבי שבשמים גזר עלי",
+    "sub": "Maimonides, Eight Chapters 6",
+    "src": "https://www.sefaria.org/Eight_Chapters.6?lang=bi",
+    "b": "This is right for laws such as meat with milk. But with murder and robbery, says Maimonides, the desire itself is a sickness. He quietly concedes that morality is not mere decree.",
+    "b2": "Maimonides is facing a contradiction. The philosophers say that one who does not crave evil is better than one who craves it and overcomes. The Sages say that \"the greater the person, the greater his impulse\". He reconciles them: the philosophers spoke of evils that everyone recognises as wicked, and the Sages of prohibitions that only the Torah imposed. A person who says \"I would like to murder, but it is forbidden\" is no hero.",
+    "next": "And when there is no law at all? Ramban finds even that in the Torah."
+   },
+   {
+    "k": "rishonim",
+    "t": "Beyond what is written",
+    "q": "For it is impossible to mention in the Torah all of a person's conduct with his neighbours and friends.",
+    "orig": "לפי שאי אפשר להזכיר בתורה כל הנהגות האדם עם שכניו ורעיו",
+    "sub": "Ramban on Deuteronomy 6:18",
+    "src": "https://www.sefaria.org/Ramban_on_Deuteronomy.6.18?lang=bi",
+    "b": "No code can foresee every neighbour and every quarrel. So a general instruction is given: \"you shall do the right and the good\".",
+    "b2": "Ramban brings an example from the law itself. One who sells a field must first offer it to the neighbour whose land borders it, though no verse says so. The Sages derived this from \"the right and the good\". Something surprising results: a command to go beyond the letter of the law, and a law that requires you to understand on your own. One who looks only for the explicit clause has already missed the intention.",
+    "next": "But the same Abraham who argued over Sodom is silent on the way to Moriah. How does that story end?"
+   },
+   {
+    "k": "tanach",
+    "t": "The last word",
+    "q": "Do not stretch out your hand against the boy.",
+    "orig": "אל תשלח ידך אל הנער",
+    "sub": "Genesis 22:12",
+    "b": "Perhaps the trial tested whether Abraham would give everything, and the lesson is that God does not want this.",
+    "b2": "Rashi brings a midrash in which God tells Abraham: I did not say \"slaughter him\" but \"bring him up\". You have brought him up, now take him down. On this reading Abraham heard a terrible command because he had not yet heard the end of it. Kierkegaard saw the Akedah as the supreme moment of faith, in which ethics is suspended. But in the Torah that moment lasts three days, and is cut short by a voice that calls twice: \"Abraham, Abraham\".",
+    "next": "So the two Abrahams meet: the one who demanded justice, and the one who at the end heard a voice that stopped the knife."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Rabbi Yohanan",
+      "d": "Part of morality would be known to us even without the Torah."
+     },
+     {
+      "h": "The passage in Yoma",
+      "d": "Reason recognises some of the laws. Others bind only because they were decreed."
+     },
+     {
+      "h": "Maimonides",
+      "d": "The two kinds even call for different feelings."
+     },
+     {
+      "h": "Ramban",
+      "d": "The written law points to a good wider than itself."
+     },
+     {
+      "h": "Kierkegaard",
+      "d": "At the Akedah, faith stands above ethics. Many Jewish readers answer from the ending: God refuses the sacrifice (summarised)."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Does God command the good because it is good, or is it good because He commanded it?",
+    "b": "Which Abraham is your model, the one at Sodom or the one at the Akedah?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-10",
+  "label": "Shiur 10",
+  "category": "ב",
+  "title": "Prayer",
+  "subtitle": "Why ask anything of a God who does not change?",
+  "minutes": 5,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Berakhot 26b",
+      "d": "Patriarchs or offerings"
+     },
+     {
+      "h": "Maimonides, Laws of Prayer 1:1",
+      "d": "A mitzvah every day"
+     },
+     {
+      "h": "Ramban on Sefer HaMitzvot, Positive 5",
+      "d": "Kindness, not obligation"
+     },
+     {
+      "h": "Joseph Albo, Sefer HaIkkarim 4:18",
+      "d": "Who withholds the good"
+     },
+     {
+      "h": "Kuzari 3:5",
+      "d": "Food for the soul"
+     },
+     {
+      "h": "Nefesh HaChayim 2:11",
+      "d": "Like a soldier"
+     },
+     {
+      "h": "Joseph B. Soloveitchik, \"Redemption, Prayer, Talmud Torah\" (paraphrase)",
+      "d": "Learning to say \"I need\""
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "Patriarchs or offerings",
+    "q": "Rabbi Yose son of Rabbi Hanina said: the prayers were established by the Patriarchs. Rabbi Joshua ben Levi said: they were established to correspond to the daily offerings.",
+    "orig": "רבי יוסי ברבי חנינא אמר: תפלות אבות תקנום. רבי יהושע בן לוי אמר: תפלות כנגד תמידין תקנום",
+    "sub": "Berakhot 26b",
+    "src": "https://www.sefaria.org/Berakhot.26b?lang=bi",
+    "b": "On one view prayer is the voice of Abraham, Isaac and Jacob. On the other it fills the place of the daily offerings.",
+    "b2": "Each Patriarch has a prayer and an hour. Abraham stood before God in the morning, after the destruction of Sodom. Isaac went out \"to meditate in the field\" toward evening. Jacob \"came upon the place\" at night, fleeing his home. Three hours and three states of soul. The Talmud does not choose between the opinions but joins them: the Patriarchs established the prayers, and the Sages fixed their times by the offerings. The heart came first, and the timetable protects it.",
+    "next": "A cry, or a service? Maimonides rules that it is an obligation of the Torah itself."
+   },
+   {
+    "k": "rishonim",
+    "t": "A mitzvah every day",
+    "q": "It is a positive commandment to pray every day.",
+    "orig": "מצות עשה להתפלל בכל יום",
+    "sub": "Maimonides, Laws of Prayer 1:1",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Prayer_and_the_Priestly_Blessing.1.1?lang=bi",
+    "b": "\"To serve Him with all your heart\": what is the service of the heart? It is prayer.",
+    "b2": "Maimonides distinguishes the kernel from the shell. By Torah law there is no fixed number of prayers, no text and no time. There is only the duty to stand before God each day, to praise, to ask and to thank, each person as he is able. The fixed text came only in the days of Ezra, when the people returned from exile with mixed languages and could not form a complete request. The prayer book is an aid to those who have fallen silent.",
+    "next": "Ramban disagrees, and his objection is gentler than the ruling."
+   },
+   {
+    "k": "rishonim",
+    "t": "Kindness, not obligation",
+    "q": "The whole matter of prayer is no obligation at all; it is of the Creator's kindness to us that He hears and answers whenever we call to Him.",
+    "orig": "כל ענין התפלה אינו חובה כלל אבל הוא ממדת חסד הבורא יתברך עלינו ששומע ועונה בכל קראנו אליו",
+    "sub": "Ramban on Sefer HaMitzvot, Positive 5",
+    "src": "https://www.sefaria.org/Hasagot_HaRamban_on_Sefer_HaMitzvot,_Positive_Commandments.5?lang=bi",
+    "b": "It is not we who give God prayer. He gives it to us, by listening.",
+    "b2": "For Ramban, \"to serve Him with all your heart\" does not command prayer, but whole-hearted intention in all the mitzvot. Yet he adds an important reservation: in a time of trouble prayer is a Torah obligation, like the sounding of trumpets \"against the enemy who oppresses you\". When the community is in distress, crying out is an admission that Someone hears. On ordinary days we are invited, and in days of trouble we are summoned.",
+    "next": "\"He hears and answers.\" But how can the Unchanging answer? Albo replies: look at the farmer."
+   },
+   {
+    "k": "rishonim",
+    "t": "Who withholds the good",
+    "q": "If a person does not prepare himself to receive that flow, he himself withholds the good from himself.",
+    "orig": "ואם לא יכין האדם עצמו לקבל השפע ההוא הנה הוא המונע טוב מעצמו",
+    "sub": "Joseph Albo, Sefer HaIkkarim 4:18",
+    "src": "https://www.sefaria.org/Sefer_HaIkkarim,_Maamar_4.18?lang=bi",
+    "b": "Suppose a year of good harvest was decreed, and a man did not plough or sow. The rain falls and nothing grows. Prayer is the ploughing: God has not changed, you have.",
+    "b2": "Albo opens with the argument of those who deny prayer. If good has been decreed for a person, there is no need to pray, and if not, how would prayer help? He answers that every good decree is given on a condition, to one who stands at a certain level. Prayer raises a person to another level, and there a different decree applies. So a harsh decree can lapse as well, because the person on whom it was decreed is no longer that person.",
+    "next": "Prayer ploughs the one who prays. Halevi moves from the field to the table."
+   },
+   {
+    "k": "rishonim",
+    "t": "Food for the soul",
+    "q": "This order is to the soul as food is to the body: one prays for his soul and eats for his body.",
+    "orig": "והסדר הזה מהנפש כסדר המזון מהגוף, מתפלל לנפשו ונזון לגופו",
+    "sub": "Kuzari 3:5",
+    "src": "https://www.sefaria.org/Kuzari.3.5?lang=bi",
+    "b": "The blessing of one prayer lasts until the next, as the strength of the day's meal lasts until night.",
+    "b2": "Halevi's pious man does not withdraw from the world. He is a \"ruler\" who gives each power of his soul its share, and then gathers them all for prayer. Between one prayer and the next, he says, the soul is darkened by contact with worldly concerns, and prayer cleanses it again. And as there is a larger meal, so there is Shabbat. The fixed habit that looks to us like compulsion is to him like mealtimes: no one eats only when inspired.",
+    "next": "Both of them still speak of what I receive. Rabbi Hayyim of Volozhin asks me to forget myself."
+   },
+   {
+    "k": "kabbalah",
+    "t": "Like a soldier",
+    "q": "As a soldier casts aside all his own affairs and needs, and gives his life willingly for the king's honour alone…",
+    "orig": "שכמו שהאיש מאנשי החיל משליך כל ענינו וצרכי עצמו מנגד ומוסר נפשו ברצונו רק על כבוד המלך",
+    "sub": "Nefesh HaChayim 2:11",
+    "src": "https://www.sefaria.org/Nefesh_HaChayim,_Gate_II.11?lang=bi",
+    "b": "So, he says, should an upright person pray: to add strength to holiness, and not to ask for himself.",
+    "b2": "He knows that the law permits a person to add requests for his own needs, and he does not cancel it. But he asks how one can plead for the removal of suffering that may have come to heal. His answer runs deep: when a person suffers, the Divine Presence suffers with him. One who prays about the pain above, and not only his own, discovers that his own pain is included in the prayer.",
+    "next": "And Rabbi Soloveitchik brings us back to need."
+   },
+   {
+    "k": "modern",
+    "t": "Learning to say \"I need\"",
+    "sub": "Joseph B. Soloveitchik, \"Redemption, Prayer, Talmud Torah\" (paraphrase)",
+    "b": "A slave does not even know what he lacks. To discover the need and dare to give it a voice is already the beginning of redemption.",
+    "b2": "He describes stages. First the slave is silent, for suffering seems to him natural. Then comes a cry without words, like the cry of Israel in Egypt. Only afterwards comes speech, when a person knows what he truly lacks and not merely what he wants. That is why, he says, the heart of the Amidah is its petitions and not its praises. The person who stands before God does not hide his dependence.",
+    "next": "Perhaps this is why we ask the One who knows everything. He knows. It is we who must find out."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Rabbi Yose son of Rabbi Hanina and Rabbi Joshua ben Levi",
+      "d": "The personal cry of the Patriarchs, or a fixed service in place of the offerings."
+     },
+     {
+      "h": "Maimonides and Ramban",
+      "d": "A Torah obligation, or a kindness of God's to which the Sages gave a framework."
+     },
+     {
+      "h": "Albo and Halevi",
+      "d": "Prayer changes, or nourishes, the one who prays."
+     },
+     {
+      "h": "Rabbi Hayyim of Volozhin and Rabbi Soloveitchik",
+      "d": "Forget one's needs, or bring them as the heart of prayer."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Is prayer for my sake, or for God's?",
+    "b": "Albo explains how prayer changes the one who prays. What would you say to him about praying for someone else?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-11",
+  "label": "Shiur 11",
+  "category": "ג",
+  "title": "Free will and foreknowledge",
+  "subtitle": "If God already knows, am I free?",
+  "minutes": 4,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Avot 3:15",
+      "d": "Two truths side by side"
+     },
+     {
+      "h": "Maimonides, Laws of Repentance 5:5",
+      "d": "The problem at full strength"
+     },
+     {
+      "h": "Raavad's objection, Laws of Repentance 5:5",
+      "d": "Do not begin what you cannot finish"
+     },
+     {
+      "h": "Raavad's objection, Laws of Repentance 5:5",
+      "d": "Like an astrologer"
+     },
+     {
+      "h": "Kuzari 5:20",
+      "d": "Knowledge is not a cause"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "Two truths side by side",
+    "q": "All is foreseen, and freedom is given.",
+    "orig": "הכל צפוי, והרשות נתונה",
+    "sub": "Avot 3:15",
+    "src": "https://www.sefaria.org/Pirkei_Avot.3.15?lang=bi",
+    "b": "Rabbi Akiva sets them together and does not explain. He simply refuses to give up either one.",
+    "b2": "The next clauses of the mishnah balance each other in the same way: \"the world is judged with goodness, and all is according to the majority of deeds\". There is mercy, and there is reckoning. Rabbi Akiva, who died a martyr, is not speaking from comfort. Perhaps he is not stating a philosophical problem but a way to live: to act as though everything depends on you, and to know that you are not alone.",
+    "next": "Maimonides cannot leave it there. He says the problem out loud."
+   },
+   {
+    "k": "rishonim",
+    "t": "The problem at full strength",
+    "q": "If He knew that this one would be righteous, it is impossible that he not be righteous.",
+    "orig": "אם ידע שהוא יהיה צדיק אי אפשר שלא יהיה צדיק",
+    "sub": "Maimonides, Laws of Repentance 5:5",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Repentance.5.5?lang=bi",
+    "b": "His answer: God's knowledge is not something separate from Him, as ours is from us, and so we cannot grasp it. But there is no doubt that a person's deeds are in his own hands.",
+    "b2": "Maimonides could not give up freedom. In the preceding law he asks: had it been decreed that a person be righteous or wicked, what place would there be for the Torah at all, and by what justice would God punish the wicked? So he gives up something else, the demand to understand how God knows. The answer, he writes, is \"longer than the earth and broader than the sea\".",
+    "next": "The Raavad reads over his shoulder, and loses patience."
+   },
+   {
+    "k": "rishonim",
+    "t": "Do not begin what you cannot finish",
+    "q": "This author did not follow the custom of the wise, for one should not begin a thing that he does not know how to finish.",
+    "orig": "לא נהג זה המחבר מנהג החכמים שאין אדם מתחיל בדבר ולא ידע להשלימו",
+    "sub": "Raavad's objection, Laws of Repentance 5:5",
+    "src": "https://www.sefaria.org/Hasagot_HaRaavad_on_Mishneh_Torah,_Repentance.5.5?lang=bi",
+    "b": "Better, he says, to leave the simple in their simplicity than to raise a doubt and then send them back to faith.",
+    "b2": "The Raavad, Rabbi Abraham ben David of Provence, was an older contemporary of Maimonides. His objections are sharp, but he took the trouble to write them on the whole code, and that is a kind of respect. His claim here is not that Maimonides is wrong. It is a teacher's claim: there are readers with whom the question will remain and the answer will not. May one open a question before someone who cannot bear it? That is a question about education, not only philosophy.",
+    "next": "Still, he feels he owes the reader something, and tries for himself."
+   },
+   {
+    "k": "rishonim",
+    "t": "Like an astrologer",
+    "q": "His knowledge is not a decree; it is like the knowledge of the astrologers.",
+    "orig": "אין ידיעתו גזירה אבל היא כידיעת האצטגנינים",
+    "sub": "Raavad's objection, Laws of Repentance 5:5",
+    "src": "https://www.sefaria.org/Hasagot_HaRaavad_on_Mishneh_Torah,_Repentance.5.5?lang=bi",
+    "b": "The astrologer sees what will happen and does not cause it. And then, with rare honesty, the Raavad admits that this answer, too, is not enough.",
+    "b2": "On his proposal God handed a person's fortunes to the power of the constellations, but gave him an intellect able to lift him out from under them. God knows the power of the constellation, and knows whether the intellect will overcome it. This is the knowledge of one who knows the forces at work, not of one who decrees the outcome. And then he concludes: \"and all this is not worth it\". Few critics in history have criticised themselves like this.",
+    "next": "To know is not to cause. Halevi had already put it more precisely."
+   },
+   {
+    "k": "rishonim",
+    "t": "Knowledge is not a cause",
+    "q": "Knowledge of what will be is not the cause of its being, just as knowledge of what has been is not the cause of its having been.",
+    "orig": "אין הידיעה במה שיהיה היא הסבה בהיותו, כאשר הידיעה במה שהיה איננה סבה להיותו",
+    "sub": "Kuzari 5:20",
+    "src": "https://www.sefaria.org/Kuzari.5.20?lang=bi",
+    "b": "My knowledge of yesterday did not cause yesterday. So it is with God's knowledge of tomorrow.",
+    "b2": "Halevi sorts the causes of things in the world: divine, natural, accidental and chosen. Choice is a real kind of cause and not an illusion. And he brings a proof from life: even one who denies the possible in words prepares weapons against an enemy and food against hunger. No one lives as though everything were decreed. Praise and blame, too, without which there is no society, assume that a person could have chosen otherwise.",
+    "next": "Each chose what to give up: God's knowledge, freedom, or the demand to understand everything."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Rabbi Akiva",
+      "d": "Both are true. He offers no theory."
+     },
+     {
+      "h": "Maimonides",
+      "d": "Both are true, because God's knowledge is not like ours. The question is greater than our understanding."
+     },
+     {
+      "h": "Raavad",
+      "d": "One should not raise a question without an answer. His suggestion: God foresees without decreeing."
+     },
+     {
+      "h": "Halevi",
+      "d": "Knowledge does not cause what is known."
+     },
+     {
+      "h": "Gersonides and Crescas",
+      "d": "Gersonides limits what God knows of a future choice. Crescas holds that the will, too, has causes (both summarised)."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "What must give way: God's knowledge, our freedom, or our demand to understand?",
+    "b": "Which of these would be hardest for you to lose?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-12",
+  "label": "Shiur 12",
+  "category": "ג",
+  "title": "Character and the golden mean",
+  "subtitle": "Is the good person balanced, or extreme in the right places?",
+  "minutes": 4,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Maimonides, Eight Chapters 4",
+      "d": "The middle"
+     },
+     {
+      "h": "Maimonides, Laws of Character 1:6",
+      "d": "You too"
+     },
+     {
+      "h": "Maimonides, Laws of Character 2:3",
+      "d": "When the middle is not enough"
+     },
+     {
+      "h": "Ramban on Leviticus 19:2",
+      "d": "A scoundrel with permission"
+     },
+     {
+      "h": "Moshe Hayyim Luzzatto, Mesillat Yesharim, Introduction",
+      "d": "The well known is forgotten"
+     }
+    ]
+   },
+   {
+    "k": "rishonim",
+    "t": "The middle",
+    "q": "Good deeds are balanced deeds, midway between two extremes that are both bad, one of them excess and the other deficiency.",
+    "orig": "המעשים הטובים הם המעשים השווים הממוצעים בין שתי קצוות ששתיהן רע, האחת מהן תוספות, והשנית חסרון",
+    "sub": "Maimonides, Eight Chapters 4",
+    "src": "https://www.sefaria.org/Eight_Chapters.4?lang=bi",
+    "b": "Generosity between miserliness and waste, courage between recklessness and fear. This is Aristotle in essence, and Maimonides does not hide that he learned from the philosophers.",
+    "b2": "Maimonides speaks as a physician. As one sick in body may crave earth and charcoal, so one sick in soul sees the bad as good, and so he needs \"physicians of the soul\". The treatment is practice. A miser is not cured by a lecture on generosity. He must give again and again, even more than is proper, until the hand grows used to it, and then return to the middle. Character is acquired by deeds and not by resolutions.",
+    "next": "But when he writes law, the reason for the middle path changes."
+   },
+   {
+    "k": "rishonim",
+    "t": "You too",
+    "q": "As He is called gracious, you too be gracious; as He is called compassionate, you too be compassionate.",
+    "orig": "מה הוא נקרא חנון אף אתה היה חנון. מה הוא נקרא רחום אף אתה היה רחום",
+    "sub": "Maimonides, Laws of Character 1:6",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Human_Dispositions.1.6?lang=bi",
+    "b": "Aristotle's man strives to be an excellent human being. The Jew of Maimonides walks after God.",
+    "b2": "The source is a rabbinic teaching on the verse \"you shall walk in His ways\". How can one walk in the ways of One who is not seen? Through His qualities. Whoever has read the second shiur will ask: did we not say that God has no attributes? Maimonides replies in the Guide that these are attributes of His actions and not of His essence. We do not know what God is, but we know how to act like Him.",
+    "next": "No longer \"be balanced\" but \"be like Him\". And at once an exception appears."
+   },
+   {
+    "k": "rishonim",
+    "t": "When the middle is not enough",
+    "q": "There are traits in which a person may not follow the middle; he must move from the one extreme all the way to the other.",
+    "orig": "ויש דעות שאסור לו לאדם לנהג בהן בבינונית אלא יתרחק מן הקצה האחד עד הקצה האחר",
+    "sub": "Maimonides, Laws of Character 2:3",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Human_Dispositions.2.3?lang=bi",
+    "b": "He means pride, and after it anger. Perhaps because both of them seat the self on God's throne.",
+    "b2": "Of Moses it is said not that he was \"humble\" but \"very humble\", and the word \"very\" is here a matter of law. On anger, too, he brings a sharp saying of the Sages: \"whoever is angry, it is as if he worships idols\". And what of a parent or leader who must inspire awe? Let him appear angry, while his mind stays composed within. One may use the face of anger. One may not be in its power.",
+    "next": "The middle is not enough for every trait. Ramban adds: the law is not enough either."
+   },
+   {
+    "k": "rishonim",
+    "t": "A scoundrel with permission",
+    "q": "And so he would be a scoundrel with the Torah's permission.",
+    "orig": "והנה יהיה נבל ברשות התורה",
+    "sub": "Ramban on Leviticus 19:2",
+    "src": "https://www.sefaria.org/Ramban_on_Leviticus.19.2?lang=bi",
+    "b": "A person can eat only kosher food and be a glutton, speak only what is permitted and be coarse. Every test comes back normal, and the person is crude. That is why it says \"you shall be holy\".",
+    "b2": "Ramban differs here from Rashi, who explained \"you shall be holy\" as keeping away from sexual sin. For Ramban it is a general command that follows the details, as is the Torah's way: it lists prohibitions, and then says a sentence that closes the gap between them. So, too, between people: after the prohibitions comes \"do the right and the good\". Holiness is not a secret of ascetics. It is the question of how you eat and how you speak when everything is permitted.",
+    "next": "Who does not know this? Everyone knows it, says Luzzatto, and that is exactly the problem."
+   },
+   {
+    "k": "kabbalah",
+    "t": "The well known is forgotten",
+    "q": "In proportion to how famous these things are, and how plain their truth, so is neglect of them common and forgetting great.",
+    "orig": "שכפי רב פרסומם וכנגד מה שאמתתם גלויה לכל, כך ההעלם מהם מצוי מאד והשכחה רבה",
+    "sub": "Moshe Hayyim Luzzatto, Mesillat Yesharim, Introduction",
+    "src": "https://www.sefaria.org/Mesillat_Yesharim,_Introduction?lang=bi",
+    "b": "What everyone knows, no one examines. So he writes a book that contains, in his own words, nothing new.",
+    "b2": "Luzzatto was a kabbalist and a poet, and printed the book in Amsterdam in 1740 after years of persecution. He complains that sharp minds devote themselves to deep sciences and leave piety to the simple, until it seems that a pious man is one who recites many psalms. So he asks that the book not be read once, but returned to, as one looks into a mirror.",
+    "next": "The last question is not \"am I allowed?\" but \"whom do I resemble when I do this?\""
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Aristotle, and Maimonides in the Eight Chapters",
+      "d": "Virtue is balance."
+     },
+     {
+      "h": "Maimonides in the Laws of Character",
+      "d": "The aim is to resemble God, and with pride and anger one must go all the way to the edge."
+     },
+     {
+      "h": "Ramban",
+      "d": "Holiness is restraint even within what is permitted."
+     },
+     {
+      "h": "Luzzatto",
+      "d": "The problem is not lack of knowledge but lack of attention."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Is the ideal a balanced person, or a holy one?",
+    "b": "Choose one trait. What is your small step this week?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-13",
+  "label": "Shiur 13",
+  "category": "ג",
+  "title": "Reward and punishment",
+  "subtitle": "Where is justice done, and should we think about the reward?",
+  "minutes": 4,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Kiddushin 39b",
+      "d": "The child who fell"
+     },
+     {
+      "h": "Maimonides, Laws of Repentance 9:1",
+      "d": "Not wages but working conditions"
+     },
+     {
+      "h": "Avot 1:3",
+      "d": "Not like servants"
+     },
+     {
+      "h": "Avot 4:2",
+      "d": "The reward of a mitzvah"
+     },
+     {
+      "h": "Maimonides, Laws of Repentance 10:2",
+      "d": "Truth because it is truth"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "The child who fell",
+    "q": "There is no reward for a mitzvah in this world.",
+    "orig": "שכר מצוה בהאי עלמא ליכא",
+    "sub": "Kiddushin 39b",
+    "src": "https://www.sefaria.org/Kiddushin.39b?lang=bi",
+    "b": "A father asked his son to climb up and bring him chicks. The son honoured his father and sent away the mother bird, the two mitzvot for which long life is promised, and he fell and died. Rabbi Yaakov concludes: there is no reward for a mitzvah in this world.",
+    "b2": "The Talmud links the story to Elisha ben Avuya, the Sage who became \"the Other\". By one tradition he saw such an event and lost his faith. And Rabbi Yaakov, who says \"there is no reward for a mitzvah in this world\", was his daughter's son. Had Elisha read the verse as his grandson did, says the Talmud, he would not have sinned. The same death and the same verse: one fled from the Torah, and the other found depth in it.",
+    "next": "\"Long life\", then, is in the world to come. And what of the rain and grain in the Shema?"
+   },
+   {
+    "k": "rishonim",
+    "t": "Not wages but working conditions",
+    "q": "He will remove from us all the things that prevent us from doing it, such as sickness, war, hunger and the like.",
+    "orig": "שיסיר ממנו כל הדברים המונעים אותנו מלעשותה כגון חלי ומלחמה ורעב וכיוצא בהן",
+    "sub": "Maimonides, Laws of Repentance 9:1",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Repentance.9.1?lang=bi",
+    "b": "The blessings in the Torah are not a salary. They remove obstacles, so that we will be free to learn and to practise.",
+    "b2": "This is also why, he says, the Sages and prophets longed for the days of the Messiah: not to rule over nations and not to eat and drink, but to be free for Torah and wisdom. The reverse is true as well: one who abandons the Torah out of plenty loses the leisure he put to bad use. Blessing and curse, then, are kinds of time, open time and blocked time.",
+    "next": "But should we think of wages at all? Antigonus had already objected."
+   },
+   {
+    "k": "chazal",
+    "t": "Not like servants",
+    "q": "Do not be like servants who serve the master in order to receive a prize.",
+    "orig": "אל תהיו כעבדים המשמשין את הרב על מנת לקבל פרס",
+    "sub": "Avot 1:3",
+    "src": "https://www.sefaria.org/Pirkei_Avot.1.3?lang=bi",
+    "b": "One who serves for a prize is really working for himself.",
+    "b2": "According to Avot de-Rabbi Natan this sentence caused a disaster. Two disciples, Zadok and Boethus, understood from it that there is no reward at all, and said: is it conceivable that a labourer should work all day and not receive his wage in the evening? So, by this tradition, the Sadducees and Boethusians were born. Antigonus did not say there is no reward. He said what should move you. The difference is fine, and one who misses it loses everything.",
+    "next": "If not a prize, what remains? Ben Azzai answers: the next good deed."
+   },
+   {
+    "k": "chazal",
+    "t": "The reward of a mitzvah",
+    "q": "The reward of a mitzvah is a mitzvah.",
+    "orig": "ששכר מצוה, מצוה.",
+    "sub": "Avot 4:2",
+    "src": "https://www.sefaria.org/Pirkei_Avot.4.2?lang=bi",
+    "b": "One good deed opens a door to another. That is the reward.",
+    "b2": "And so on the other side: \"one transgression leads to another\". Ben Azzai is describing a law of the soul and not only a heavenly account. Each deed trains the one after it, and changes the person who will face the next choice. So he tells us to run even to a minor mitzvah. Not because it is worth much, but because you do not know where it leads.",
+    "next": "Maimonides gathers both sayings into one portrait, of Abraham."
+   },
+   {
+    "k": "rishonim",
+    "t": "Truth because it is truth",
+    "q": "He does the truth because it is truth.",
+    "orig": "עושה האמת מפני שהוא אמת",
+    "sub": "Maimonides, Laws of Repentance 10:2",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Repentance.10.2?lang=bi",
+    "b": "So works one who works out of love. We teach children with sweets, and Maimonides does not mock that, but one does not remain a child.",
+    "b2": "What does such love look like? In the next law Maimonides surprises us and compares it to a person \"sick with love\", whose mind is never free of his beloved, sitting or rising. The entire Song of Songs, he says, is a parable for this. The great rationalist ends the Laws of Repentance not with a proof but with longing. And he adds at once: love is according to knowledge, a little for a little and much for much.",
+    "next": "And for us, facing a person who suffers, a modest lesson remains: never calculate what he did."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Rabbi Yaakov",
+      "d": "Reward belongs to the world to come, not to this world."
+     },
+     {
+      "h": "Maimonides",
+      "d": "The goods of this world only clear the way. The true reward is the knowledge of God."
+     },
+     {
+      "h": "Antigonus and Ben Azzai",
+      "d": "Do not serve in order to receive a prize. The deed carries its own reward."
+     },
+     {
+      "h": "Ramban",
+      "d": "The final reward is for body and soul together, after resurrection (summarised)."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Is reward something added to the good, or the good itself?",
+    "b": "Does moving the reward to the world to come solve the problem, or hide it?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-14",
+  "label": "Shiur 14",
+  "category": "ג",
+  "title": "The righteous who suffer",
+  "subtitle": "Can suffering be explained, and should we try?",
+  "minutes": 5,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Berakhot 7a",
+      "d": "Moses asked, too"
+     },
+     {
+      "h": "Berakhot 5a",
+      "d": "Let him examine his deeds"
+     },
+     {
+      "h": "Berakhot 5b",
+      "d": "Neither them nor their reward"
+     },
+     {
+      "h": "Guide of the Perplexed III:12",
+      "d": "Most evils"
+     },
+     {
+      "h": "Guide of the Perplexed III:23",
+      "d": "A knowledge no trouble can touch"
+     },
+     {
+      "h": "Joseph B. Soloveitchik, Kol Dodi Dofek (paraphrase)",
+      "d": "From fate to destiny"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "Moses asked, too",
+    "q": "Why is there a righteous person who prospers, and a righteous person who suffers?",
+    "orig": "מפני מה יש צדיק וטוב לו, ויש צדיק ורע לו",
+    "sub": "Berakhot 7a",
+    "src": "https://www.sefaria.org/Berakhot.7a?lang=bi",
+    "b": "Slowly now, for one of our readers may be living this. One tradition says that Moses was answered. Rabbi Meir says he was not.",
+    "b2": "The Talmud tries an explanation: the righteous who prosper are children of the righteous, and the righteous who suffer are children of the wicked. At once it rejects this, for it is written \"each shall die for his own sin\", and replaces it with another: perhaps he is not wholly righteous. Then Rabbi Meir says that Moses was not answered at all: \"I will be gracious to whom I will be gracious\", even if he is not worthy. The editors left us both the explanations and the refusal to explain.",
+    "next": "As long as this is unsettled, what should the sufferer do? Rava turns him toward himself."
+   },
+   {
+    "k": "chazal",
+    "t": "Let him examine his deeds",
+    "q": "If a person sees sufferings come upon him, let him examine his deeds.",
+    "orig": "אם רואה אדם שיסורין באין עליו — יפשפש במעשיו",
+    "sub": "Berakhot 5a",
+    "src": "https://www.sefaria.org/Berakhot.5a?lang=bi",
+    "b": "Notice to whom this is said: to the sufferer, about himself. It gives no licence to examine another person's deeds. And if he found nothing, perhaps these are sufferings of love.",
+    "b2": "The order matters. First his deeds, then neglect of Torah, and only if nothing is found, sufferings of love. And the Talmud argues over the definition: are these only sufferings that do not keep a person from Torah or from prayer? It requires that the person accept them willingly, and goes on to question whether grave disasters are included at all. The Sages did not want us to call every pain \"love\". They knew how much that word can wound.",
+    "next": "A lofty idea, until you are the one lying in bed. On the next page Rabbi Yohanan asks his sick friend: are your sufferings dear to you?"
+   },
+   {
+    "k": "chazal",
+    "t": "Neither them nor their reward",
+    "q": "Neither they nor their reward.",
+    "orig": "לא הן ולא שכרן",
+    "sub": "Berakhot 5b",
+    "src": "https://www.sefaria.org/Berakhot.5b?lang=bi",
+    "b": "Rabbi Hiyya bar Abba gives up both the suffering and its reward. And then Rabbi Yohanan gives him his hand and raises him up.",
+    "b2": "Afterwards Rabbi Yohanan himself falls ill. Rabbi Hanina comes and asks him the same question, and he gives the same answer. \"Why did he not raise himself?\" asks the Talmud, and replies: \"A prisoner does not free himself from prison.\" Rabbi Yohanan was a bereaved father who had buried ten sons, and carried with him a bone of the tenth. One who knows everything about suffering needs another person's hand.",
+    "next": "The theory has met the patient. Maimonides, a physician, looks for causes."
+   },
+   {
+    "k": "rishonim",
+    "t": "Most evils",
+    "q": "The third kind of evil is what befalls any person through his own action, and this is the majority.",
+    "orig": "והמין השלישי מן הרעות הוא מה שימצא כל אחד מבני אדם מפעולתו בעצמו – וזהו הרוב",
+    "sub": "Guide of the Perplexed III:12",
+    "src": "https://www.sefaria.org/Guide_for_the_Perplexed,_Part_3.12?lang=bi",
+    "b": "There is evil that comes from our being made of matter, and evil that people do to one another. But the largest part is what a person causes himself. A sober truth, which one does not bring to a house of mourning.",
+    "b2": "The chapter was written against those who claimed that there is more evil in the world than good. Their mistake, says Maimonides, is that they measure the universe by themselves, as though everything had been created for their sake. He adds a fine observation: the more necessary a thing is, the more plentiful and cheap, air before water, and water before food. We suffer mostly from the pursuit of luxuries, which has no end.",
+    "next": "But Job caused himself nothing. What did he gain in the end?"
+   },
+   {
+    "k": "rishonim",
+    "t": "A knowledge no trouble can touch",
+    "q": "But when he came to know God with a true knowledge, he admitted that true felicity, which is the knowledge of God, is assured without doubt to all who know Him, and that none of all these troubles can disturb it for a person.",
+    "orig": "אבל כשידע האלוה ידיעה אמיתית, הודה שההצלחה האמיתית, אשר היא ידיעת האלוה, היא מוכנת, בלא ספק, לכל מי שידעהו – ולא תערבבה על האדם צרה מאלו הצרות כולם",
+    "sub": "Guide of the Perplexed III:23",
+    "src": "https://www.sefaria.org/Guide_for_the_Perplexed,_Part_3.23?lang=bi",
+    "b": "At first Job knew God only by tradition. In the end he knew truly, and the loss was no longer able to destroy him.",
+    "b2": "Maimonides notices that Scripture does not say Job was wise, only that he was blameless and upright. To each of the friends he assigns a philosophical system, and they seem to him like authors of books and not like friends. In the end Job says, \"I had heard of You by the hearing of the ear, but now my eye has seen You\". He did not receive an explanation. He received another kind of nearness. One who thinks that health and children are the final goal will collapse when they are lost. But can a bereaved father say this? On that even the friends were silent for the first seven days.",
+    "next": "Rabbi Soloveitchik gently closes the question of \"why\"."
+   },
+   {
+    "k": "modern",
+    "t": "From fate to destiny",
+    "sub": "Joseph B. Soloveitchik, Kol Dodi Dofek (paraphrase)",
+    "b": "From where we stand there is no answer to \"why\". Halakhah asks another question: what will the sufferer do with his suffering? So fate turns into destiny.",
+    "b2": "He distinguishes between two kinds of existence. In an \"existence of fate\" a person is an object to whom things happen: born without being asked, and dying without consent. In an \"existence of destiny\" he becomes one who acts within what was forced upon him. Suffering obliges him to rise, to do good and to repair. The address was given on Israel's Independence Day in 1956, and he applied it to the people as well: the question put to the individual in his pain is put to the nation after the Holocaust.",
+    "next": "This is not evasion, as long as no one is told to stop crying out. Job cried out, and God said that he had spoken rightly."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Two traditions about Moses",
+      "d": "God explained it to him, or declined to explain."
+     },
+     {
+      "h": "Rava",
+      "d": "Suffering calls for self-examination, and may be suffering of love."
+     },
+     {
+      "h": "Rabbi Hiyya bar Abba",
+      "d": "Wants neither the suffering nor its reward."
+     },
+     {
+      "h": "Maimonides",
+      "d": "Most evil is of our own making, and knowledge of God lifts one above loss."
+     },
+     {
+      "h": "Rabbi Soloveitchik",
+      "d": "Not to explain but to respond (paraphrased)."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Does suffering need a reason, or an answer in deeds?",
+    "b": "Think of one person who is suffering now. What does he need from you, an explanation or an outstretched hand?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-15",
+  "label": "Shiur 15",
+  "category": "ג",
+  "title": "Teshuvah",
+  "subtitle": "Can the past be changed?",
+  "minutes": 5,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Yoma 86b",
+      "d": "Deliberate sins like merits"
+     },
+     {
+      "h": "Yoma 86b",
+      "d": "Four words"
+     },
+     {
+      "h": "Maimonides, Laws of Repentance 2:1",
+      "d": "The same moment again"
+     },
+     {
+      "h": "Maimonides, Laws of Repentance 2:4",
+      "d": "I am another"
+     },
+     {
+      "h": "Maimonides, Laws of Repentance 7:4",
+      "d": "Where penitents stand"
+     },
+     {
+      "h": "Abraham Isaac Kook, Orot HaTeshuvah, chapter 1",
+      "d": "Natural, faithful, rational"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "Deliberate sins like merits",
+    "q": "Great is teshuvah, for deliberate sins become for him like merits.",
+    "orig": "גדולה תשובה שזדונות נעשות לו כזכיות",
+    "sub": "Yoma 86b",
+    "src": "https://www.sefaria.org/Yoma.86b?lang=bi",
+    "b": "An almost impossible claim: the intended sin becomes a merit. But another version is also reported in the name of Resh Lakish, that the sins become only errors.",
+    "b2": "The one who says this is no theorist. According to the Talmud, Resh Lakish had been a bandit in his youth, until he met Rabbi Yohanan and became one of the greatest of Israel. The knowledge he gained in his earlier life was not erased. In one passage he is even the study hall's expert on weapons. When he says that deliberate sins become merits, one can hear a man trying to understand what to do with twenty years that cannot be returned.",
+    "next": "How are the two reconciled? The Talmud does it in four words."
+   },
+   {
+    "k": "chazal",
+    "t": "Four words",
+    "q": "Here out of love; there out of fear.",
+    "orig": "כאן מאהבה, כאן מיראה",
+    "sub": "Yoma 86b",
+    "src": "https://www.sefaria.org/Yoma.86b?lang=bi",
+    "b": "Fear softens the past. Love turns it over.",
+    "b2": "One who returns out of fear wants to get away from the past. He says \"I did not mean it\", and the deed shrinks to an error. One who returns out of love does not deny that he meant it. He takes the same force that led him off the path and turns it toward the good, and so even the fall becomes part of the ascent. Both kinds are accepted. But only love is able to look back without running away.",
+    "next": "And how would we know that it truly happened? Maimonides gives a test."
+   },
+   {
+    "k": "rishonim",
+    "t": "The same moment again",
+    "q": "One to whom the same deed comes again, and it is in his power to do it, and he holds back because of teshuvah.",
+    "orig": "זה שבא לידו דבר שעבר בו ואפשר בידו לעשותו ופרש ולא עשה מפני התשובה",
+    "sub": "Maimonides, Laws of Repentance 2:1",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Repentance.2.1?lang=bi",
+    "b": "Not from fear and not from weakness. The same temptation, the same strength, and a different answer.",
+    "b2": "Maimonides gives a daring example: a man who sinned with a woman and later found himself alone with her, with the same love, the same vigour and in the same place, and who turns away. That is complete teshuvah. And one who returns only in old age, when he no longer can? \"Though it is not the finest teshuvah, it avails him.\" He asks for the most and accepts the least. Even one who returns on the day of his death, he writes, is forgiven.",
+    "next": "The same moment and a different person. Maimonides means this almost literally."
+   },
+   {
+    "k": "rishonim",
+    "t": "I am another",
+    "q": "He changes his name, as if to say: I am another, and not the one who did those deeds.",
+    "orig": "ומשנה שמו כלומר אני אחר ואיני אותו האיש שעשה אותן המעשים",
+    "sub": "Maimonides, Laws of Repentance 2:4",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Repentance.2.4?lang=bi",
+    "b": "Changing the name is a declaration: the one who did those deeds is no longer here.",
+    "b2": "The whole list is practical: crying and pleading, charity according to one's means, keeping far from the thing in which one sinned, a changed name, changed conduct and even exile from one's place. A person changes his surroundings, his habits and the name he is called by, everything that holds the old identity in place. But a new name grants no exemption: for wrongs between one person and another, one must still repay and appease the one who was hurt.",
+    "next": "Is he second best, a mended vessel? The Sages said the opposite."
+   },
+   {
+    "k": "rishonim",
+    "t": "Where penitents stand",
+    "q": "Where penitents stand, the perfectly righteous cannot stand.",
+    "orig": "מקום שבעלי תשובה עומדין אין צדיקים גמורין יכולין לעמד בו",
+    "sub": "Maimonides, Laws of Repentance 7:4",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Repentance.7.4?lang=bi",
+    "b": "He has tasted sin and turned away from it, and so he has conquered more.",
+    "b2": "Maimonides brings here the view of Rabbi Abbahu. In the Talmud Rabbi Yohanan disagrees, and holds that the righteous person who never sinned stands higher. Maimonides decided for the penitent, and his reason is the effort. But he also warns those around him: it is forbidden to say to a penitent, \"remember your former deeds\". If God has forgotten, we have no right to recall. Respect for one who returns is part of teshuvah, and it is our duty.",
+    "next": "So far we have spoken of one sinner. Rav Kook opens the window wide."
+   },
+   {
+    "k": "modern",
+    "t": "Natural, faithful, rational",
+    "q": "We find teshuvah in three orders: natural teshuvah, teshuvah of faith, and teshuvah of reason.",
+    "orig": "את התשובה אנו מוצאים בשלש מערכות : א) תשובה טבעית, ב) תשובה אמונית, ג) תשובה שכלית",
+    "sub": "Abraham Isaac Kook, Orot HaTeshuvah, chapter 1",
+    "src": "https://www.sefaria.org/Orot_HaTeshuvah.6.1.1?lang=bi",
+    "b": "Even the body's recovery belongs to teshuvah. Everything strives to return to its root.",
+    "b2": "And what of the other two? The teshuvah of faith comes from tradition and command. The teshuvah of reason is the highest of all, and sees life as one whole in which even the falls find a place. In the chapters that follow he distinguishes sudden teshuvah, like lightning, from gradual teshuvah, and speaks of the return of the people and of the whole world. In his eyes teshuvah is not only the repair of a fault. It is the force that drives development.",
+    "next": "In the eleventh shiur we asked whether we are free. Here is the most practical answer: you are free if you can return."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "The two versions of Resh Lakish",
+      "d": "Deliberate sins become errors, or merits. The Talmud: it depends whether the teshuvah is from fear or from love."
+     },
+     {
+      "h": "Maimonides",
+      "d": "A moral act with a clear test: the same temptation, and this time a refusal."
+     },
+     {
+      "h": "Rav Kook",
+      "d": "A movement that passes through body, faith and mind."
+     },
+     {
+      "h": "Rabbi Soloveitchik",
+      "d": "A person re-creates himself, and the future he chooses gives the past its meaning (paraphrased)."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Does teshuvah erase the past, or put it to use?",
+    "b": "How can a sin become a merit without being justified, and without forgetting the one who was hurt?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-16",
+  "label": "Shiur 16",
+  "category": "ד",
+  "title": "Soul and afterlife",
+  "subtitle": "What remains: a mind, a soul, or a whole person?",
+  "minutes": 4,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Sanhedrin 91b",
+      "d": "The lame and the blind"
+     },
+     {
+      "h": "Maimonides, Laws of Repentance 8:2",
+      "d": "Without a body"
+     },
+     {
+      "h": "Raavad's objection, Laws of Repentance 8:2",
+      "d": "The words of this man"
+     },
+     {
+      "h": "Tanya, Likkutei Amarim 2",
+      "d": "A part of God above"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "The lame and the blind",
+    "q": "He set the lame man upon the blind man, and judged them as one.",
+    "orig": "הרכיב חיגר על גבי סומא, ודן אותם כאחד",
+    "sub": "Sanhedrin 91b",
+    "src": "https://www.sefaria.org/Sanhedrin.91b?lang=bi",
+    "b": "A lame watchman rode on a blind one, and together they ate the figs. Each then pleaded his disability. The owner put them together again and judged them as one. So, says Rabbi, will God judge body and soul.",
+    "b2": "The parable is an answer to Antoninus, the Roman ruler who was Rabbi's friend, and who asked a sharp question. The body can say, \"the soul sinned, for since it left me I lie like a stone\", and the soul can say, \"the body sinned, for I fly in the air like a bird\". Rabbi's answer gives up the search for the guilty party. The sin was done by the partnership, and only the partnership can be judged. Hence, too, the need for resurrection.",
+    "next": "But will they also remain together? Maimonides pictures the final reward without the partner."
+   },
+   {
+    "k": "rishonim",
+    "t": "Without a body",
+    "q": "In the world to come there is no body, only the souls of the righteous alone, without a body.",
+    "orig": "העולם הבא אין בו גוף וגויה אלא נפשות הצדיקים בלבד בלא גוף",
+    "sub": "Maimonides, Laws of Repentance 8:2",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Repentance.8.2?lang=bi",
+    "b": "There is no eating there and no drinking. Only the souls of the righteous, delighting in the radiance of the Divine Presence.",
+    "b2": "His proof is a saying of the Sages: \"in the world to come there is no eating and no drinking... but the righteous sit with their crowns on their heads\". If there is no eating, there is no need of a body. And the crowns? They are the knowledge they attained. He admits that it is hard for us to imagine such a good, as one born blind does not grasp colours. We know only the pleasures of the body, and so we picture eternity as a feast.",
+    "next": "The Raavad hears in this a denial of resurrection, and says so openly."
+   },
+   {
+    "k": "rishonim",
+    "t": "The words of this man",
+    "q": "The words of this man seem to me close to those of one who says that there is no resurrection for bodies, but only for souls.",
+    "orig": "דברי האיש הזה בעיני קרובים למי שאומר אין תחיית המתים לגופות אלא לנשמות בלבד",
+    "sub": "Raavad's objection, Laws of Repentance 8:2",
+    "src": "https://www.sefaria.org/Hasagot_HaRaavad_on_Mishneh_Torah,_Repentance.8.2?lang=bi",
+    "b": "The Sages spoke of the righteous rising in their garments. One cannot wear a garment without a body.",
+    "b2": "He swears: \"by the life of my head, this was not the view of the Sages\". His proofs are very concrete sayings: the righteous rise in their clothes, and a Sage asks his sons to bury him neither in white nor in black, for he does not know beside whom he will stand. For him these are not parables. Behind the debate stands a question about reading: when is a saying of the Sages a picture for children, and when is it exactly what they meant?",
+    "next": "Maimonides later wrote a whole treatise in reply to such a charge: the dead will rise in body, but that is not the final stage. The Tanya asks something nearer: what is this soul, now?"
+   },
+   {
+    "k": "kabbalah",
+    "t": "A part of God above",
+    "q": "The second soul in Israel is truly a part of God above.",
+    "orig": "ונפש השנית בישראל, היא חלק אלוה ממעל ממש",
+    "sub": "Tanya, Likkutei Amarim 2",
+    "src": "https://www.sefaria.org/Tanya,_Part_I;_Likkutei_Amarim.2?lang=bi",
+    "b": "Two souls in a Jew: one is drawn to its needs, and one is a part of God. Eternity is not only a matter for after death.",
+    "b2": "The first soul, described in the previous chapter, gives life to the body, and from it come desire, anger and pride, but natural compassion as well. Later the struggle between them is described as a war over a small city that each king wishes to rule. Most people, in the Tanya's view, will never do away with the first soul. They can be \"intermediates\": not silencing the voice, but not handing it the rule.",
+    "next": "One of the voices within you tonight already belongs to eternity."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Rabbi, in Sanhedrin",
+      "d": "A person is body and soul together, and is judged as one."
+     },
+     {
+      "h": "Maimonides",
+      "d": "There will be resurrection, but the final life is the soul's alone."
+     },
+     {
+      "h": "Raavad",
+      "d": "This empties resurrection of its content. The Sages meant bodies."
+     },
+     {
+      "h": "Ramban and Gersonides",
+      "d": "For Ramban the world to come belongs to a refined body and its soul. For Gersonides what remains is the understanding a person acquired (both summarised)."
+     },
+     {
+      "h": "The Tanya",
+      "d": "The divine soul is part of God already now."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Is the body a partner in eternity, or a station on the way?",
+    "b": "If the ideal is existence without a body, why revive the body?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-17",
+  "label": "Shiur 17",
+  "category": "ד",
+  "title": "Tzimtzum and the unity of God",
+  "subtitle": "Did God withdraw, or does it only seem so?",
+  "minutes": 4,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Rabbi Hayyim Vital, Etz Hayyim 1:2",
+      "d": "The middle point"
+     },
+     {
+      "h": "Tanya, Sha'ar HaYichud 7",
+      "d": "They erred"
+     },
+     {
+      "h": "Nefesh HaChayim 3:7",
+      "d": "From His side and from ours"
+     },
+     {
+      "h": "Likutei Moharan 64:1",
+      "d": "Two opposites"
+     }
+    ]
+   },
+   {
+    "k": "kabbalah",
+    "t": "The middle point",
+    "q": "Then the Infinite contracted Himself at the middle point.",
+    "orig": "והנה אז צמצם את עצמו א\"ס בנקודה האמצעית",
+    "sub": "Rabbi Hayyim Vital, Etz Hayyim 1:2",
+    "src": "https://www.sefaria.org/Sefer_Etz_Chaim.1.2?lang=bi",
+    "b": "Before creation the light of the Infinite filled all. When it rose in His will to create, He contracted Himself and a vacant space remained. The first act of creation is to make room.",
+    "b2": "The Ari, Rabbi Isaac Luria, taught in Safed for only a few years, died young, and wrote almost nothing. His disciple Rabbi Hayyim Vital put the teachings in writing. In this picture a circular hollow is formed, into which a thin line of infinite light is drawn, and through it the worlds are built. Scholars such as Gershom Scholem saw here a myth of exile: even God withdraws into Himself. Others warn against too psychological a reading.",
+    "next": "Vacant of God? The author of the Tanya is alarmed by those who think so."
+   },
+   {
+    "k": "kabbalah",
+    "t": "They erred",
+    "q": "They erred in their study of the Ari's writings, and understood the tzimtzum mentioned there literally, that the Holy One removed Himself and His essence, God forbid, from this world.",
+    "orig": "ששגו וטעו בעיונם בכתבי האר״י זכרונו לברכה, והבינו ענין הצמצום המוזכר שם כפשוטו, שהקדוש־ברוך־הוא סילק עצמו ומהותו חס ושלום מעולם הזה",
+    "sub": "Tanya, Sha'ar HaYichud 7",
+    "src": "https://www.sefaria.org/Tanya,_Part_II;_Shaar_HaYichud_VehaEmunah.7?lang=bi",
+    "b": "God knows the world, and His knowledge is not separate from Him. So He is here. What contracted was only the revelation.",
+    "b2": "Rabbi Shneur Zalman of Liadi, founder of Chabad Hasidism, offers an image: sunlight exists within the body of the sun as well, but there it is nullified and is not called \"light\" in its own right. So is the world. From our side it is a separate being, and from God's side it is nullified in its source at every moment. One therefore cannot say that God \"left\": had He truly withdrawn, the world would return to nothing. The concealment is itself a gift, for without it we would not feel that we exist.",
+    "next": "If He did not withdraw, the change is in how things appear. Rabbi Hayyim of Volozhin, from the opposing camp, says something very similar."
+   },
+   {
+    "k": "kabbalah",
+    "t": "From His side and from ours",
+    "q": "The two aspects, from His side and from our side, are themselves the matter of tzimtzum.",
+    "orig": "שמצדו יתברך ומצדנו הן הן עצמן ענין הצמצום",
+    "sub": "Nefesh HaChayim 3:7",
+    "src": "https://www.sefaria.org/Nefesh_HaChayim,_Gate_III.7?lang=bi",
+    "b": "From His side there is no above and below, and all is filled with Him. From our side there are pure and impure, holy and profane.",
+    "b2": "The Vilna Gaon, Rabbi Hayyim's teacher, signed bans against the Hasidim. And yet the disciple stands very near to the Tanya here. What he fears is something else: a person who contemplates all day that \"all is divinity\" may forget that there are filthy places in which one may not think words of Torah, and that there are permitted and forbidden. This truth is true, he says, but it is \"coals of fire\". One knows it, takes care with it, and lives by the law.",
+    "next": "So the opponents agree about the idea and part over the way of life. Rabbi Nahman refuses the comfort of two sides."
+   },
+   {
+    "k": "kabbalah",
+    "t": "Two opposites",
+    "q": "For one must say two opposite things of it: being and nothingness.",
+    "orig": "כי צריך לומר בו שני הפכים: יש ואין",
+    "sub": "Likutei Moharan 64:1",
+    "src": "https://www.sefaria.org/Likutei_Moharan.64.1?lang=bi",
+    "b": "God is not there, or there would be no room for the world. And He must be there, for without Him there is nothing. This will be understood only in the time to come.",
+    "b2": "From the vacated space, says Rabbi Nahman, come questions that have no answer, because they come from a place without speech. It is not right to answer them, and not right to be defeated by them. His response is silence, like the silence commanded to Moses when he saw Rabbi Akiva's end, and after it a melody. Rabbi Nahman, great-grandson of the Baal Shem Tov, knew despair from within. The one who said \"there is no despair in the world at all\" did not say it because he had never met it.",
+    "next": "He does not say that you feel an absence because your faith is weak. He says that the absence is real, and that God is in it."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Those who read it literally",
+      "d": "God truly withdrew. The Tanya argues against them."
+     },
+     {
+      "h": "The Tanya",
+      "d": "He did not withdraw. Only the revelation was hidden, and one should contemplate that He fills all."
+     },
+     {
+      "h": "Rabbi Hayyim of Volozhin",
+      "d": "From His side all is divinity, but we must live by our side, with its distinctions."
+     },
+     {
+      "h": "Rabbi Nahman",
+      "d": "The absence and the presence are both true, and there is no solution now."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Once you know that all is divinity, may you live as though you see it?",
+    "b": "When in your life have you felt that making room is an act of creation?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-18",
+  "label": "Shiur 18",
+  "category": "ד",
+  "title": "The chosen people",
+  "subtitle": "Is Israel different in its nature, its covenant or its task?",
+  "minutes": 5,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Avot 3:14",
+      "d": "The first love"
+     },
+     {
+      "h": "Avot 3:14",
+      "d": "The second love"
+     },
+     {
+      "h": "Kuzari 1:27",
+      "d": "He will not be equal"
+     },
+     {
+      "h": "Maimonides, Laws of the Sabbatical and Jubilee Years 13:13",
+      "d": "Every single person"
+     },
+     {
+      "h": "Tosefta Sanhedrin 13:1",
+      "d": "The righteous of the nations"
+     },
+     {
+      "h": "Sforno on Exodus 19:5",
+      "d": "Precious, and a treasure"
+     },
+     {
+      "h": "Amos 3:2",
+      "d": "Therefore"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "The first love",
+    "q": "Beloved is man, for he was created in the image.",
+    "orig": "חביב אדם שנברא בצלם",
+    "sub": "Avot 3:14",
+    "src": "https://www.sefaria.org/Pirkei_Avot.3.14?lang=bi",
+    "b": "Rabbi Akiva opens with every human being, whoever he is.",
+    "b2": "The verse he cites was said to Noah and his sons, that is, to the whole human race. In its place it is the reason for the ban on murder: \"whoever sheds the blood of man, by man shall his blood be shed, for in the image of God He made man\". And he adds: \"a greater love, that it was made known to him\". Not only is the human being beloved, but he was told so. One who knows he is loved lives differently, and is also more responsible.",
+    "next": "Only afterwards, in the same breath, does he add a second love."
+   },
+   {
+    "k": "chazal",
+    "t": "The second love",
+    "q": "Beloved are Israel, for they are called children of God.",
+    "orig": "חביבין ישראל שנקראו בנים למקום",
+    "sub": "Avot 3:14",
+    "src": "https://www.sefaria.org/Pirkei_Avot.3.14?lang=bi",
+    "b": "The order matters. The second love does not cancel the first.",
+    "b2": "After it comes a third: \"that a precious instrument was given to them\", the Torah. The mishnah is built as circles within circles, humanity, Israel, Torah, and each circle assumes the one before. One who speaks of the chosenness of Israel and forgets the image of God in man has read only the end of the mishnah. One who speaks only of the image and is embarrassed by the rest has read only its beginning. Rabbi Akiva lived under Roman rule, and still opened with every human being.",
+    "next": "Is it a different nature or a different calling? Halevi leans toward nature, even as he welcomes the convert."
+   },
+   {
+    "k": "rishonim",
+    "t": "He will not be equal",
+    "q": "Whoever joins us from the nations will share in the good that the Creator does for us, but he will not be equal to us.",
+    "orig": "וכל הנלוה אלינו מן האמות בפרט יגיעהו מן הטובה אשר ייטיב הבורא אלינו, אך לא יהיה שוה עמנו",
+    "sub": "Kuzari 1:27",
+    "src": "https://www.sefaria.org/Kuzari.1.33?lang=bi",
+    "b": "This is the price of the heart and the husk from the seventh shiur. Halevi wrote in defence of \"the despised religion\", and that explains his words, but does not oblige us to adopt them.",
+    "b2": "Halevi's reason is the Exodus. Had the Torah been binding because God created us, all human beings would be equal in it. But it was given to those who were taken out of Egypt. Elsewhere he adds that converts can become wise and pious, but not prophets. And yet the hero of his book is a foreign king who converts with his people, and it is he who asks the best questions. The book is broader than the sentence.",
+    "next": "Hear the hardness of the last words, and then hear Maimonides."
+   },
+   {
+    "k": "rishonim",
+    "t": "Every single person",
+    "q": "Rather every single person, of all who come into the world, whose spirit moves him and whose mind understands to set himself apart, to stand before God, to serve Him…",
+    "orig": "אלא כל איש ואיש מכל באי העולם אשר נדבה רוחו אותו והבינו מדעו להבדל לעמד לפני ה' לשרתו ולעבדו",
+    "sub": "Maimonides, Laws of the Sabbatical and Jubilee Years 13:13",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Sabbatical_Year_and_the_Jubilee.13.13?lang=bi",
+    "b": "Such a person, he says, \"is sanctified as holy of holies\". It is not birth that decides, but spirit.",
+    "b2": "This law closes the Laws of the Sabbatical and Jubilee Years. Maimonides had explained why the tribe of Levi received no portion of land: it was set apart to serve God. Then he opens the door, \"and not the tribe of Levi alone\", to anyone who throws off his neck \"the many calculations that people have sought\". In his letter to Obadiah the convert, too, he told him to say \"God of our fathers\", for Abraham is the father of everyone who walks in his way.",
+    "next": "And one who does not join us at all? In the Tosefta, Rabbi Joshua replies:"
+   },
+   {
+    "k": "chazal",
+    "t": "The righteous of the nations",
+    "q": "There are righteous people among the idolaters who have a share in the world to come.",
+    "orig": "יש צדיקים בעובדי כוכבים שיש להם חלק לעולם הבא",
+    "sub": "Tosefta Sanhedrin 13:1",
+    "src": "https://www.sefaria.org/Tosefta_Sanhedrin.13.1?lang=bi",
+    "b": "Rabbi Eliezer closed the door and Rabbi Joshua opened it. Maimonides ruled in Rabbi Joshua's spirit.",
+    "b2": "The dispute is over a few words in Psalms: \"the wicked shall return to Sheol, all the nations that forget God\". Rabbi Eliezer read: all the nations. Rabbi Joshua answered: had it said \"all the nations\" and no more, I would agree with you. But it says \"that forget God\", so there are righteous people among them who do not forget. Two words of a verse, and one careful reading, opened the world to come to all humanity.",
+    "next": "Then what is left of being chosen? Sforno holds both ends."
+   },
+   {
+    "k": "rishonim",
+    "t": "Precious, and a treasure",
+    "q": "Even though the whole human race is precious to Me…",
+    "orig": "אף על פי שכל המין האנושי יקר",
+    "sub": "Sforno on Exodus 19:5",
+    "src": "https://www.sefaria.org/Sforno_on_Exodus.19.5?lang=bi",
+    "b": "All humanity is precious to God, and within it Israel is a treasure.",
+    "b2": "On the next verse he explains \"a kingdom of priests\": a priest's task is to teach, and so Israel was chosen \"to understand and to teach the whole human race, that all may call on the name of the Lord and serve Him with one accord\". Sforno was a physician and commentator in Renaissance Italy, and in his youth taught Hebrew to the Christian humanist Reuchlin. For him chosenness is not a wall around Israel but a mission to the world.",
+    "next": "And Amos tells us what this treasure costs."
+   },
+   {
+    "k": "tanach",
+    "t": "Therefore",
+    "q": "You alone have I known of all the families of the earth; therefore I will call you to account for all your sins.",
+    "orig": "רק אתכם ידעתי מכל משפחות האדמה על כן אפקד עליכם את כל עונתיכם",
+    "sub": "Amos 3:2",
+    "b": "Not \"therefore I will forgive you\" but \"therefore I will call you to account\". To be chosen is not a privilege but a stricter reckoning.",
+    "b2": "Amos was a herdsman and a dresser of sycamore figs, not a professional prophet. He spoke to a prosperous society that trampled the poor and kept bringing sacrifices. At the end of the book he strikes another blow at pride: \"are you not like the Cushites to Me, children of Israel?\", and the God who brought Israel up from Egypt also brought the Philistines from Caphtor. Every people has an exodus of its own. What marks Israel is what is demanded of them.",
+    "next": "Love chooses someone in particular, and then asks something of them."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Halevi",
+      "d": "The quality is inborn, and the convert is close but not equal."
+     },
+     {
+      "h": "Maimonides",
+      "d": "Nearness to God is open to every person. He told Obadiah the convert to pray \"God of our fathers\" like any Jew."
+     },
+     {
+      "h": "Rabbi Joshua, against Rabbi Eliezer",
+      "d": "The righteous of the nations have a share in the world to come."
+     },
+     {
+      "h": "Sforno",
+      "d": "All humanity is precious, and Israel has a special task within it."
+     },
+     {
+      "h": "Amos",
+      "d": "To be chosen is to bear a greater responsibility."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Is being chosen what we are, or what is asked of us?",
+    "b": "Can one hold Halevi's position today without the hierarchy in it?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-19",
+  "label": "Shiur 19",
+  "category": "ד",
+  "title": "Exile, redemption and Zionism",
+  "subtitle": "Is redemption awaited, or built?",
+  "minutes": 6,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Ketubot 111a",
+      "d": "The oaths"
+     },
+     {
+      "h": "Sanhedrin 98a",
+      "d": "In its time, I will hasten it"
+     },
+     {
+      "h": "Maimonides, Laws of Kings 12:1",
+      "d": "The world goes on as usual"
+     },
+     {
+      "h": "Kuzari 2:24",
+      "d": "You have shamed me"
+     },
+     {
+      "h": "Maharal of Prague, Netzach Yisrael 1",
+      "d": "Everything returns to its place"
+     },
+     {
+      "h": "Abraham Isaac Kook, Orot, Land of Israel 1",
+      "d": "Not something external"
+     },
+     {
+      "h": "Joel Teitelbaum, Vayoel Moshe (paraphrase)",
+      "d": "Back to the oaths"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "The oaths",
+    "q": "One, that Israel should not go up as a wall; and one, that the Holy One made Israel swear not to rebel against the nations of the world.",
+    "orig": "אחת שלא יעלו ישראל בחומה, ואחת שהשביע הקדוש ברוך הוא את ישראל שלא ימרדו באומות העולם",
+    "sub": "Ketubot 111a",
+    "src": "https://www.sefaria.org/Ketubot.111a?lang=bi",
+    "b": "Two of the oaths bind Israel. The third binds the nations, not to oppress Israel too much.",
+    "b2": "The oaths were born from an argument about one man. Rabbi Zeira wanted to go up from Babylonia to the Land of Israel, and his teacher Rav Yehuda forbade it. Each brings verses, and Rabbi Zeira argues that the oath forbids only going up \"as a wall\", together and by force, and not the ascent of an individual. In the end he went, and by the story did not even wait for the ferry but crossed the Jordan in his clothes. So even within the passage itself, longing finds a way.",
+    "next": "So we must wait. But how long, and can it be shortened?"
+   },
+   {
+    "k": "chazal",
+    "t": "In its time, I will hasten it",
+    "q": "If they merit, \"I will hasten it\"; if they do not merit, \"in its time\".",
+    "orig": "זכו – אחישנה, לא זכו – בעתה",
+    "sub": "Sanhedrin 98a",
+    "src": "https://www.sefaria.org/Sanhedrin.98a?lang=bi",
+    "b": "Rabbi Joshua ben Levi finds a contradiction within one verse of Isaiah and resolves it: there is an end that is earned, and an end that simply arrives.",
+    "b2": "On the very same page it is told that Rabbi Joshua ben Levi met the Messiah at the gates of Rome, sitting among the poor and the lepers and binding his wounds one at a time, so that if he were called he would not be delayed. \"When will you come?\" he asked, and the answer was \"today\". When the day passed and he did not come, it was explained to him: \"today, if you hearken to His voice\". The same Sage who distinguished \"in its time\" from \"I will hasten it\" learned that the word \"today\" depends on us.",
+    "next": "Hastened how, by a wonder from the sky? Maimonides says no."
+   },
+   {
+    "k": "rishonim",
+    "t": "The world goes on as usual",
+    "q": "Let it not enter the mind that in the days of the Messiah anything of the world's custom will cease, or that there will be an innovation in creation. Rather, the world goes on as usual.",
+    "orig": "אל יעלה על הלב שבימות המשיח יבטל דבר ממנהגו של עולם. או יהיה שם חדוש במעשה בראשית. אלא עולם כמנהגו נוהג",
+    "sub": "Maimonides, Laws of Kings 12:1",
+    "src": "https://www.sefaria.org/Mishneh_Torah,_Kings_and_Wars.12.1?lang=bi",
+    "b": "The wolf and the lamb are a parable of peace between peoples. Redemption is the healing of history, not its abolition.",
+    "b2": "So he gives the Messiah a test of deeds and not of wonders: if he devotes himself to Torah, fights the Lord's battles and succeeds, he is presumed to be the Messiah. If he fails or is killed, it is known that he was not the one, and he is regarded like all the worthy kings of the house of David. Bar Kokhba, and Rabbi Akiva who supported him, are his example. And he warns against calculating the end. \"The earth shall be filled with knowledge\" is the verse that closes his entire code.",
+    "next": "If redemption comes within history, may we stand still? The Khazar king asks why the Jews pray for Zion and do not go."
+   },
+   {
+    "k": "rishonim",
+    "t": "You have shamed me",
+    "q": "You have shamed me, king of the Khazars.",
+    "orig": "הובשתני מלך כוזר",
+    "sub": "Kuzari 2:24",
+    "src": "https://www.sefaria.org/Kuzari.2.24?lang=bi",
+    "b": "The Rabbi makes no excuses. He admits that the prayers for Zion are \"like the chirping of the starling\". At the end of the book he sets out.",
+    "b2": "Halevi adds a criticism of the past: already in the days of the Second Temple redemption was ready to come in full, had all agreed to return. But most of them, and their leaders, stayed in Babylonia, \"so as not to part from their homes and affairs\". Comfort, not compulsion. He himself left Spain in old age, his home and his students, and sailed east. We know that he reached Egypt and set out from it by ship. What happened afterwards we do not know for certain.",
+    "next": "Why does the longing not die at all? Maharal says it is a law of nature."
+   },
+   {
+    "k": "kabbalah",
+    "t": "Everything returns to its place",
+    "q": "All things, when they leave their natural place and are outside it, cannot endure in a place unnatural to them; rather they return to their natural place.",
+    "orig": "וכל הדברים כאשר הם יוצאים ממקום הטבעי, והם חוץ למקומם, אין להם עמידה במקום הבלתי טבעי להם, רק הם חוזרים למקומם הטבעי",
+    "sub": "Maharal of Prague, Netzach Yisrael 1",
+    "src": "https://www.sefaria.org/Netzach_Yisrael.1?lang=bi",
+    "b": "Exile, by being unnatural, is itself the proof of redemption.",
+    "b2": "Maharal lists three unnatural things in exile: a people that is not in its place, a people scattered, and a people subject to another. Like fire forced downward, such a state cannot last. But in chapter 24 he draws a surprising conclusion: precisely because nature pushes to escape, oaths were needed to hold exile in place. The same idea later served both those who wanted to go up and those who objected.",
+    "next": "What Maharal says about place, Rav Kook says about the soul of the nation."
+   },
+   {
+    "k": "modern",
+    "t": "Not something external",
+    "q": "The Land of Israel is not something external, an external possession of the nation.",
+    "orig": "ארץ ישראל איננה דבר חיצוני, קנין חיצוני לאמה",
+    "sub": "Abraham Isaac Kook, Orot, Land of Israel 1",
+    "src": "https://www.sefaria.org/Orot,_Lights_from_Darkness,_Land_of_Israel.1?lang=bi",
+    "b": "The Land is not a possession, and not merely a means. It is part of the nation's inner life.",
+    "b2": "Rav Kook was the first Ashkenazi chief rabbi in the Land of Israel, and knew at first hand pioneers who had cast off the mitzvot. He did not ignore the pain, but saw in them a spark: one who gives himself for the land and the people is answering, even unknowingly, a call of holiness. So he refused to see the Land as only a \"refuge\" or a means. He was criticised from both sides: by the religious who thought he was prettifying sin, and by the secular who had not asked to have holiness discovered in them.",
+    "next": "And here the circle closes with a dispute."
+   },
+   {
+    "k": "modern",
+    "t": "Back to the oaths",
+    "sub": "Joel Teitelbaum, Vayoel Moshe (paraphrase)",
+    "b": "He opens the same page of Ketubot and rules that a state before the Messiah violates the oaths. Religious Zionists have replied that the nations broke their part first, and that the oaths were never binding law.",
+    "b2": "Rabbi Teitelbaum, the Satmar Rebbe, survived the Holocaust and rebuilt a large court in the United States. Vayoel Moshe appeared around the beginning of the 1960s. In his eyes Zionism is not merely a mistake but a rebellion, and he linked disasters to it. That claim wounded many, and many of the ultra-Orthodox rejected it. Still, it is worth hearing the fear behind it: that a state will take God's place, and that power will look to us like redemption.",
+    "next": "There are learned and upright people on each side. Take from Maimonides his sobriety, and from Halevi his shame."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Ketubot and Sanhedrin",
+      "d": "Redemption must not be forced, and yet merit can hasten it."
+     },
+     {
+      "h": "Maimonides",
+      "d": "Redemption is political and spiritual freedom within the order of the world."
+     },
+     {
+      "h": "Halevi",
+      "d": "To pray for Zion without going up to it is empty."
+     },
+     {
+      "h": "Maharal",
+      "d": "Return is certain because exile is unnatural, yet in chapter 24 he still upholds the oaths."
+     },
+     {
+      "h": "Rav Kook and Rabbi Teitelbaum",
+      "d": "For one the Land is part of the nation's soul and the return to it is redemption. For the other the oaths are in force and Zionism is a transgression (Rabbi Teitelbaum in paraphrase)."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "Is building the Land an answer to God, or a refusal to wait for Him?",
+    "b": "Where does Maharal belong: with Rav Kook, with Rabbi Teitelbaum, or with neither?"
+   }
+  ]
+ },
+ {
+  "id": "shiur-20",
+  "label": "Shiur 20",
+  "category": "ד",
+  "title": "Faith after the Holocaust",
+  "subtitle": "What can still be said?",
+  "minutes": 6,
+  "added": "2026-12-25",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "Who is speaking to whom",
+    "b": "The sources, in the order in which they answer one another:",
+    "pts": [
+     {
+      "h": "Yoma 69b",
+      "d": "Where are His mighty acts?"
+     },
+     {
+      "h": "Yoma 69b",
+      "d": "They did not lie to Him"
+     },
+     {
+      "h": "Yoma 69b",
+      "d": "This is His might"
+     },
+     {
+      "h": "Gittin 56b",
+      "d": "Who is like You among the mute"
+     },
+     {
+      "h": "Kalonymus Kalman Shapira, Esh Kodesh (paraphrase)",
+      "d": "In the inner chambers"
+     },
+     {
+      "h": "Eliezer Berkovits, Faith after the Holocaust (paraphrase)",
+      "d": "The price of freedom"
+     },
+     {
+      "h": "Emil Fackenheim, God's Presence in History (paraphrase)",
+      "d": "A command without explanation"
+     },
+     {
+      "h": "Joseph B. Soloveitchik, Kol Dodi Dofek (paraphrase)",
+      "d": "The voice of my Beloved knocks"
+     }
+    ]
+   },
+   {
+    "k": "chazal",
+    "t": "Where are His mighty acts?",
+    "q": "\"Where is His might?\" He did not say \"mighty\".",
+    "orig": "איה גבורותיו? לא אמר ״גבור״",
+    "sub": "Yoma 69b",
+    "src": "https://www.sefaria.org/Yoma.69b?lang=bi",
+    "b": "Here we lower our voice. Moses had called God \"the great, the mighty and the awesome\". Daniel saw his people enslaved, and left out a word.",
+    "b2": "Before him Jeremiah had done the same. He saw strangers dancing in the Temple and asked, \"where are His awesome deeds?\", and left out \"awesome\". Each generation dropped the word it could not say honestly. Notice that they did not stop praying. Daniel went on turning to God three times a day, even when it was forbidden. He only refused to tell Him something he did not see. So a place was made for a prayer with something missing, in which the missing part, too, is said to God.",
+    "next": "How does a prophet dare to shorten the prayer of Moses? Rabbi Elazar explains."
+   },
+   {
+    "k": "chazal",
+    "t": "They did not lie to Him",
+    "q": "Because they knew that the Holy One is truthful, therefore they did not lie to Him.",
+    "orig": "מתוך שיודעין בהקדוש ברוך הוא שאמתי הוא, לפיכך לא כיזבו בו",
+    "sub": "Yoma 69b",
+    "src": "https://www.sefaria.org/Yoma.69b?lang=bi",
+    "b": "I know few braver sentences than this.",
+    "b2": "The question in the Talmud is sharp: how could the Sages uproot what Moses had established? And the answer is not technical. It says something about God: His seal is truth, and one who flatters Him does not know Him. One can hear an echo of Job. At the end of that book God is angry with the friends, who defended Him with fine arguments, and says that they did not speak rightly as Job did, who had accused Him. There is a loyalty that looks like protest.",
+    "next": "Honesty comes before praise. But others found the words again, because they heard them differently."
+   },
+   {
+    "k": "chazal",
+    "t": "This is His might",
+    "q": "On the contrary, this is His might: that He conquers His inclination and is patient with the wicked.",
+    "orig": "זו היא (גבורת) גבורתו: שכובש את יצרו — שנותן ארך אפים לרשעים",
+    "sub": "Yoma 69b",
+    "src": "https://www.sefaria.org/Yoma.69b?lang=bi",
+    "b": "The Men of the Great Assembly restored the word: His might is that He conquers His anger.",
+    "b2": "They go on: \"and these are His awesome deeds\", for were it not for the awe of Him, how could one nation survive among the nations? Our very existence, after everything, is also a testimony. That is why they were called the \"Great\" Assembly, because they restored the crown to its former glory. In every Amidah we say the three words thanks to them. But the Talmud also preserved what Jeremiah and Daniel left out, so that we remember that these words are not to be taken for granted.",
+    "next": "Is patience enough when the Temple is burning? In the school of Rabbi Ishmael they heard one word of the Song at the Sea differently."
+   },
+   {
+    "k": "chazal",
+    "t": "Who is like You among the mute",
+    "q": "\"Who is like You among the mighty [elim]\": who is like You among the mute [ilmim].",
+    "orig": "״מי כמכה באלים ה׳״ – מי כמוכה באלמים",
+    "sub": "Gittin 56b",
+    "src": "https://www.sefaria.org/Gittin.56b?lang=bi",
+    "b": "Not \"among the mighty\" but \"among the mute\", those who are silent. It is a rebuke in the language of prayer.",
+    "b2": "The reading was said about Titus, who entered the Holy of Holies, desecrated it and blasphemed. Beside it is a reading by Abba Hanan: \"who is mighty like You\", mighty and hard, that You hear the insults of that wicked man and are silent. What is terrible about it is that it prays. It does not abandon the language of the Song, but says the hardest thing from within it. The preacher is not a denier. He stands before God and counts His silence among His attributes.",
+    "next": "With these three permissions, to be silent, to restore the words and to rebuke, we come to our own century."
+   },
+   {
+    "k": "modern",
+    "t": "In the inner chambers",
+    "sub": "Kalonymus Kalman Shapira, Esh Kodesh (paraphrase)",
+    "b": "In the Warsaw Ghetto, week after week, he taught Torah. He spoke of a God who weeps in the inner, hidden chambers, and of a person who can enter there and weep with Him.",
+    "b2": "Rabbi Shapira, the Rebbe of Piaseczno, lost his son, his daughter-in-law and his mother at the beginning of the war, and went on preaching. At first he compared the troubles to those of the past. Later he added a note that there had never been any like them. He hid his writings with the ghetto's underground archive, and they were found in the ruins after the war. He himself was murdered in 1943. He does not explain the suffering. He says that a person is not alone in it.",
+    "next": "Read him before any theory. After him came the thinkers who tried to speak."
+   },
+   {
+    "k": "modern",
+    "t": "The price of freedom",
+    "sub": "Eliezer Berkovits, Faith after the Holocaust (paraphrase)",
+    "b": "God hides His face so that human beings can be free, and this is the terrible price. And one who was not there may judge neither those who lost their faith there nor those who kept it.",
+    "b2": "Berkovits, a rabbi and philosopher, reads the hiding of the face not as punishment but as a condition of humanity. If God stops every evil hand, there will be no responsibility and no human being. If He disappears altogether, there will be no hope. So He is present in His absence, and the sign of it is that the people survived. His critics ask: is the murderer's freedom worth the price the child paid? Berkovits knew the question, and did not claim to have a consoling answer.",
+    "next": "There are those who refuse any explanation."
+   },
+   {
+    "k": "modern",
+    "t": "A command without explanation",
+    "sub": "Emil Fackenheim, God's Presence in History (paraphrase)",
+    "b": "He does not explain. He hears a command: Jews are forbidden to give Hitler a victory after his death.",
+    "b2": "Fackenheim, a philosopher born in Germany, was imprisoned in Sachsenhausen after Kristallnacht, and left Germany after his release. For years he did not write about the Holocaust. Later he formulated a command beyond the 613: to survive as Jews, to remember the victims, not to despair of man and not to despair of the God of Israel. His critics ask whether Jewish life can be built on opposition to Hitler and not on love of the Torah. Even those who object feel the force of the command.",
+    "next": "Rabbi Soloveitchik, too, refuses to explain, but he hears a knock."
+   },
+   {
+    "k": "modern",
+    "t": "The voice of my Beloved knocks",
+    "sub": "Joseph B. Soloveitchik, Kol Dodi Dofek (paraphrase)",
+    "b": "In the founding of the State he hears the Beloved knocking at the door, and fears that we will again be too late to open.",
+    "b2": "The image comes from the Song of Songs. The beloved woman hears her lover knock, is too lazy to rise, \"I have taken off my robe\", and when she opens he has gone. He counts six knocks, among them support for the State at the United Nations, victory in the war, and the fact that Jewish blood is no longer free for the taking. He does not say that the State justifies the Holocaust. He fears a different sin: that the comfortable Jews of America will hear the knock and not get up.",
+    "next": "What remains of the fourteenth shiur? Moses who asked, Job who cried out, and the question of what we must do."
+   },
+   {
+    "k": "dispute",
+    "t": "Where they disagree",
+    "b": "",
+    "pts": [
+     {
+      "h": "Daniel and the Men of the Great Assembly",
+      "d": "Drop a praise that reality denies, or give it a new meaning."
+     },
+     {
+      "h": "Rabbi Kalonymus Shapira",
+      "d": "God suffers with us."
+     },
+     {
+      "h": "Berkovits",
+      "d": "God hides His face for the sake of human freedom."
+     },
+     {
+      "h": "Fackenheim",
+      "d": "There is no meaning to be found, only a duty to live on as Jews."
+     },
+     {
+      "h": "Rabbi Soloveitchik",
+      "d": "Ask not why, but what is required of us now."
+     }
+    ]
+   },
+   {
+    "k": "reflect",
+    "t": "The question that divides them",
+    "q": "May we explain at all, or only respond?",
+    "b": "None of the voices in this shiur says that the victims deserved it. What else, in your view, must not be said?"
+   }
+  ]
+ }
+]

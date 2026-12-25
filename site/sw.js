@@ -1,9 +1,9 @@
 "use strict";
 // Offline copy of the site. Online, files come from the network first (up to 4s) so new shiurim
 // show up; the saved copy is the fallback. Add any new site file to SHELL.
-const CACHE = "machshevet-yisrael-v1";
+const CACHE = "machshevet-yisrael-v2";
 const SHELL = ["./", "app.css", "app.js", "offline.js", "icon.svg", "apple-touch-icon.png",
-  "icon-192.png", "icon-512.png", "manifest.webmanifest", "data/shiurim.json"];
+  "icon-192.png", "icon-512.png", "manifest.webmanifest", "data/shiurim.json", "data/shiurim-en.json"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

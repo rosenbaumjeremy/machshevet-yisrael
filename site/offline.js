@@ -7,7 +7,7 @@ if ("serviceWorker" in navigator) {
     if (!hit) return;
     const note = document.createElement("p");
     note.className = "offline-note";
-    note.textContent = "✓ נשמר במכשיר וזמין גם בלי חיבור";
+    note.textContent = "✓ נשמר במכשיר · Saved for offline reading";
     document.getElementById("lib").appendChild(note);
   }).catch(() => {});
 }

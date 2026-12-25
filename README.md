@@ -1,6 +1,6 @@
 # מחשבת ישראל
 
-Twenty short shiurim in Jewish thought, in Hebrew, each a swipeable deck of cards: a quoted source, a short
+Twenty short shiurim in Jewish thought, in Hebrew and English (`?lang=en`), each a swipeable deck of cards: a quoted source, a short
 explanation, a line that leads to the next source, and a closing card on where the thinkers disagree.
 
 A static site: `site/` is the finished output, deployed by Cloudflare Workers Builds on every push to `main`
@@ -8,7 +8,8 @@ A static site: `site/` is the finished output, deployed by Cloudflare Workers Bu
 
 ## Adding a shiur
 
-Append an entry to `site/data/shiurim.json`:
+Append an entry to `site/data/shiurim.json` and its English twin, with the same id and the same cards in the same order, to
+`site/data/shiurim-en.json`:
 
 ```json
 { "id": "shiur-21", "label": "שיעור 21", "category": "א", "title": "…", "subtitle": "the central question",
@@ -19,7 +20,8 @@ Append an entry to `site/data/shiurim.json`:
 
 - `preview`: the map of sources, `pts` = `[{"h": source, "d": card title}]`
 - source cards, `k` = `tanach`, `chazal`, `rishonim`, `kabbalah` or `modern`: `t` title, `q` quotation (leave out for a
-  paraphrase), `sub` reference, `src` link, `b` explanation, `next` the line leading to the next source
+  paraphrase), `sub` reference, `src` link, `b` explanation, `b2` background and depth, `next` the line leading to the next source
+  In the English file `q` is the translation and `orig` the Hebrew.
 - `dispute`: `pts` = one `{"h": voice, "d": position}` per voice
 - `reflect`: `q` the dividing question, `b` a question for discussion
 
@@ -32,7 +34,7 @@ Hebrew translation. Modern thinkers are paraphrased, marked פרפרזה, and ha
 
 ## Read aloud and offline
 
-**האזנה** reads the cards with the device's own Hebrew voice (no outside service) and moves on until the deck ends.
+**האזנה** reads the cards with the device's own Hebrew or English voice (no outside service) and moves on until the deck ends.
 `sw.js` keeps a copy of the site on the device, so it opens without a connection: add any new site file to its `SHELL`
 list. The manifest and icons let the site be added to a phone's home screen.
 

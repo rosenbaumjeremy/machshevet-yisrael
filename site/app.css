@@ -77,3 +77,11 @@ button:disabled{opacity:.35;cursor:default}
 @media(max-width:400px){#listen[aria-pressed=true] span{display:none}.controls{gap:8px}.controls button{padding:0 14px}}
 .toast{position:fixed;inset-inline:16px;bottom:calc(84px + env(safe-area-inset-bottom,0px));max-width:420px;margin:auto;background:var(--fg);color:var(--bg);border-radius:16px;padding:14px 16px;font-size:15px;z-index:5;cursor:pointer}
 .offline-note{text-align:center;font-size:14px;color:var(--muted);margin:0}
+
+/* Two languages: the switch, the Hebrew original under an English quotation, and cards that turn the other way */
+.lang{border:1px solid var(--line);background:var(--chip);color:var(--fg);border-radius:99px;font-weight:700;font-size:15px;min-height:44px;padding:0 18px;cursor:pointer}
+header .lang{display:block;margin-bottom:18px}.meta .lang{min-height:40px;min-width:44px;padding:0 10px;font-size:14px}
+.meta .right{gap:8px}
+.card .orig{font:500 calc(16.5px*var(--fs))/1.5 var(--display);opacity:.85}
+[dir=ltr] .past{transform:translateX(-110%) rotate(-6deg)}[dir=ltr] .ahead{transform:translateX(110%) rotate(6deg)}
+[dir=ltr] .tile h3{font-size:26px}
